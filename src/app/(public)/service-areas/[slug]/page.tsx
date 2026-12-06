@@ -9,7 +9,7 @@ import { CTABanner } from "@/sections/shared/CTABanner";
 import { SERVICE_AREA_FAQS } from "@/content/service-areas";
 import { SERVICE_AREA_HIGHLIGHTS } from "@/content/service-area-highlights";
 import { canonicalUrl, SITE_URL } from "@/shared/lib/seo";
-import { milesBetweenCities } from "@/shared/lib/geo";
+import { milesBetweenCities, milesFromParma } from "@/shared/lib/geo";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -19,6 +19,20 @@ type Props = { params: Promise<{ slug: string }> };
 export const dynamicParams = false;
 
 export function generateStaticParams() {
+  // A city page without coordinates in ALL_SERVICE_AREAS fails silently: its
+  // "miles from our Parma shop" line disappears and the distance-sorted
+  // nearby-cities block treats it as infinitely far, on its own page and on
+  // every other. North Olmsted shipped that way unnoticed. Fail the build.
+  const missing = SERVICE_AREA_HIGHLIGHTS.filter(
+    (c) => milesFromParma(c.name) === null,
+  ).map((c) => c.name);
+  if (missing.length) {
+    throw new Error(
+      `No coordinates in ALL_SERVICE_AREAS for: ${missing.join(", ")}. ` +
+        `Add them to src/content/service-areas.ts.`,
+    );
+  }
+
   return SERVICE_AREA_HIGHLIGHTS.map((city) => ({ slug: city.slug }));
 }
 

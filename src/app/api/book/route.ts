@@ -47,7 +47,7 @@ export async function POST(req: NextRequest) {
     .filter(Boolean)
     .join("\n");
 
-  if (!(await sendLeadToTelegram(lines))) {
+  if (!(await sendLeadToTelegram(lines, `booking: ${name} ${phone}`))) {
     // The booking is in the server log either way; the form shows the phone
     // number so the customer has a working way to reach us.
     return NextResponse.json({ error: "Telegram error" }, { status: 502 });

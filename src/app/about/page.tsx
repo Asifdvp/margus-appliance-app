@@ -36,7 +36,10 @@ const aboutPageSchema = {
 };
 
 export const metadata: Metadata = {
-  title: "About Us | Cleveland & Parma, OH",
+  // absolute, and matching the og:title below: with the root template this
+  // shipped as "About Us | Cleveland & Parma, OH | Margus Appliance" — two
+  // pipe-separated suffixes, and a different string again in og:title.
+  title: { absolute: "About Margus Appliance Repair | Cleveland & Parma, OH" },
   description:
     "Margus Appliance Repair is a family-owned appliance repair company serving Cleveland & Parma, OH for 8+ years. Honest upfront pricing, 180-day warranty.",
   openGraph: {
