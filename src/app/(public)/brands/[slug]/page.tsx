@@ -27,7 +27,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     brand.description ??
     `Certified ${brand.name} appliance repair in Cleveland & Parma, OH. Same-day service, honest upfront pricing, 180-day parts & labor warranty. Call today!`;
   return {
-    title,
+    // absolute: with the root template these ran 63-78 chars and were cut.
+    title: { absolute: title },
     description,
     openGraph: {
       title,

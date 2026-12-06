@@ -24,7 +24,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     service.metaTitle ?? `${service.title} in Cleveland & Parma`;
   const description = service.metaDescription ?? service.description;
   return {
-    title,
+    // absolute: the root layout template added " | Margus Appliance" (19
+    // chars), pushing every service title to 68-73 — past Google's ~60 cutoff.
+    title: { absolute: title },
     description,
     openGraph: {
       title,

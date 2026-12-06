@@ -102,7 +102,7 @@ export type RecentJob = {
   location?: string;
   date?: string;
   problem?: string;
-  /** Brand id (e.g. "subzero") — cross-linked to /brands/{id} only if that brand has a detail page. */
+  /** Brand id (e.g. "sub-zero") — cross-linked to /brands/{id} only if that brand has a detail page. */
   brand?: string;
   heroTitle?: string;
   badges?: string[];

@@ -54,7 +54,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     `${job.problem ? job.problem + ". " : ""}See how our certified technicians diagnosed and repaired it in ${job.location ?? "Cleveland"}, Ohio. Same-day appliance repair — call today.`;
 
   return {
-    title,
+    // absolute: job titles carry brand + appliance + city and need the room.
+    title: { absolute: title },
     description,
     openGraph: {
       title,

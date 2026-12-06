@@ -9,6 +9,7 @@ import { CTABanner } from "@/sections/shared/CTABanner";
 import { SERVICE_AREA_FAQS } from "@/content/service-areas";
 import { SERVICE_AREA_HIGHLIGHTS } from "@/content/service-area-highlights";
 import { canonicalUrl, SITE_URL } from "@/shared/lib/seo";
+import { milesBetweenCities } from "@/shared/lib/geo";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -30,7 +31,10 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const description = `Same-day appliance repair in ${city.name}, Ohio. Certified technicians, honest upfront pricing, and a 180-day parts & labor warranty. Call (216) 304-0665.`;
 
   return {
-    title,
+    // absolute: the root layout's "%s | Margus Appliance" template added 19
+    // characters, pushing this to 70 — Google truncates around 55-60, so the
+    // end of every city title was never shown.
+    title: { absolute: title },
     description,
     openGraph: {
       title,
@@ -61,7 +65,16 @@ export default async function CityServiceAreaPage({ params }: Props) {
   const city = SERVICE_AREA_HIGHLIGHTS.find((c) => c.slug === slug);
   if (!city) notFound();
 
-  const nearbyCities = SERVICE_AREA_HIGHLIGHTS.filter((c) => c.slug !== slug).slice(0, 6);
+  // Genuinely nearest six, not the first six in the array. The old slice()
+  // put the same six cities on every page, which left nine city pages with no
+  // inbound links from their siblings — and made the "Nearby Cities" heading
+  // false (Akron showed as "nearby" on the Westlake page, 30 miles away).
+  // Cities missing coordinates sort last rather than being dropped.
+  const nearbyCities = SERVICE_AREA_HIGHLIGHTS.filter((c) => c.slug !== slug)
+    .map((c) => ({ c, miles: milesBetweenCities(city.name, c.name) ?? Infinity }))
+    .sort((a, b) => a.miles - b.miles)
+    .slice(0, 6)
+    .map((x) => x.c);
 
   const serviceSchema = {
     "@context": "https://schema.org",

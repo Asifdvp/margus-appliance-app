@@ -37,7 +37,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const ogImage = post.coverImage ?? "/images/blogs/blog.webp";
 
   return {
-    title,
+    // absolute: post titles are already long; the root template pushed them
+    // past Google's ~60-character cutoff.
+    title: { absolute: title },
     description,
     openGraph: {
       title,

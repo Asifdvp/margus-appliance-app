@@ -10,7 +10,7 @@ import { SERVICES } from "@/content/services";
 import { canonicalUrl } from "@/shared/lib/seo";
 
 export const metadata: Metadata = {
-  title: "Appliance Repair Services in Cleveland & Parma, OH",
+  title: { absolute: "Appliance Repair Services in Cleveland & Parma, OH" },
   description:
     "Same-day appliance repair in Cleveland & Parma, OH. Refrigerators, washers, dryers, ovens & more. Honest pricing, 180-day warranty. Call (216) 304-0665.",
   openGraph: {

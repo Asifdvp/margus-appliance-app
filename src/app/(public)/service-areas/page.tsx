@@ -12,7 +12,9 @@ import { canonicalUrl } from "@/shared/lib/seo";
 const serviceAreaFaqs = SERVICE_AREA_HUB_FAQS;
 
 export const metadata: Metadata = {
-  title: "Appliance Repair Service Areas — Cleveland, Parma & Surrounding Cities",
+  title: {
+    absolute: "Appliance Repair Service Areas — Cleveland, Parma & Surrounding Cities",
+  },
   description:
     "Margus Appliance serves Cleveland, Parma, Akron, Strongsville, Westlake, and 50+ surrounding cities. Same-day repair, certified technicians.",
   openGraph: {
