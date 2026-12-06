@@ -1,4 +1,5 @@
 import { NextRequest, NextResponse } from "next/server";
+import { sendLeadToTelegram } from "@/shared/lib/telegram";
 
 const MAX_FIELD_LENGTH = 1000;
 
@@ -42,20 +43,9 @@ export async function POST(req: NextRequest) {
     .filter(Boolean)
     .join("\n");
 
-  const tgRes = await fetch(
-    `https://api.telegram.org/bot${process.env.TELEGRAM_BOT_TOKEN}/sendMessage`,
-    {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify({
-        chat_id: process.env.TELEGRAM_CHAT_ID,
-        text: lines,
-        parse_mode: "Markdown",
-      }),
-    }
-  );
-
-  if (!tgRes.ok) {
+  if (!(await sendLeadToTelegram(lines))) {
+    // The enquiry is in the server log either way; the form shows the phone
+    // number so the customer has a working way to reach us.
     return NextResponse.json({ error: "Telegram error" }, { status: 502 });
   }
 

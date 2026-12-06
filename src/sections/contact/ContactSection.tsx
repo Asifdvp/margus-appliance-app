@@ -210,7 +210,11 @@ export function ContactSection() {
 
                 {serverError && (
                   <p role="alert" className="font-manrope text-[13px] text-red-500 text-center">
-                    Something went wrong. Please try again or call us directly.
+                    We couldn&apos;t send your message. Please call us at{" "}
+                    <a href={CONTACT_INFO.phoneHref} className="font-semibold underline">
+                      {CONTACT_INFO.phone}
+                    </a>{" "}
+                    and we&apos;ll take your details over the phone.
                   </p>
                 )}
 
