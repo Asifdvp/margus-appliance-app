@@ -41,8 +41,11 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const city = SERVICE_AREA_HIGHLIGHTS.find((c) => c.slug === slug);
   if (!city) return {};
 
-  const title = `Appliance Repair in ${city.name}, OH | Same-Day Service`;
-  const description = `Same-day appliance repair in ${city.name}, Ohio. Certified technicians, honest upfront pricing, and a 180-day parts & labor warranty. Call (216) 304-0665.`;
+  const title =
+    city.metaTitle ?? `Appliance Repair in ${city.name}, OH | Same-Day Service`;
+  const description =
+    city.metaDescription ??
+    `Same-day appliance repair in ${city.name}, Ohio. Certified technicians, honest upfront pricing, and a 180-day parts & labor warranty. Call (216) 304-0665.`;
 
   return {
     // absolute: the root layout's "%s | Margus Appliance" template added 19

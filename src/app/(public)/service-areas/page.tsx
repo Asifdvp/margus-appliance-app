@@ -12,9 +12,10 @@ import { canonicalUrl } from "@/shared/lib/seo";
 const serviceAreaFaqs = SERVICE_AREA_HUB_FAQS;
 
 export const metadata: Metadata = {
-  title: {
-    absolute: "Appliance Repair Service Areas — Cleveland, Parma & Surrounding Cities",
-  },
+  // "appliance repair near me" is the second most-searched term that finds
+  // this business on Google Maps (361 searches). The old title ran to 70
+  // characters and was cut before it finished naming the cities anyway.
+  title: { absolute: "Appliance Repair Near Cleveland, OH | 58 Cities We Serve" },
   description:
     "Margus Appliance serves Cleveland, Parma, Akron, Strongsville, Westlake, and 50+ surrounding cities. Same-day repair, certified technicians.",
   openGraph: {
