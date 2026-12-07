@@ -242,7 +242,7 @@ export const blogPosts: BlogPost[] = [
     title: "Dishwasher Leaving Dishes Dirty? Try These Fixes First",
     slug: "dishwasher-not-cleaning-dishes",
     date: "18.02.2026",
-    coverImage: "/images/blogs/blog.webp",
+    coverImage: "/images/blogs/dishwasher-not-cleaning-dishes.webp",
     category: "Dishwasher Repair",
     metaTitle: "Dishwasher Not Cleaning Dishes? Try This First",
     metaDescription:
@@ -308,7 +308,7 @@ export const blogPosts: BlogPost[] = [
     title: "When to Repair vs. Replace Your Home Appliance",
     slug: "repair-vs-replace-appliance",
     date: "22.02.2026",
-    coverImage: "/images/blogs/blog.webp",
+    coverImage: "/images/blogs/repair-vs-replace-appliance.webp",
     category: "Expert Advice",
     metaTitle: "Appliance Repair vs. Replace: How to Decide",
     metaDescription:
@@ -440,7 +440,7 @@ export const blogPosts: BlogPost[] = [
     title: "Why Is My Washing Machine Making a Loud Banging Noise?",
     slug: "washing-machine-banging-noise",
     date: "05.03.2026",
-    coverImage: "/images/blogs/blog.webp",
+    coverImage: "/images/blogs/washing-machine-banging-noise.webp",
     category: "Washer Repair",
     metaTitle: "Washer Making a Loud Banging Noise? Here's Why",
     metaDescription:
@@ -506,7 +506,7 @@ export const blogPosts: BlogPost[] = [
     title: "Freezer Frost Buildup: Causes and How to Fix It",
     slug: "freezer-frost-buildup",
     date: "10.03.2026",
-    coverImage: "/images/blogs/blog.webp",
+    coverImage: "/images/blogs/freezer-frost-buildup.webp",
     category: "Freezer Repair",
     metaTitle: "Freezer Frost Buildup: Causes & How to Fix It",
     metaDescription:
@@ -572,7 +572,7 @@ export const blogPosts: BlogPost[] = [
     title: "Oven Not Heating Evenly? Here's What Our Technicians Look For",
     slug: "oven-not-heating-evenly",
     date: "15.03.2026",
-    coverImage: "/images/blogs/blog.webp",
+    coverImage: "/images/blogs/oven-not-heating-evenly.webp",
     category: "Oven Repair",
     metaTitle: "Oven Not Heating Evenly? What Causes It",
     metaDescription:
@@ -639,7 +639,7 @@ export const blogPosts: BlogPost[] = [
     title: "Ice Maker Not Working? Check These Things First",
     slug: "ice-maker-not-working",
     date: "20.03.2026",
-    coverImage: "/images/blogs/blog.webp",
+    coverImage: "/images/blogs/ice-maker-not-working.webp",
     category: "Ice Maker Repair",
     metaTitle: "Ice Maker Not Working? Check These 4 Things",
     metaDescription:
@@ -711,7 +711,7 @@ export const blogPosts: BlogPost[] = [
     title: "How to Prepare Your Appliances for Winter in Cleveland",
     slug: "prepare-appliances-for-winter",
     date: "25.03.2026",
-    coverImage: "/images/blogs/blog.webp",
+    coverImage: "/images/blogs/prepare-appliances-for-winter.webp",
     category: "Maintenance Tips",
     metaTitle: "How to Prepare Your Appliances for Winter",
     metaDescription:
@@ -1116,7 +1116,7 @@ export const blogPosts: BlogPost[] = [
     title: "Refrigerator Leaking Water? How to Find Where It's Coming From",
     slug: "refrigerator-leak-find-source",
     date: "18.09.2026",
-    coverImage: "/images/blogs/refrigerator-leaking-water.webp",
+    coverImage: "/images/blogs/refrigerator-leak-find-source.webp",
     category: "Refrigerator Repair",
     metaTitle: "Refrigerator Leaking? How to Trace the Water Source",
     metaDescription:
