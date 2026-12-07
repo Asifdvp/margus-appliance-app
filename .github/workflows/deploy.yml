@@ -9,21 +9,8 @@ jobs:
   deploy:
     runs-on: ubuntu-latest
 
-    # One deploy at a time. Two overlapping runs share $LIVE.new and $LIVE.old
-    # and share the tarball path, so an interleaving where run A has renamed
-    # the live directory to $LIVE.old and run B then runs its own
-    # `rm -rf "$STAGE" "$OLD"` destroys the live release, the new release and
-    # the rollback copy in one go.
-    #
-    # cancel-in-progress must stay false: cancelling can kill the ssh step
-    # mid-swap, which is the one moment in this script that is not recoverable.
-    concurrency:
-      group: deploy-prod
-      cancel-in-progress: false
-
     env:
       DEPLOY_PATH: /var/www/margus-app
-      RELEASE: release-${{ github.sha }}.tar.gz
 
     steps:
       - uses: actions/checkout@v4
@@ -42,7 +29,7 @@ jobs:
           npm run build
           cp -r public .next/standalone/
           cp -r .next/static .next/standalone/.next/
-          tar czf "$RELEASE" -C .next/standalone .
+          tar czf release.tar.gz -C .next/standalone .
 
       - name: Upload to server
         uses: appleboy/scp-action@v0.1.7
@@ -51,7 +38,7 @@ jobs:
           username: ${{ secrets.SSH_USER }}
           key: ${{ secrets.SSH_PRIVATE_KEY }}
           port: ${{ secrets.SSH_PORT }}
-          source: ${{ env.RELEASE }}
+          source: release.tar.gz
           target: /tmp
 
       - name: Restart app
@@ -67,193 +54,17 @@ jobs:
           key: ${{ secrets.SSH_PRIVATE_KEY }}
           port: ${{ secrets.SSH_PORT }}
           envs: TELEGRAM_BOT_TOKEN,TELEGRAM_CHAT_ID,SERPAPI_API_KEY,SERPAPI_PLACE_ID
-          # Never set script_stop: true on this step. drone-ssh does not add
-          # `set -e` for that flag - it appends an exit-code test after every
-          # line, which would land between `if [ -d "$LIVE" ]; then` and its
-          # body and make this script a syntax error on the only path that
-          # deploys. The `set -e` below covers the whole script instead:
-          # drone-ssh joins the lines and runs them in one remote shell.
-          #
-          # There are no pipelines here on purpose. If you add one, add
-          # `set -o pipefail` with it - but check the login shell is bash
-          # first, because `set -o pipefail` is a usage error in dash and can
-          # take the whole non-interactive shell down with it.
           script: |
             set -e
-
-            LIVE="${{ env.DEPLOY_PATH }}"
-            STAGE="$LIVE.new"
-            OLD="$LIVE.old"
-            FAILED="$LIVE.failed"
-            TARBALL="/tmp/${{ env.RELEASE }}"
-
-            # ssh-action silently omits the export for a secret that is unset
-            # or has been renamed, and `set -u` is not on, so the printf below
-            # would write an empty value, the deploy would still go green, and
-            # the contact form would stop reaching the owner's phone with no
-            # alarm attached to it. Fail loudly instead.
-            for v in TELEGRAM_BOT_TOKEN TELEGRAM_CHAT_ID SERPAPI_API_KEY SERPAPI_PLACE_ID; do
-              eval "val=\${$v:-}"
-              if [ -z "$val" ]; then
-                echo "$v is empty or unset - refusing to deploy" >&2
-                exit 1
-              fi
-            done
-
-            # This script expects $LIVE to be a real directory. As a symlink,
-            # `mv` would move the link and `rm -rf "$OLD"` would then remove
-            # only the link, orphaning the previous release on disk on every
-            # single deploy.
-            if [ -L "$LIVE" ]; then
-              echo "$LIVE is a symlink; this script expects a real directory" >&2
-              exit 1
-            fi
-
-            # Unpack beside the live directory, not into it.
-            #
-            # This used to `cd $LIVE && find . -mindepth 1 -delete` and only
-            # stop pm2 six lines later. Next's standalone server reads
-            # prerendered HTML, static chunks and public assets from disk on
-            # every request, so for the whole delete-plus-extract window the
-            # still-running process was serving from an empty directory -
-            # real 5xx and connection failures, not just downtime. Google
-            # Search Console recorded it: a non-zero "robots.txt unavailable"
-            # bucket (which excludes 404s, so those were genuine server
-            # errors) and a "host had problems in the past" flag.
-            rm -rf "$STAGE" "$OLD"
-            mkdir -p "$STAGE"
-            tar xzf "$TARBALL" -C "$STAGE"
+            mkdir -p ${{ env.DEPLOY_PATH }}
+            cd ${{ env.DEPLOY_PATH }}
+            find . -mindepth 1 -delete
+            tar xzf /tmp/release.tar.gz -C .
+            rm /tmp/release.tar.gz
 
             umask 077
-            printf 'TELEGRAM_BOT_TOKEN=%s\nTELEGRAM_CHAT_ID=%s\nSERPAPI_API_KEY=%s\nSERPAPI_PLACE_ID=%s\n' "$TELEGRAM_BOT_TOKEN" "$TELEGRAM_CHAT_ID" "$SERPAPI_API_KEY" "$SERPAPI_PLACE_ID" > "$STAGE/.env.local"
+            printf 'TELEGRAM_BOT_TOKEN=%s\nTELEGRAM_CHAT_ID=%s\nSERPAPI_API_KEY=%s\nSERPAPI_PLACE_ID=%s\n' "$TELEGRAM_BOT_TOKEN" "$TELEGRAM_CHAT_ID" "$SERPAPI_API_KEY" "$SERPAPI_PLACE_ID" > .env.local
 
-            # Carry over only the SerpApi fetch cache. Next writes that one to
-            # .next/cache/fetch-cache specifically so it survives deploys.
-            #
-            # Deliberately NOT .next/cache/images. That cache key is
-            # hash(CACHE_VERSION, href, width, quality, mimeType) with no hash
-            # of the source file's bytes, and entries are served without any
-            # upstream check until minimumCacheTTL expires - so carrying it
-            # over makes a replaced public/ image under an unchanged URL keep
-            # serving the old optimized bytes. A cold image cache costs CPU on
-            # the first request; carrying it costs stale artwork.
-            #
-            # `|| rm -rf` rather than `|| true`: a half-copied cache entry is
-            # served as a corrupt image, since nothing checks it against its
-            # etag. No cache is better than a truncated one.
-            if [ -d "$LIVE/.next/cache/fetch-cache" ]; then
-              mkdir -p "$STAGE/.next/cache"
-              cp -a "$LIVE/.next/cache/fetch-cache" "$STAGE/.next/cache/" \
-                || rm -rf "$STAGE/.next/cache/fetch-cache"
-            fi
-
-            # Refuse to touch the live directory if the release is incomplete.
-            # .next/static and public arrive from two separate `cp -r` calls in
-            # the Build step, and a release missing either one deploys a site
-            # with no CSS or JS - which looks exactly like an outage to a
-            # visitor. The file count is a backstop against a truncated
-            # tarball; a complete release is ~2390 files, so 1500 leaves room
-            # for dependency churn while still catching a half-extracted tree.
-            #
-            # Everything above this line is reversible; nothing below is.
-            #
-            # Each check reports which file or directory was missing: a bare
-            # `test` that trips `set -e` fails the step with an empty log,
-            # which is the worst possible thing to read at 2am.
-            for f in server.js .next/BUILD_ID .next/required-server-files.json; do
-              if [ ! -f "$STAGE/$f" ]; then
-                echo "release is incomplete: $f is missing - refusing to deploy" >&2
-                exit 1
-              fi
-            done
-            for d in .next/server .next/static public; do
-              if [ ! -d "$STAGE/$d" ]; then
-                echo "release is incomplete: $d/ is missing - refusing to deploy" >&2
-                exit 1
-              fi
-            done
-            n=$(find "$STAGE" -type f | wc -l)
-            if [ "$n" -le 1500 ]; then
-              echo "release has only $n files, expected ~2400 - refusing to deploy" >&2
-              exit 1
-            fi
-
-            # Swap. Two renames on one filesystem ($STAGE, $OLD and $LIVE are
-            # siblings in the same directory, so same filesystem by
-            # construction), which keeps the user-visible gap down to the pm2
-            # restart - 1-3 seconds of connection-refused - instead of the
-            # seconds a 65MB extract takes.
-            #
-            # pm2 must stop BEFORE the rename, not after: standalone server.js
-            # does process.chdir(__dirname) and resolves its dir as an
-            # absolute path, so a process left running across the swap keeps
-            # its in-memory manifests but starts reading the new tree -
-            # mismatched chunk hashes and wrong HTML.
-            #
-            # Do not "simplify" this to `pm2 restart --update-env` either:
-            # that takes the current shell env, which has no PORT or HOSTNAME,
-            # and Next falls back to 0.0.0.0 - listening on every interface
-            # and bypassing Cloudflare.
             pm2 delete margus-app > /dev/null 2>&1 || true
-            if [ -d "$LIVE" ]; then mv "$LIVE" "$OLD"; fi
-            mv "$STAGE" "$LIVE"
-
-            cd "$LIVE"
-
-            if command -v curl > /dev/null 2>&1; then HAVE_CURL=1; else HAVE_CURL=0; fi
-
-            # `pm2 start` only means "forked", not "serving": Next is started
-            # with allowRetry:false, so an occupied port or a bad build exits
-            # immediately while pm2 still reports success - and the
-            # `rm -rf "$OLD"` at the end of this script would then delete the
-            # only copy that still works. Probe over HTTP first, and put the
-            # old release back if the new one will not serve.
-            #
-            # / is the probe target on purpose: it exercises the root layout
-            # and the SerpApi path. /robots.txt would only prove the socket is
-            # open.
-            set +e
             PORT=3000 HOSTNAME=127.0.0.1 pm2 start server.js --name margus-app
-            started=$?
-
-            ok=0
-            if [ "$started" -eq 0 ]; then
-              i=0
-              while [ "$i" -lt 30 ]; do
-                if [ "$HAVE_CURL" -eq 1 ]; then
-                  code=$(curl -s -o /dev/null -w '%{http_code}' --max-time 5 http://127.0.0.1:3000/ 2>/dev/null)
-                else
-                  # node is guaranteed present here - pm2 itself runs on it.
-                  code=$(node -e 'const r=require("http").get({host:"127.0.0.1",port:3000,path:"/",timeout:5000},s=>{console.log(s.statusCode);process.exit(0)});r.on("error",()=>{console.log("000");process.exit(0)});r.on("timeout",()=>{r.destroy();console.log("000");process.exit(0)});' 2>/dev/null)
-                fi
-                if [ "$code" = "200" ]; then ok=1; break; fi
-                i=$((i+1))
-                sleep 1
-              done
-            fi
-
-            if [ "$ok" -ne 1 ]; then
-              if [ -d "$OLD" ]; then
-                echo "new release did not serve 200 on / - rolling back" >&2
-                pm2 delete margus-app > /dev/null 2>&1
-                rm -rf "$FAILED"
-                mv "$LIVE" "$FAILED"
-                mv "$OLD" "$LIVE"
-                cd "$LIVE"
-                PORT=3000 HOSTNAME=127.0.0.1 pm2 start server.js --name margus-app
-                pm2 save
-                echo "ROLLED BACK; the failed build is kept at $FAILED" >&2
-              else
-                echo "new release will not serve and there is no previous release to roll back to" >&2
-              fi
-              exit 1
-            fi
-            set -e
-
             pm2 save
-
-            # Only now, with the new release proven to serve. The tarball is
-            # kept until here so a failure above can be retried without
-            # re-running the whole build.
-            rm -rf "$OLD" "$FAILED"
-            rm -f "$TARBALL"
