@@ -81,6 +81,12 @@ export const ALL_SERVICE_AREAS: ServiceArea[] = [
   { name: "Cleveland Heights", coords: [41.52, -81.5568] },
   { name: "North Ridgeville", coords: [41.3895, -82.0174] },
   { name: "Westlake", coords: [41.4553, -81.9179] },
+  // Has its own /service-areas page but was missing here, so geo.ts could not
+  // resolve it: its "miles from our Parma shop" line never rendered, and the
+  // distance-sorted "Nearby Cities" block treated it as infinitely far — on
+  // every page, including its own. It is 2.8 miles from Westlake, the nearest
+  // of all the city pages to it.
+  { name: "North Olmsted", coords: [41.4151, -81.9235] },
   { name: "North Royalton", coords: [41.3156, -81.7246] },
   { name: "Avon Lake", coords: [41.5053, -82.0282] },
   { name: "Avon", coords: [41.4512, -82.0354] },

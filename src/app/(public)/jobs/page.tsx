@@ -7,7 +7,7 @@ import { RECENT_JOBS } from "@/content/recent-jobs";
 import { canonicalUrl } from "@/shared/lib/seo";
 
 export const metadata: Metadata = {
-  title: "Completed Appliance Repair Jobs — Cleveland & Parma",
+  title: { absolute: "Completed Appliance Repair Jobs — Cleveland & Parma" },
   description:
     "Browse real completed appliance repair jobs by Margus Appliance in Cleveland, Parma & Greater Cleveland. See our certified technicians' work.",
   openGraph: {

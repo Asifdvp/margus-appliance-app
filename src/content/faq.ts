@@ -23,7 +23,7 @@ export const faqs: FaqItem[] = [
     id: "coverage-area",
     question: "What areas do you serve?",
     answer:
-      "We serve Cleveland, Parma, Lakewood, Strongsville, Euclid, Solon, Westlake, North Olmsted, and surrounding Greater Cleveland communities from our Parma, Ohio base.",
+      "We serve 58 cities across Greater Cleveland from our Parma, Ohio base. Our service areas page lists every city we cover, with the driving distance from the shop.",
   },
   {
     id: "warranty",

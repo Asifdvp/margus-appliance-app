@@ -19,25 +19,37 @@ function FaqRow({
 }) {
   return (
     <div className={cn("bg-[#F6F6F6] transition-colors mt-4 p-3 rounded-xl ")}>
-      <button
-        onClick={onToggle}
-        aria-expanded={isOpen}
-        aria-controls={`faq-answer-${faq.id}`}
-        className="flex w-full items-center justify-between gap-2 md:gap-4  text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand"
-      >
-        <span
-          className={cn(
-            "font-bold text-[15px] leading-5.5 font-work-sans transition-all lg:text-[24px] lg:leading-7.5",
-            isOpen ? "text-dark" : "text-grey",
-          )}
+      {/*
+        The question is a real heading, not a styled span. These questions are
+        the only place on a city page where an appliance and the city appear
+        together in a phrase a searcher would type ("Who repairs dryers in
+        Westlake?") — as spans they contributed nothing to the document
+        outline. The <h3> wraps the button rather than sitting inside it:
+        interactive content inside a heading is fine, a heading inside a
+        button is not, and this is the ARIA accordion pattern.
+        h3 because every FAQ section is introduced by its own h2.
+      */}
+      <h3>
+        <button
+          onClick={onToggle}
+          aria-expanded={isOpen}
+          aria-controls={`faq-answer-${faq.id}`}
+          className="flex w-full items-center justify-between gap-2 md:gap-4  text-left focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand"
         >
-          {faq.question}
-        </span>
+          <span
+            className={cn(
+              "font-bold text-[15px] leading-5.5 font-work-sans transition-all lg:text-[24px] lg:leading-7.5",
+              isOpen ? "text-dark" : "text-grey",
+            )}
+          >
+            {faq.question}
+          </span>
 
-        <span aria-hidden className="shrink-0 cursor-pointer">
-          {isOpen ? <FaqMinusIcon /> : <FaqPlusIcon />}
-        </span>
-      </button>
+          <span aria-hidden className="shrink-0 cursor-pointer">
+            {isOpen ? <FaqMinusIcon /> : <FaqPlusIcon />}
+          </span>
+        </button>
+      </h3>
 
       {/* smooth height via grid trick — no JS height calc needed */}
       <div

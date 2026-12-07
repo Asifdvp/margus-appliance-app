@@ -178,18 +178,12 @@ export const SERVICES: Service[] = [
     commonProblemsNote:
       "If your problem isn't listed here, call us anyway — our diagnostic visit will pinpoint the exact issue.",
     brandsText:
-      "We repair all major washing machine brands, including Whirlpool, Samsung, LG, Maytag, GE, Bosch, Speed Queen, Frigidaire, and Kenmore washers.",
+      "We repair all major washing machine brands, including Whirlpool, Samsung, LG, Maytag, GE, Bosch, Speed Queen, Frigidaire, and Kenmore washers — high-efficiency front-loaders with digital control boards and dependable older top-loaders alike.",
     sections: [
       {
         heading: "Why Isn't Your Washer Working Right?",
         paragraphs: [
           "A washer that won't spin or drain usually traces back to a worn drive belt, a clogged drain pump, a failing door latch, or an electrical control fault. A machine that leaks or shakes often has a loose hose, a worn shock absorber, or an unbalanced load. Ignoring these symptoms can turn a simple fix into a costlier repair — or a flooded laundry room. Our technicians serving Cleveland and Parma diagnose the exact mechanical or electrical cause instead of guessing at symptoms.",
-        ],
-      },
-      {
-        heading: "Washer Brands We Repair",
-        paragraphs: [
-          "We service all major washing machine brands, including Samsung, LG, Whirlpool, GE, Maytag, Bosch, Kenmore, and Frigidaire. Whether it's a high-efficiency front-loader with a digital control board or a dependable older top-loader, our technicians carry the diagnostic knowledge and common parts to fix most problems on the first visit.",
         ],
       },
       {

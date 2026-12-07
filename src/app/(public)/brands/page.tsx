@@ -8,7 +8,7 @@ import { brands } from "@/content/brands";
 import { canonicalUrl } from "@/shared/lib/seo";
 
 export const metadata: Metadata = {
-  title: "Appliance Brands We Repair — Whirlpool, Samsung, LG & More",
+  title: { absolute: "Appliance Brands We Repair — Whirlpool, Samsung, LG & More" },
   description:
     "Margus Appliance repairs all major brands — Whirlpool, Samsung, LG, GE, Bosch, KitchenAid, and more. Certified technicians in Cleveland & Parma.",
   openGraph: {
@@ -60,12 +60,17 @@ const breadcrumbSchema = {
 const brandsListSchema = {
   "@context": "https://schema.org",
   "@type": "ItemList",
-  itemListElement: brands.map((brand, i) => ({
-    "@type": "ListItem",
-    position: i + 1,
-    name: brand.name,
-    url: `https://margusappliancerepair.com/brands/${brand.id}`,
-  })),
+  // Only brands with `intro` have a page — brands/[slug] sets
+  // dynamicParams = false, so listing all 16 here published 11 ItemList
+  // URLs that 404. Same guard as BrandsList, sitemap.ts and generateStaticParams.
+  itemListElement: brands
+    .filter((b) => b.intro)
+    .map((brand, i) => ({
+      "@type": "ListItem",
+      position: i + 1,
+      name: brand.name,
+      url: `https://margusappliancerepair.com/brands/${brand.id}`,
+    })),
 };
 
 export default function BrandsPage() {

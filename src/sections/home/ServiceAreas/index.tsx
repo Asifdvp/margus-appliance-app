@@ -19,11 +19,10 @@ export function ServiceAreas() {
           </h2>
           <div>
             <p className="font-manrope text-[15px] leading-5.5 text-secondary md:text-[18px] md:leading-7 md:mb-4">
-              We proudly serve Cleveland, Parma, Lakewood, Strongsville, Euclid,
-              Solon, Westlake, North Olmsted, and communities across Greater
-              Cleveland — providing fast, same-day repair for refrigerators,
-              washers, dryers, ovens, and other household appliances, keeping
-              your home running without interruption.
+              We serve 58 cities across Greater Cleveland from our Parma shop —
+              refrigerators, washers, dryers, ovens, cooktops, dishwashers,
+              freezers and ice makers, with same-day visits wherever the
+              schedule allows.
             </p>
             <Link
               href="/service-areas"

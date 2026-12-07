@@ -30,9 +30,9 @@ export async function Hero() {
           <p className="max-w-lg text-[16px] leading-6.5 lg:text-[18px] lg:leading-7 text-secondary font-manrope font-normal mb-2 md:mb-2">
             Margus Appliance Repair is a local, family-owned team providing
             fast, same-day repair for refrigerators, washers, dryers, ovens,
-            and more across Cleveland, Parma, Lakewood, and all of Greater
-            Cleveland, Ohio. Honest, upfront pricing and a 180&#8209;day
-            parts &amp; labor warranty.
+            cooktops, dishwashers, freezers and ice makers across Cleveland,
+            Parma and all of Greater Cleveland, Ohio. Honest, upfront pricing
+            and a 180&#8209;day parts &amp; labor warranty.
           </p>
           <p className="text-brand text-[16px] leading-6.5 md:text-[20px] md:leading-8 font-bold font-manrope mb-5 md:mb-12">
             Honest, upfront pricing{" "}

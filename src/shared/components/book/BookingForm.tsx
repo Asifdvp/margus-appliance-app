@@ -2,6 +2,7 @@
 
 import { useState } from "react";
 import { SERVICES } from "@/content/services";
+import { CONTACT_INFO } from "@/constants";
 import RightArrowIcon from "@/shared/icons/right-arrow.svg";
 import { cn } from "@/shared/lib/utils";
 import { BookingField } from "./BookingField";
@@ -197,7 +198,11 @@ export function BookingForm({ onSuccess }: Props) {
 
       {serverError && (
         <p role="alert" className="font-manrope text-[13px] text-red-500 text-center">
-          Something went wrong. Please try again or call us directly.
+          We couldn&apos;t send your request. Please call us at{" "}
+          <a href={CONTACT_INFO.phoneHref} className="font-semibold underline">
+            {CONTACT_INFO.phone}
+          </a>{" "}
+          and we&apos;ll book you over the phone.
         </p>
       )}
 

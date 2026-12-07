@@ -18,6 +18,11 @@ function toISODate(dateStr: string): string {
   return `${year}-${month}-${day}T00:00:00Z`;
 }
 
+// Without this, an unknown slug triggers a full on-demand render — which runs
+// the root layout, and therefore its SerpApi call — before reaching notFound().
+// Googlebot sends a lot of 404s here. /brands and /service-areas already set it.
+export const dynamicParams = false;
+
 export async function generateStaticParams() {
   return blogPosts.map((post) => ({ slug: post.slug }));
 }
@@ -32,7 +37,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const ogImage = post.coverImage ?? "/images/blogs/blog.webp";
 
   return {
-    title,
+    // absolute: post titles are already long; the root template pushed them
+    // past Google's ~60-character cutoff.
+    title: { absolute: title },
     description,
     openGraph: {
       title,
@@ -65,7 +72,9 @@ export default async function BlogDetailPage({ params }: Props) {
     headline: post.title,
     description: post.excerpt ?? post.title,
     datePublished: toISODate(post.date),
-    dateModified: toISODate(post.date),
+    dateModified: post.updated
+      ? `${post.updated}T00:00:00Z`
+      : toISODate(post.date),
     url: `https://margusappliancerepair.com/blog/${slug}`,
     image: post.coverImage
       ? `https://margusappliancerepair.com${post.coverImage}`

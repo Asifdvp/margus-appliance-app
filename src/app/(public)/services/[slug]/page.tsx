@@ -8,6 +8,10 @@ type Props = {
   params: Promise<{ slug: string }>;
 };
 
+// Unknown slugs must 404 from disk, not trigger an on-demand render that runs
+// the root layout's SerpApi call first.
+export const dynamicParams = false;
+
 export async function generateStaticParams() {
   return SERVICES.map((service) => ({ slug: service.id }));
 }
@@ -20,7 +24,9 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     service.metaTitle ?? `${service.title} in Cleveland & Parma`;
   const description = service.metaDescription ?? service.description;
   return {
-    title,
+    // absolute: the root layout template added " | Margus Appliance" (19
+    // chars), pushing every service title to 68-73 — past Google's ~60 cutoff.
+    title: { absolute: title },
     description,
     openGraph: {
       title,

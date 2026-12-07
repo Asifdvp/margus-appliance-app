@@ -112,7 +112,7 @@ export const RECENT_JOBS: RecentJob[] = [
     location: "Brecksville",
     date: "02.07.2026",
     problem: "Freezer section not cooling",
-    brand: "subzero",
+    brand: "sub-zero",
     heroTitle: "Sub-Zero Refrigerator Repair in Brecksville — Freezer Not Cooling",
     badges: [
       "Same-day diagnosis",

@@ -4,7 +4,7 @@ import { ContactSection } from "@/sections/contact/ContactSection";
 import { canonicalUrl } from "@/shared/lib/seo";
 
 export const metadata: Metadata = {
-  title: "Contact Us — Book Same-Day Appliance Repair in Cleveland",
+  title: { absolute: "Contact Us — Book Same-Day Appliance Repair in Cleveland" },
   description:
     "Contact Margus Appliance for same-day appliance repair in Cleveland, Parma, and surrounding areas. Call (216) 304-0665 or send a message — we respond fast.",
   openGraph: {

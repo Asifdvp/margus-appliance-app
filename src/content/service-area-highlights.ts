@@ -14,6 +14,17 @@ export type ServiceAreaHighlight = {
   /** Links the blurb to a real completed job in that city, when we have one. */
   jobSlug?: string;
   jobLabel?: string;
+  /**
+   * Overrides the generic "Appliance Repair in {City}, OH | Same-Day Service"
+   * title and its description. Set these only for a city whose own GSC data
+   * shows appliance-qualified demand, and name only the appliances that
+   * demand covers — a city page ranking 5-10 for "cooktop repair westlake"
+   * earns no clicks when the snippet never says "cooktop". Cities with no
+   * measured appliance+city demand keep the generic pair rather than being
+   * given a list the data does not support.
+   */
+  metaTitle?: string;
+  metaDescription?: string;
 };
 
 export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
@@ -47,6 +58,11 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "Cleveland",
     slug: "cleveland",
+    // Washer 532, fridge 496, dishwasher 243 impressions / 90 days.
+    // Dishwasher is the market's highest-CPC term and sat at position 24.
+    metaTitle: "Cleveland Appliance Repair | Washer, Fridge & Dishwasher",
+    metaDescription:
+      "Washer, refrigerator, dishwasher and oven repair across Cleveland, OH. Same-day visits from our Parma shop. $89 diagnostic, waived with the repair.",
     text: "Cleveland is our busiest area outside Parma. From older two-family homes on the East Side to newer builds near Ohio City, we cover refrigerator, washer, dryer, and oven repair across the whole city, usually with same-day availability.",
     jobSlug: "refrigerator-repair-cleveland",
     jobLabel: "See the Cleveland refrigerator repair",
@@ -116,6 +132,11 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "Westlake",
     slug: "westlake",
+    // Oven 54, stove 28, cooktop 26, dryer 22. Westlake is a cooking-appliance
+    // city; washers are its weakest family despite the blurb leading with one.
+    metaTitle: "Westlake Appliance Repair | Oven, Cooktop, Stove & Dryer",
+    metaDescription:
+      "Oven, cooktop, stove and dryer repair in Westlake, OH. Most faults fixed in one visit. $89 diagnostic, waived with the repair. 180-day warranty.",
     text: "A Westlake customer called us when their washer stopped filling with water partway through a cycle. It's a common fault we see in this area, and one our technicians can usually diagnose and fix in a single visit.",
     jobSlug: "washer-repair-westlake",
     jobLabel: "See the Westlake washer repair",
@@ -143,6 +164,12 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "Avon Lake",
     slug: "avon-lake",
+    // Avon is a separate city with no page of its own, and this page already
+    // absorbs its demand: "dryer repair avon" alone is 121 impressions at
+    // position 10.85. Naming Avon in the title is cheaper than a new page.
+    metaTitle: "Avon Lake & Avon Appliance Repair | Dryer, Oven & Fridge",
+    metaDescription:
+      "Dryer, oven and refrigerator repair in Avon Lake and Avon, OH. Same-day visits, $89 diagnostic waived with the repair, 180-day warranty.",
     text: "In Avon Lake, one of our more recent calls was a dishwasher that ran a full cycle but wouldn't drain afterward — a clogged drain hose turned out to be the cause, and it was resolved the same day.",
     jobSlug: "dishwasher-repair-avon-lake",
     jobLabel: "See the Avon Lake dishwasher repair",
@@ -248,6 +275,12 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "Akron",
     slug: "akron",
+    // Refrigerator is the only appliance family Akron measures (75
+    // impressions). At position 22.8 the title alone will not fix this page,
+    // but naming what people actually search for costs nothing.
+    metaTitle: "Akron Appliance Repair | Refrigerator, Washer & Dryer",
+    metaDescription:
+      "Refrigerator, washer and dryer repair in Akron, OH. Same-day and next-day visits, $89 diagnostic waived with the repair, 180-day warranty.",
     text: "Akron is on the far edge of our coverage area, so we schedule appointments there a little further out than closer suburbs, but the same certified technicians, upfront pricing, and 180-day warranty apply.",
     faqs: [
       {

@@ -33,6 +33,10 @@ function getGalleryImages(jobId: string): string[] {
     .map((f) => `/images/recent-jobs/${jobId}/${f}`);
 }
 
+// Unknown slugs must 404 from disk, not trigger an on-demand render that runs
+// the root layout's SerpApi call first. Googlebot still requests stale job URLs.
+export const dynamicParams = false;
+
 export function generateStaticParams() {
   return RECENT_JOBS.map((job) => ({ slug: job.slug }));
 }
@@ -50,7 +54,8 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
     `${job.problem ? job.problem + ". " : ""}See how our certified technicians diagnosed and repaired it in ${job.location ?? "Cleveland"}, Ohio. Same-day appliance repair — call today.`;
 
   return {
-    title,
+    // absolute: job titles carry brand + appliance + city and need the room.
+    title: { absolute: title },
     description,
     openGraph: {
       title,

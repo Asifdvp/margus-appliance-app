@@ -9,6 +9,7 @@ import { CTABanner } from "@/sections/shared/CTABanner";
 import { SERVICE_AREA_FAQS } from "@/content/service-areas";
 import { SERVICE_AREA_HIGHLIGHTS } from "@/content/service-area-highlights";
 import { canonicalUrl, SITE_URL } from "@/shared/lib/seo";
+import { milesBetweenCities, milesFromParma } from "@/shared/lib/geo";
 
 type Props = { params: Promise<{ slug: string }> };
 
@@ -18,6 +19,20 @@ type Props = { params: Promise<{ slug: string }> };
 export const dynamicParams = false;
 
 export function generateStaticParams() {
+  // A city page without coordinates in ALL_SERVICE_AREAS fails silently: its
+  // "miles from our Parma shop" line disappears and the distance-sorted
+  // nearby-cities block treats it as infinitely far, on its own page and on
+  // every other. North Olmsted shipped that way unnoticed. Fail the build.
+  const missing = SERVICE_AREA_HIGHLIGHTS.filter(
+    (c) => milesFromParma(c.name) === null,
+  ).map((c) => c.name);
+  if (missing.length) {
+    throw new Error(
+      `No coordinates in ALL_SERVICE_AREAS for: ${missing.join(", ")}. ` +
+        `Add them to src/content/service-areas.ts.`,
+    );
+  }
+
   return SERVICE_AREA_HIGHLIGHTS.map((city) => ({ slug: city.slug }));
 }
 
@@ -26,11 +41,17 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const city = SERVICE_AREA_HIGHLIGHTS.find((c) => c.slug === slug);
   if (!city) return {};
 
-  const title = `Appliance Repair in ${city.name}, OH | Same-Day Service`;
-  const description = `Same-day appliance repair in ${city.name}, Ohio. Certified technicians, honest upfront pricing, and a 180-day parts & labor warranty. Call (216) 304-0665.`;
+  const title =
+    city.metaTitle ?? `Appliance Repair in ${city.name}, OH | Same-Day Service`;
+  const description =
+    city.metaDescription ??
+    `Same-day appliance repair in ${city.name}, Ohio. Certified technicians, honest upfront pricing, and a 180-day parts & labor warranty. Call (216) 304-0665.`;
 
   return {
-    title,
+    // absolute: the root layout's "%s | Margus Appliance" template added 19
+    // characters, pushing this to 70 — Google truncates around 55-60, so the
+    // end of every city title was never shown.
+    title: { absolute: title },
     description,
     openGraph: {
       title,
@@ -61,7 +82,16 @@ export default async function CityServiceAreaPage({ params }: Props) {
   const city = SERVICE_AREA_HIGHLIGHTS.find((c) => c.slug === slug);
   if (!city) notFound();
 
-  const nearbyCities = SERVICE_AREA_HIGHLIGHTS.filter((c) => c.slug !== slug).slice(0, 6);
+  // Genuinely nearest six, not the first six in the array. The old slice()
+  // put the same six cities on every page, which left nine city pages with no
+  // inbound links from their siblings — and made the "Nearby Cities" heading
+  // false (Akron showed as "nearby" on the Westlake page, 30 miles away).
+  // Cities missing coordinates sort last rather than being dropped.
+  const nearbyCities = SERVICE_AREA_HIGHLIGHTS.filter((c) => c.slug !== slug)
+    .map((c) => ({ c, miles: milesBetweenCities(city.name, c.name) ?? Infinity }))
+    .sort((a, b) => a.miles - b.miles)
+    .slice(0, 6)
+    .map((x) => x.c);
 
   const serviceSchema = {
     "@context": "https://schema.org",
