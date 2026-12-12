@@ -361,15 +361,423 @@ export const brands: Brand[] = [
       },
     ],
   },
-  // id doubles as the URL slug. Every query is "sub zero" / "sub-zero",
-  // so the hyphen matters; free to change while this brand has no page.
-  { id: "sub-zero",   name: "Sub-Zero",   logo: "/images/brands/subzero.webp" },
+  // id doubles as the URL slug: every query is "sub zero" / "sub-zero".
+  // This page also covers Wolf (same company); /brands/wolf redirects here.
+  {
+    id: "sub-zero",
+    name: "Sub-Zero",
+    logo: "/images/brands/subzero.webp",
+    description: "Sub-Zero and Wolf appliance repair in Cleveland & Parma",
+    heroTitle: "Sub-Zero & Wolf Appliance Repair in Cleveland & Parma",
+    metaTitle: "Sub-Zero Repair & Wolf Range Repair | Cleveland & Parma",
+    metaDescription: "Sub-Zero refrigerator or freezer not cooling? Wolf range or oven not heating? In-home Sub-Zero and Wolf repair in Cleveland & Parma, OH.",
+    badges: [
+      "Same-day service",
+      "$89 diagnostic, waived with repair",
+      "180-day parts & labor warranty",
+    ],
+    intro: [
+      "Sub-Zero refrigerators and Wolf ranges are built into the kitchen, and a new built-in unit costs far more than most repairs, so fixing one is usually the right call. Both brands come from Sub-Zero Group in Madison, Wisconsin, which is why so many kitchens have them side by side.",
+      "Margus Appliance Repair is family-owned and based in Parma. We diagnose Sub-Zero and Wolf appliances in your kitchen, agree the price with you before starting, and cover the repair for 180 days, parts and labor.",
+    ],
+    preProblemsSections: [
+      {
+        heading: "How a Sub-Zero Stays Cold",
+        paragraphs: [
+          "Sub-Zero refrigerator-freezers use dual refrigeration: the refrigerator and the freezer each have their own sealed cooling system and their own compressor. That is why one side can stop cooling while the other stays cold, and why a Sub-Zero repair starts with finding out which of the two systems failed.",
+        ],
+      },
+      {
+        heading: "Sub-Zero and Wolf Appliances We Repair",
+        paragraphs: [],
+        list: [
+          "Sub-Zero Classic (built-in), Pro and Designer refrigerators and freezers",
+          "Wolf dual fuel and gas ranges",
+          "Wolf wall ovens",
+          "Wolf cooktops and rangetops",
+        ],
+      },
+    ],
+    commonProblems: [
+      "Sub-Zero freezer warm while the refrigerator stays cold, or the other way around",
+      "Sub-Zero not cooling, frost building up, or the ice maker not making ice",
+      "Water leaking from a Sub-Zero refrigerator",
+      "Wolf burners clicking nonstop or not lighting",
+      "Wolf oven not heating, heating unevenly, or not holding temperature",
+    ],
+    commonProblemsNote: "On a recent Sub-Zero call in Brecksville, the freezer had stopped cooling while the refrigerator section was fine. The freezer's compressor had failed; we replaced it, and the freezer was cooling again the same visit.",
+    sections: [
+      {
+        heading: "Sub-Zero & Wolf Repair Around Cleveland",
+        paragraphs: [
+          "We repair Sub-Zero and Wolf appliances in Parma, Cleveland, Cleveland Heights, Beachwood, Euclid, South Euclid, Mentor, Hudson, Strongsville, Brecksville and the communities around them.",
+        ],
+        links: [
+          { href: "/services/refrigerator-repair", label: "Refrigerator repair" },
+          { href: "/services/freezer-repair", label: "Freezer repair" },
+          { href: "/services/oven-repair", label: "Oven repair" },
+          { href: "/blog/freezer-frost-buildup", label: "Why frost builds up in a freezer" },
+        ],
+      },
+    ],
+    closingText: [
+      "Call (216) 304-0665 to schedule Sub-Zero or Wolf repair.",
+    ],
+    faqs: [
+      {
+        id: "freezer-warm",
+        question: "Why is my Sub-Zero freezer not cooling when the fridge is cold?",
+        answer: "A Sub-Zero has two separate cooling systems, so one side can fail on its own. The usual causes are a failed freezer compressor, a freezer fan motor, or a defrost problem on the freezer side. We test the freezer's system on-site to find the part that stopped.",
+      },
+      {
+        id: "worth-repairing",
+        question: "Is it worth repairing a Sub-Zero instead of replacing it?",
+        answer: "Usually, yes. Sub-Zero refrigerators are built-in, high-value appliances, and their parts and sealed systems can be repaired. You get the repair price before any work begins, so you can weigh it against the cost of a new built-in unit.",
+      },
+      {
+        id: "wolf",
+        question: "Do you repair Wolf ranges and ovens too?",
+        answer: "Yes. We repair Wolf ranges, wall ovens, cooktops and rangetops, including burners that won't light and ovens that won't heat or hold their temperature.",
+      },
+      {
+        id: "cost",
+        question: "How much does Sub-Zero or Wolf repair cost?",
+        answer: "It varies a lot: a fan motor costs far less than a compressor, so we quote after diagnosing. The $89 diagnostic is waived when you go ahead with the repair.",
+      },
+    ],
+  },
   { id: "thermador",  name: "Thermador",  logo: "/images/brands/thermador.webp" },
-  { id: "kitchenaid", name: "KitchenAid", logo: "/images/brands/kitchenAid.webp" },
-  { id: "maytag",     name: "Maytag",     logo: "/images/brands/maytag.webp" },
-  { id: "frigidaire", name: "Frigidaire", logo: "/images/brands/frigidaire.webp" },
+  {
+    id: "kitchenaid",
+    name: "KitchenAid",
+    logo: "/images/brands/kitchenAid.webp",
+    description: "KitchenAid dishwasher and appliance repair in Cleveland & Parma",
+    heroTitle: "KitchenAid Dishwasher & Appliance Repair in Cleveland & Parma",
+    metaTitle: "KitchenAid Dishwasher & Appliance Repair Cleveland, OH",
+    metaDescription: "KitchenAid dishwasher not draining or drying? We also repair KitchenAid refrigerators, ranges and wall ovens in Cleveland & Parma. 180-day warranty.",
+    badges: [
+      "Same-day service",
+      "$89 diagnostic, waived with repair",
+      "180-day parts & labor warranty",
+    ],
+    intro: [
+      "Dishwashers are the KitchenAid appliance people around Cleveland most often need repaired, followed by refrigerators, ranges and wall ovens. KitchenAid has belonged to Whirlpool Corporation since 1986, and its major appliances share engineering and many parts with Whirlpool's own, so the weak spots are well known and parts are easy to source.",
+      "Margus Appliance Repair is a family-owned company in Parma. We come to you, find the cause, and give you the price before any work starts. Every repair is covered for 180 days, parts and labor.",
+    ],
+    preProblemsSections: [
+      {
+        heading: "KitchenAid Appliances We Repair",
+        paragraphs: [],
+        list: [
+          "KitchenAid dishwashers",
+          "KitchenAid refrigerators, including built-in and French-door models",
+          "KitchenAid gas and electric ranges and stoves",
+          "KitchenAid wall ovens and cooktops",
+          "KitchenAid ice makers",
+        ],
+      },
+    ],
+    commonProblems: [
+      "Dishwasher not draining, with water left in the bottom",
+      "Dishwasher not drying, or leaving a film or food on the dishes",
+      "Refrigerator not cooling, or the ice maker not making ice",
+      "Gas stove burners clicking or not lighting",
+      "Wall oven or range not heating or not reaching temperature",
+      "Touch controls not responding or showing an error",
+    ],
+    commonProblemsNote: "Before you call about a KitchenAid dishwasher that won't drain, lift out the filter under the bottom rack and rinse it. A clogged filter is one of the most common causes of standing water. If the filter is clean and the water still sits, the drain pump or hose needs to be checked.",
+    sections: [
+      {
+        heading: "KitchenAid Repair Across Greater Cleveland",
+        paragraphs: [
+          "We repair KitchenAid appliances in Cleveland, Parma, Westlake, Rocky River, Bay Village, Solon, Beachwood, Cleveland Heights, Hudson and nearby communities.",
+        ],
+        links: [
+          { href: "/services/dishwasher-repair", label: "Dishwasher repair" },
+          { href: "/blog/dishwasher-not-cleaning-dishes", label: "Dishwasher not cleaning dishes" },
+          { href: "/services/stove-repair", label: "Stove & cooktop repair" },
+          { href: "/services/oven-repair", label: "Oven repair" },
+        ],
+      },
+    ],
+    closingText: [
+      "Call (216) 304-0665 for KitchenAid dishwasher or appliance repair in Cleveland and Parma.",
+    ],
+    faqs: [
+      {
+        id: "made-by-whirlpool",
+        question: "Is KitchenAid made by Whirlpool?",
+        answer: "Yes. Whirlpool Corporation has owned KitchenAid since 1986. KitchenAid dishwashers, refrigerators and ranges share engineering and many parts with Whirlpool models, which keeps parts easy to find.",
+      },
+      {
+        id: "dishwasher-not-draining",
+        question: "Why is my KitchenAid dishwasher not draining?",
+        answer: "Most often it's a clogged filter, a blocked drain hose or garbage-disposal connection, or a failed drain pump. If the dishwasher was just hooked up to a new disposal, the knockout plug inside the disposal's inlet may never have been removed.",
+      },
+      {
+        id: "not-drying",
+        question: "Why are my dishes still wet after a KitchenAid cycle?",
+        answer: "First make sure the rinse aid dispenser is filled and the drying option is turned on. If the dishes still come out wet, the heating element, the drying fan or the control that runs them may have failed, and that takes an on-site test.",
+      },
+      {
+        id: "stoves-ovens",
+        question: "Do you repair KitchenAid gas stoves and wall ovens?",
+        answer: "Yes. We repair KitchenAid gas and electric ranges, wall ovens and cooktops, from burners that click but won't light to ovens that won't heat or hold their temperature.",
+      },
+    ],
+  },
+  {
+    id: "maytag",
+    name: "Maytag",
+    logo: "/images/brands/maytag.webp",
+    description: "Maytag washer, dryer and appliance repair in Cleveland & Parma",
+    heroTitle: "Maytag Washer & Dryer Repair in Cleveland & Parma",
+    metaTitle: "Maytag Washer & Dryer Repair Cleveland & Parma",
+    metaDescription: "Maytag washer not draining or dryer not heating? We repair Maytag washers, dryers, dishwashers and fridges in Cleveland & Parma. 180-day warranty.",
+    badges: [
+      "Same-day service",
+      "$89 diagnostic, waived with repair",
+      "180-day parts & labor warranty",
+    ],
+    intro: [
+      "Maytag built its name on washers and dryers, and those are still the Maytag appliances people most often need fixed: a top-loader that won't drain, a washer that stops before the spin, a dryer that tumbles but stays cold. Since 2006 Maytag has been part of Whirlpool Corporation, so a modern Maytag shares much of its design and many parts with Whirlpool machines.",
+      "We're a family-owned repair company in Parma. A technician comes to your home, finds the cause, and tells you the price before any work starts, and every repair carries our 180-day parts and labor warranty.",
+    ],
+    preProblemsSections: [
+      {
+        heading: "Maytag Appliances We Repair",
+        paragraphs: [],
+        list: [
+          "Maytag top-load washers, including Bravos and Centennial models",
+          "Maytag front-load washers",
+          "Maytag gas and electric dryers",
+          "Maytag dishwashers",
+          "Maytag refrigerators",
+          "Maytag ranges and ovens",
+        ],
+      },
+    ],
+    commonProblems: [
+      "Washer won't drain, or leaves clothes soaking wet",
+      "Washer won't spin, or the lid lock stops the cycle from starting",
+      "Washer leaking, or banging during the spin cycle",
+      "Dryer runs but doesn't heat, or needs two cycles to dry a load",
+      "Dishwasher not draining or leaving dishes dirty",
+      "Refrigerator not cooling or ice maker not filling",
+    ],
+    commonProblemsNote: "If your Maytag dryer has stopped heating, check that the vent hose isn't crushed or packed with lint. A blocked vent is the most common reason a thermal fuse blows, and a new fuse will blow again if the vent stays blocked.",
+    sections: [
+      {
+        heading: "Maytag Repair in Parma, Cleveland and Nearby",
+        paragraphs: [
+          "We fix Maytag washers and dryers in Parma, Cleveland, Lakewood, Parma Heights, North Royalton, Strongsville, Brecksville, Independence and the rest of Greater Cleveland. Same-day appointments are often available.",
+        ],
+        links: [
+          { href: "/services/washer-repair", label: "Washer repair" },
+          { href: "/services/dryer-repair", label: "Dryer repair" },
+          { href: "/blog/washing-machine-wont-drain", label: "Washer won't drain? Try this first" },
+          { href: "/blog/dryer-not-heating", label: "Why a dryer stops heating" },
+        ],
+      },
+    ],
+    closingText: [
+      "Call (216) 304-0665 to book Maytag washer or dryer repair.",
+    ],
+    faqs: [
+      {
+        id: "made-by-whirlpool",
+        question: "Is Maytag made by Whirlpool?",
+        answer: "Yes. Whirlpool Corporation bought Maytag in 2006, and today's Maytag washers, dryers and kitchen appliances share engineering and many parts with Whirlpool models. Parts are widely available as a result.",
+      },
+      {
+        id: "washer-not-draining",
+        question: "Why won't my Maytag washer drain?",
+        answer: "The usual causes are a clogged drain pump filter, a kinked or blocked drain hose, or a failed drain pump. Many front-loaders have a small filter door at the bottom front; clean that first. If the water still won't go down, the pump or its wiring needs testing.",
+      },
+      {
+        id: "dryer-not-heating",
+        question: "Why is my Maytag dryer running but not heating?",
+        answer: "On an electric dryer, the usual suspects are a blown thermal fuse, a failed heating element, or a tripped breaker on one side of the 240-volt circuit. On a gas dryer it's often the igniter or the gas valve coils. A clogged vent is behind many of these failures, so it should be cleared as part of the repair.",
+      },
+      {
+        id: "cost",
+        question: "What does a Maytag repair cost?",
+        answer: "It depends on the part, so we quote after diagnosing. The diagnostic visit is $89 and is waived if you go ahead with the repair, and you see the full price before we start.",
+      },
+    ],
+  },
+  {
+    id: "frigidaire",
+    name: "Frigidaire",
+    logo: "/images/brands/frigidaire.webp",
+    description: "Frigidaire refrigerator and appliance repair in Cleveland & Parma",
+    heroTitle: "Frigidaire Refrigerator & Appliance Repair in Cleveland & Parma",
+    metaTitle: "Frigidaire Refrigerator & Appliance Repair Cleveland",
+    metaDescription: "Frigidaire refrigerator not cooling or ice maker not working? We repair Frigidaire fridges, dishwashers, ovens & ranges in Cleveland & Parma, OH.",
+    badges: [
+      "Same-day service",
+      "$89 diagnostic, waived with repair",
+      "180-day parts & labor warranty",
+    ],
+    intro: [
+      "Frigidaire is part of the Electrolux group and one of the most common appliance brands in American kitchens. Refrigerator trouble is the most common reason people look for Frigidaire repair: a freezer that frosts over, a fresh-food section that warms up, or an ice maker that quits. Frigidaire also built many Kenmore refrigerators over the years (Kenmore model numbers starting with 253), so the same designs turn up under both names.",
+      "Margus Appliance Repair is family-owned and based in Parma. We diagnose in your home, quote before we start, and stand behind every repair with a 180-day parts and labor warranty.",
+    ],
+    preProblemsSections: [
+      {
+        heading: "Frigidaire Appliances We Repair",
+        paragraphs: [],
+        list: [
+          "Frigidaire refrigerators and freezers, including Gallery and Professional models",
+          "Frigidaire ice makers",
+          "Frigidaire dishwashers",
+          "Frigidaire ranges, ovens and cooktops",
+          "Frigidaire washers and dryers",
+        ],
+      },
+    ],
+    commonProblems: [
+      "Refrigerator not cooling while the freezer still works",
+      "Freezer frosting over, or a noisy evaporator fan",
+      "Ice maker not making ice, or water not dispensing",
+      "Water leaking inside the fridge or onto the floor",
+      "Dishwasher not draining or leaving dishes dirty",
+      "Oven or range not heating, or burners not lighting",
+    ],
+    commonProblemsNote: "When a Frigidaire fridge is warm but the freezer is still cold, the cause is usually airflow rather than the compressor. A defrost fault lets frost build up on the evaporator, and the frost blocks the cold air that feeds the fresh-food side.",
+    sections: [
+      {
+        heading: "Frigidaire Repair Around Greater Cleveland",
+        paragraphs: [
+          "We repair Frigidaire appliances in Cleveland, Parma, Lakewood, Westlake, North Olmsted, Berea, Brook Park, Strongsville, Euclid and nearby communities.",
+        ],
+        links: [
+          { href: "/services/refrigerator-repair", label: "Refrigerator repair" },
+          { href: "/services/ice-maker-repair", label: "Ice maker repair" },
+          { href: "/blog/refrigerator-not-cooling", label: "Refrigerator not cooling: common causes" },
+          { href: "/blog/ice-maker-not-working", label: "Ice maker not working" },
+        ],
+      },
+    ],
+    closingText: [
+      "Call (216) 304-0665 for Frigidaire refrigerator or appliance repair in Cleveland and Parma.",
+    ],
+    faqs: [
+      {
+        id: "who-makes",
+        question: "Who makes Frigidaire appliances?",
+        answer: "Frigidaire is part of Electrolux. Frigidaire also built many Kenmore refrigerators: if your Kenmore's model number starts with 253, it's a Frigidaire design, and we repair it the same way.",
+      },
+      {
+        id: "not-cooling",
+        question: "Why is my Frigidaire refrigerator not cooling?",
+        answer: "The most common causes are dirty condenser coils, a failed evaporator or condenser fan, and a defrost problem that lets frost block the airflow. Less often it's the compressor or another sealed-system part. We test these on-site, starting with the most likely.",
+      },
+      {
+        id: "ice-maker",
+        question: "Why did my Frigidaire ice maker stop making ice?",
+        answer: "Check that the water line isn't kinked and that the freezer is cold enough, around 0°F. If both are fine, the usual causes are a failed water inlet valve, a frozen fill tube, or a faulty ice maker assembly.",
+      },
+      {
+        id: "cost",
+        question: "How much is a Frigidaire repair?",
+        answer: "We price each job after diagnosing it, because the cost depends on the part. The $89 diagnostic is waived when you approve the repair, and the price is agreed before work begins.",
+      },
+    ],
+  },
   { id: "speed-queen", name: "Speed Queen", logo: "/images/brands/speedQueen.webp" },
   { id: "wolf",       name: "Wolf",       logo: "/images/brands/wolf.webp" },
   { id: "viking",     name: "Viking",     logo: "/images/brands/viking.webp" },
-  { id: "kenmore",    name: "Kenmore",    logo: "/images/brands/kenmore.webp" },
+  {
+    id: "kenmore",
+    name: "Kenmore",
+    logo: "/images/brands/kenmore.webp",
+    description: "Kenmore washer, dryer and appliance repair in Cleveland & Parma",
+    heroTitle: "Kenmore Appliance Repair in Cleveland & Parma",
+    metaTitle: "Kenmore Washer, Dryer & Appliance Repair | Cleveland",
+    metaDescription: "Kenmore washer, dryer or refrigerator acting up? We check who built your Kenmore and fix it in your home in Cleveland & Parma. 180-day warranty.",
+    badges: [
+      "Same-day service",
+      "$89 diagnostic, waived with repair",
+      "180-day parts & labor warranty",
+    ],
+    intro: [
+      "Kenmore was Sears' own brand, but Sears never built the appliances itself. Whirlpool, LG, Frigidaire and other manufacturers made them under the Kenmore name, so two Kenmore washers can be completely different machines inside. That's why the first thing we look at on a Kenmore call is the model number: it tells us who built the appliance and which parts it takes.",
+      "We're a family-owned repair company based in Parma, serving Cleveland and Greater Cleveland. You get the diagnosis and the price in your home before any work starts, and the repair is covered for 180 days, parts and labor.",
+    ],
+    preProblemsSections: [
+      {
+        heading: "Who Built Your Kenmore?",
+        paragraphs: [
+          "The three digits before the dot in a Kenmore model number identify the manufacturer. The most common prefixes:",
+        ],
+        list: [
+          "106: Whirlpool (refrigerators)",
+          "110: Whirlpool (washers and dryers)",
+          "665: Whirlpool (dishwashers)",
+          "795: LG (refrigerators)",
+          "253: Frigidaire (refrigerators)",
+        ],
+        note: "Look for the label inside the refrigerator's fresh-food section, under a top-load washer's lid, inside the dryer's door frame, or along the edge of the dishwasher door. A prefix is a strong clue rather than a guarantee, so we confirm the maker on-site.",
+      },
+      {
+        heading: "Kenmore Appliances We Repair",
+        paragraphs: [],
+        list: [
+          "Kenmore and Kenmore Elite washers and dryers",
+          "Kenmore refrigerators and freezers",
+          "Kenmore dishwashers",
+          "Kenmore ranges and ovens",
+        ],
+      },
+    ],
+    commonProblems: [
+      "Washer not draining, not spinning, or stopping mid-cycle",
+      "Dryer not heating, or taking more than one cycle to dry",
+      "Dryer producing heat while it's switched off, which is urgent",
+      "Refrigerator not cooling, or the ice maker not working",
+      "Dishwasher not draining or not cleaning",
+      "Oven or range burners not heating",
+    ],
+    commonProblemsNote: "A dryer that heats while the drum is stopped has no airflow to carry the heat away. Switch it off at the breaker and call. On a recent Kenmore dryer in Shaker Heights, the cause was a heating element shorted to ground; we replaced it the same day.",
+    sections: [
+      {
+        heading: "Kenmore Repair Across Greater Cleveland",
+        paragraphs: [
+          "We repair Kenmore appliances in Cleveland, Parma, Shaker Heights, Lakewood, Garfield Heights, Maple Heights, Strongsville, Euclid and nearby communities. Having the model number ready when you call helps us bring the right part.",
+        ],
+        links: [
+          { href: "/services/washer-repair", label: "Washer repair" },
+          { href: "/services/dryer-repair", label: "Dryer repair" },
+          { href: "/services/refrigerator-repair", label: "Refrigerator repair" },
+          { href: "/jobs/kenmore-dryer-heating-without-starting-shaker-heights", label: "The Shaker Heights Kenmore dryer repair" },
+        ],
+      },
+    ],
+    closingText: [
+      "Call (216) 304-0665 to schedule Kenmore appliance repair in Cleveland and Parma.",
+    ],
+    faqs: [
+      {
+        id: "who-makes",
+        question: "Who makes Kenmore appliances?",
+        answer: "Kenmore appliances are built by other manufacturers. Whirlpool has been the biggest supplier, especially of refrigerators, washers, dryers and dishwashers, while LG and Frigidaire built many others. The first three digits of the model number tell you which: 106, 110 and 665 are Whirlpool, 795 is LG, and 253 is Frigidaire.",
+      },
+      {
+        id: "parts",
+        question: "Can you still get parts for a Kenmore?",
+        answer: "In most cases, yes. A Kenmore uses the parts of the company that built it, so a Whirlpool-built Kenmore takes Whirlpool parts and an LG-built one takes LG parts. Parts for very old models can be harder to find, and we'll tell you up front if that's the case.",
+      },
+      {
+        id: "dryer-heats-off",
+        question: "My Kenmore dryer heats while it's off. Is that dangerous?",
+        answer: "Yes, treat it as urgent. With the drum stopped, no air moves through the dryer, so the heat has nowhere to go. Turn the dryer off at the breaker and have it inspected; a heating element shorted to ground is a common cause.",
+      },
+      {
+        id: "cost",
+        question: "What does Kenmore repair cost?",
+        answer: "That depends on what failed and who built your Kenmore, so we quote after the diagnosis. The diagnostic is $89, waived if you go ahead with the repair.",
+      },
+    ],
+  },
 ];

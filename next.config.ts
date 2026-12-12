@@ -39,19 +39,13 @@ const nextConfig: NextConfig = {
         destination: "/brands",
         permanent: true,
       },
-      // Kenmore and Wolf are repaired brands that are getting their own
-      // pages (Wolf as part of a Sub-Zero & Wolf page). Until those pages
-      // ship, send visitors to the hub with a temporary (307) redirect, then
-      // delete these two entries when the pages go live.
-      {
-        source: "/brands/kenmore",
-        destination: "/brands",
-        permanent: false,
-      },
+      // Wolf and Sub-Zero are one company, and Wolf is covered on the
+      // Sub-Zero page. (/brands/kenmore, also in the 404 report, now has its
+      // own page.)
       {
         source: "/brands/wolf",
-        destination: "/brands",
-        permanent: false,
+        destination: "/brands/sub-zero",
+        permanent: true,
       },
     ];
   },
