@@ -137,12 +137,23 @@ export default async function RootLayout({
           src="https://www.googletagmanager.com/gtag/js?id=G-DFS4YRDR0T"
           strategy="afterInteractive"
         />
+        {/* Calls are the main way customers book, but GA4 never saw them.
+            The click listener below catches every tel: link on the site
+            (header, emergency bar, sticky mobile button, page bodies) and
+            sends "phone_call_click". Mark it as a key event in GA4
+            (Admin -> Events) so calls count as conversions. */}
         <Script id="google-analytics" strategy="afterInteractive">
           {`
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
             gtag('config', 'G-DFS4YRDR0T');
+            document.addEventListener('click', function (e) {
+              var t = e.target;
+              var a = t && t.closest ? t.closest('a[href^="tel:"]') : null;
+              if (!a) return;
+              gtag('event', 'phone_call_click', { link_url: a.getAttribute('href') });
+            });
           `}
         </Script>
         <script
@@ -152,7 +163,12 @@ export default async function RootLayout({
         <BookingModalProvider>
           <Emergency />
           <Navbar />
-          {children}
+          {/* Every page's content sits in one <main> landmark (only the home
+              page had one). flex-col keeps children laid out exactly as they
+              were when they sat directly in <body>. */}
+          <main id="main-content" className="flex flex-col">
+            {children}
+          </main>
           <Footer />
           <MobileStickyCTA />
         </BookingModalProvider>
