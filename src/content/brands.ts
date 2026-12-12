@@ -7,9 +7,9 @@ export const brands: Brand[] = [
     logo: "/images/brands/lg.webp",
     description: "Certified LG appliance repair in Cleveland & Parma",
     heroTitle: "LG Appliance Repair in Cleveland & Parma",
-    metaTitle: "LG Appliance Repair Cleveland & Parma | Same-Day Service",
+    metaTitle: "LG Washer, Dryer & Appliance Repair | Cleveland & Parma",
     metaDescription:
-      "Same-day LG appliance repair in Cleveland & Parma, OH. Refrigerators, washers, compressors & more. 180-day warranty. Call (216) 304-0665.",
+      "LG washer showing OE or UE? Dryer flashing d80? Same-day LG washer, dryer and refrigerator repair in Cleveland & Parma, OH. 180-day warranty.",
     badges: [
       "Same-day service",
       "$89 diagnostic, waived with repair",
@@ -42,6 +42,28 @@ export const brands: Brand[] = [
       "LG's Linear Compressor and Direct Drive systems are known failure points on some models, so an experienced diagnosis saves you time and money.",
     sections: [
       {
+        heading: "LG Washer Repair: OE, UE, LE and PE Codes",
+        paragraphs: [
+          "An LG washer usually tells you what's wrong before it gives up. OE means it can't drain, most often because of a kinked drain hose or a clogged drain pump filter. UE means the load is out of balance; one heavy item or a very small load can cause it. LE means the motor is locked or can't turn the drum, and PE means the washer isn't getting a correct water-level reading.",
+          "If a code keeps coming back after you've checked the hose and the filter, the pump, the pressure sensor or the motor needs testing. PE in particular isn't always the sensor itself; the hose and wiring behind it fail too.",
+        ],
+        links: [
+          { href: "/services/washer-repair", label: "Washer repair" },
+          { href: "/jobs/lg-washer-pe-error-parma", label: "An LG PE error we fixed in Parma" },
+        ],
+      },
+      {
+        heading: "LG Dryer Repair: Flow Sense Codes and No Heat",
+        paragraphs: [
+          "Codes d75, d80, d90 and d95 are LG's Flow Sense warnings: the exhaust is about 75, 80, 90 or 95 percent blocked. Clearing the vent run usually clears the code, and on a gas dryer d80 can also mean the dryer isn't getting gas.",
+          "A dryer that tumbles but stays cold is a different problem. On electric models the usual causes are a blown thermal fuse or a failed heater; on gas models, the igniter or the gas valve coils.",
+        ],
+        links: [
+          { href: "/services/dryer-repair", label: "Dryer repair" },
+          { href: "/blog/dryer-not-heating", label: "Why a dryer stops heating" },
+        ],
+      },
+      {
         heading: "LG Repair Across Greater Cleveland",
         paragraphs: [
           "We provide LG appliance repair throughout Cleveland, Parma, Lakewood, Strongsville, Euclid, Solon, Westlake, North Olmsted, Cleveland Heights, and surrounding communities.",
@@ -70,6 +92,12 @@ export const brands: Brand[] = [
         answer:
           "Our diagnostic fee is $89, waived when you proceed with the repair. You'll get a clear, upfront price before any work begins.",
       },
+      {
+        id: "dryer-d80",
+        question: "What does d80 mean on an LG dryer?",
+        answer:
+          "It means the dryer's exhaust is about 80 percent blocked; d75, d90 and d95 mean the same at 75, 90 and 95 percent. Clean the lint screen and the vent all the way to the outside wall. On gas models, d80 can also mean the dryer isn't getting gas.",
+      },
     ],
   },
   {
@@ -78,9 +106,9 @@ export const brands: Brand[] = [
     logo: "/images/brands/samsung.webp",
     description: "Certified Samsung appliance repair in Cleveland & Parma",
     heroTitle: "Samsung Appliance Repair in Cleveland & Parma",
-    metaTitle: "Samsung Appliance Repair Cleveland & Parma | Same-Day",
+    metaTitle: "Samsung Fridge, Washer & Appliance Repair | Cleveland",
     metaDescription:
-      "Same-day Samsung appliance repair in Cleveland & Parma, OH. Refrigerators, washers, ice makers & more. 180-day warranty. Call (216) 304-0665.",
+      "Samsung fridge not cooling or ice maker frozen? Washer showing 5C or UE? Same-day Samsung repair in Cleveland & Parma, OH. 180-day warranty.",
     badges: [
       "Same-day service",
       "$89 diagnostic, waived with repair",
@@ -113,6 +141,29 @@ export const brands: Brand[] = [
       "Samsung's electronics and sensors are common failure points, so accurate diagnosis matters — we identify the real fault instead of replacing parts by guesswork.",
     sections: [
       {
+        heading: "Samsung Refrigerator Repair: Ice Makers and Warm Fridges",
+        paragraphs: [
+          "Two Samsung refrigerator complaints come up more than any others. The first is ice: on French-door models the ice maker sits in the refrigerator section rather than the freezer, and ice can build up around it until it jams or water starts leaking.",
+          "The second is a fresh-food section that warms up while the freezer stays cold. Samsung's Twin Cooling models cool the fridge and the freezer with separate evaporator coils, so frost on the fridge-side coil can warm the fridge without affecting the freezer at all.",
+        ],
+        links: [
+          { href: "/services/refrigerator-repair", label: "Refrigerator repair" },
+          { href: "/services/ice-maker-repair", label: "Ice maker repair" },
+          { href: "/blog/ice-maker-not-working", label: "Ice maker not working" },
+        ],
+      },
+      {
+        heading: "Samsung Washer and Dryer Codes",
+        paragraphs: [
+          "On Samsung washers, 5C, 5E, SE and nd all mean the water isn't draining, usually because of a clogged pump filter or a kinked hose. UE and Ub mean the load is unbalanced. dC is model-dependent: an unbalanced load on some washers, a door problem on others.",
+          "On Samsung dryers, hE means the dryer is running too hot. The most common cause is a clogged lint screen or vent, which traps heat in the drum.",
+        ],
+        links: [
+          { href: "/services/washer-repair", label: "Washer repair" },
+          { href: "/services/dryer-repair", label: "Dryer repair" },
+        ],
+      },
+      {
         heading: "Samsung Repair Across Greater Cleveland",
         paragraphs: [
           "We provide Samsung appliance repair throughout Cleveland, Parma, Lakewood, Strongsville, Euclid, Solon, Westlake, North Olmsted, Cleveland Heights, and surrounding communities.",
@@ -141,6 +192,12 @@ export const brands: Brand[] = [
         answer:
           "Our diagnostic fee is $89, waived when you proceed with the repair. You'll get a clear, upfront price before any work begins.",
       },
+      {
+        id: "5c-code",
+        question: "What does 5C mean on a Samsung washer?",
+        answer:
+          "5C, like 5E, SE and nd, is a no-drain error: the water isn't leaving the tub fast enough, or at all. Check the drain hose for kinks and clean the pump filter. If the code comes back, the drain pump or its control needs testing.",
+      },
     ],
   },
   {
@@ -149,9 +206,9 @@ export const brands: Brand[] = [
     logo: "/images/brands/ge.webp",
     description: "Certified GE appliance repair in Cleveland & Parma",
     heroTitle: "GE Appliance Repair in Cleveland & Parma",
-    metaTitle: "GE Appliance Repair Cleveland & Parma | Same-Day Service",
+    metaTitle: "GE Washer, Dishwasher & Appliance Repair | Cleveland",
     metaDescription:
-      "Same-day GE appliance repair in Cleveland & Parma, OH. Refrigerators, washers, GE Profile & Café. 180-day warranty. Call (216) 304-0665.",
+      "GE washer not spinning or draining? Dishwasher not cleaning? Same-day GE, GE Profile and Café appliance repair in Cleveland & Parma, OH.",
     badges: [
       "Same-day service",
       "$89 diagnostic, waived with repair",
@@ -184,6 +241,27 @@ export const brands: Brand[] = [
       "GE's electronic control boards are a common failure point across its appliance lines — our technicians diagnose these accurately and carry commonly needed parts.",
     sections: [
       {
+        heading: "GE Washer Repair",
+        paragraphs: [
+          "GE washer problems usually fall into three groups: the washer won't drain, it won't spin, or it bangs and shifts during the spin cycle. Drain and spin faults tend to come from the drain pump, the lid lock on top-loaders, or the drive system. Banging on a top-loader usually means worn suspension that lets the tub knock against the cabinet.",
+        ],
+        links: [
+          { href: "/services/washer-repair", label: "Washer repair" },
+          { href: "/blog/washing-machine-banging-noise", label: "Why a washer bangs during spin" },
+          { href: "/blog/washing-machine-wont-drain", label: "Washer won't drain? Try this first" },
+        ],
+      },
+      {
+        heading: "GE Dishwasher and Refrigerator Repair",
+        paragraphs: [
+          "Standing water in a GE dishwasher usually means a clogged filter or a weak drain pump, while dishes that come out dirty point to blocked spray arms or a circulation pump that has lost pressure. On GE refrigerators, the most common complaint is a warm fresh-food section, which is usually a defrost or fan fault rather than the compressor.",
+        ],
+        links: [
+          { href: "/services/dishwasher-repair", label: "Dishwasher repair" },
+          { href: "/services/refrigerator-repair", label: "Refrigerator repair" },
+        ],
+      },
+      {
         heading: "GE Repair Across Greater Cleveland",
         paragraphs: [
           "We provide GE appliance repair throughout Cleveland, Parma, Lakewood, Strongsville, Euclid, Solon, Westlake, North Olmsted, Cleveland Heights, and surrounding communities.",
@@ -212,6 +290,12 @@ export const brands: Brand[] = [
         answer:
           "Our diagnostic fee is $89, waived when you proceed with the repair. You'll get a clear, upfront price before any work begins.",
       },
+      {
+        id: "washer-wont-spin",
+        question: "Why won't my GE washer spin?",
+        answer:
+          "The usual causes are an unbalanced load, a lid lock that won't engage on a top-load model, a drain problem that leaves too much water in the tub, or a worn drive part. If spreading the load out doesn't help, the lid lock and the drain are the first things to test.",
+      },
     ],
   },
   {
@@ -220,9 +304,9 @@ export const brands: Brand[] = [
     logo: "/images/brands/bosch.webp",
     description: "Certified Bosch appliance repair in Cleveland & Parma",
     heroTitle: "Bosch Appliance Repair in Cleveland & Parma",
-    metaTitle: "Bosch Appliance Repair Cleveland & Parma | Same-Day Service",
+    metaTitle: "Bosch Dishwasher & Appliance Repair Cleveland, OH",
     metaDescription:
-      "Same-day Bosch appliance repair in Cleveland & Parma, OH. Dishwashers, refrigerators & more. 180-day warranty. Call (216) 304-0665.",
+      "Bosch dishwasher showing E24 or E25, not draining or not drying? Same-day Bosch repair in Cleveland & Parma, OH. 180-day parts & labor warranty.",
     badges: [
       "Same-day service",
       "$89 diagnostic, waived with repair",
@@ -253,6 +337,25 @@ export const brands: Brand[] = [
       "Bosch appliances use precise European engineering and often need brand-specific parts, so our technicians diagnose carefully and source the right components.",
     sections: [
       {
+        heading: "Bosch Dishwasher Codes E24 and E25",
+        paragraphs: [
+          "Both codes mean the dishwasher can't drain. E24 usually points to a blocked filter or a kinked or clogged drain hose; if a garbage disposal was just installed, its knockout plug may still be in place. E25 means the drain pump itself is blocked or its cover is loose.",
+          "Clean the filter first. If the code returns, the pump and the rest of the drain path need to be checked.",
+        ],
+        links: [
+          { href: "/services/dishwasher-repair", label: "Dishwasher repair" },
+        ],
+      },
+      {
+        heading: "Why Bosch Dishes Come Out Wet",
+        paragraphs: [
+          "Most Bosch dishwashers dry by condensation instead of an exposed heating element, so plastic items often come out wet even when nothing is broken. Keep the rinse aid dispenser filled. If glasses and plates come out wet too, the rinse aid dispenser or the heating system may have failed.",
+        ],
+        links: [
+          { href: "/blog/dishwasher-not-cleaning-dishes", label: "Dishwasher not cleaning dishes" },
+        ],
+      },
+      {
         heading: "Bosch Repair Across Greater Cleveland",
         paragraphs: [
           "We provide Bosch appliance repair throughout Cleveland, Parma, Lakewood, Strongsville, Euclid, Solon, Westlake, North Olmsted, Cleveland Heights, and surrounding communities.",
@@ -281,6 +384,12 @@ export const brands: Brand[] = [
         answer:
           "Our diagnostic fee is $89, waived when you proceed with the repair. You'll get a clear, upfront price before any work begins.",
       },
+      {
+        id: "e24",
+        question: "What does E24 mean on a Bosch dishwasher?",
+        answer:
+          "E24 means water isn't draining. Clean the filter, check the drain hose for kinks, and if the dishwasher was just connected to a new disposal, make sure the knockout plug was removed. E25 is related: the drain pump is blocked or its cover is loose.",
+      },
     ],
   },
   { id: "electrolux", name: "Electrolux", logo: "/images/brands/electrolux.webp" },
@@ -291,9 +400,9 @@ export const brands: Brand[] = [
     logo: "/images/brands/whirlpool.webp",
     description: "Certified Whirlpool appliance repair in Cleveland & Parma",
     heroTitle: "Whirlpool Appliance Repair in Cleveland & Parma",
-    metaTitle: "Whirlpool Appliance Repair Cleveland & Parma",
+    metaTitle: "Whirlpool Appliance Repair Cleveland | Washers, Dishwashers",
     metaDescription:
-      "Same-day Whirlpool appliance repair in Cleveland & Parma, OH. $89 diagnostic waived with repair, 180-day warranty. Call today!",
+      "Whirlpool washer showing F5 E3, or dishwasher not draining? Same-day Whirlpool appliance repair in Cleveland & Parma. $89 diagnostic waived with repair.",
     badges: [
       "Same-day service",
       "$89 diagnostic, waived with repair",
@@ -328,6 +437,27 @@ export const brands: Brand[] = [
         note: "Because Whirlpool also manufactures Maytag, KitchenAid, and Amana, many parts and components are shared across these brands — so our technicians are well-stocked to handle most Whirlpool repairs in a single visit.",
       },
       {
+        heading: "Whirlpool Dishwasher Repair",
+        paragraphs: [
+          "Water left in the tub of a Whirlpool dishwasher usually means the filter assembly under the lower rack is clogged, the drain hose is kinked, or the pump has stopped. Gritty or dirty dishes point to the same filter or to blocked spray arms. Dishes that are clean but wet at the end of the cycle point to rinse aid, the heating element, or the control that runs it.",
+        ],
+        links: [
+          { href: "/services/dishwasher-repair", label: "Dishwasher repair" },
+          { href: "/blog/dishwasher-not-cleaning-dishes", label: "Dishwasher not cleaning dishes" },
+        ],
+      },
+      {
+        heading: "Whirlpool Washer Repair: F5 E3 and Other Codes",
+        paragraphs: [
+          "On Whirlpool top-load washers, F5 E3 means a lid lock problem: the washer can't confirm the lid is locked, so it won't spin. Unplugging the washer for a few minutes sometimes clears it. If it comes back, the lid lock assembly usually has to be replaced.",
+          "Drain problems, a washer that won't spin, and banging during the spin are the other common Whirlpool washer repairs.",
+        ],
+        links: [
+          { href: "/services/washer-repair", label: "Washer repair" },
+          { href: "/blog/washing-machine-wont-drain", label: "Washer won't drain? Try this first" },
+        ],
+      },
+      {
         heading: "Whirlpool Repair Across Greater Cleveland",
         paragraphs: [
           "We provide Whirlpool appliance repair throughout the Greater Cleveland area, including Cleveland, Parma, Lakewood, Strongsville, Euclid, Solon, Westlake, North Olmsted, Cleveland Heights, and surrounding communities.",
@@ -358,6 +488,12 @@ export const brands: Brand[] = [
         question: "What warranty covers Whirlpool repairs?",
         answer:
           "Every completed Whirlpool repair is backed by our 180-day warranty on both parts and labor.",
+      },
+      {
+        id: "f5e3",
+        question: "What does F5 E3 mean on a Whirlpool washer?",
+        answer:
+          "On top-load washers, F5 E3 is a lid lock error: the washer can't confirm the lid is locked. Unplug it for a few minutes to reset the control. If the code returns, the lid lock assembly usually needs to be replaced.",
       },
     ],
   },
