@@ -293,7 +293,7 @@ export const SERVICES: Service[] = [
         list: [
           "LG d80, d90, d95 — the machine has measured the exhaust duct as 80, 90 or 95 percent blocked",
           "LG tE1, tE2 — thermistor fault in the heat circuit",
-          "Samsung HE or HE1 — heating error, element or thermostat side",
+          "Samsung HC or hE — the dryer is running too hot, usually a clogged lint screen or vent; on electric models, low supply voltage can trigger it too",
           "Samsung tS or tO — temperature sensor shorted or open",
           "Samsung dC, LG dE — door switch not reading closed, so the cycle will not start",
           "Whirlpool and Maytag F22 — exhaust thermistor out of range",

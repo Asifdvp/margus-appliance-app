@@ -231,46 +231,150 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: "4",
-    title: "Dryer Not Heating? Here's What Might Be Wrong",
+    title: "Dryer Not Heating? How to Fix a Dryer That Runs but Stays Cold",
     slug: "dryer-not-heating",
     date: "14.02.2026",
+    updated: "2026-12-13",
     coverImage: "/images/blogs/dryer-not-heating.webp",
     category: "Dryer Repair",
-    metaTitle: "Dryer Not Heating? 4 Common Causes & Fixes",
+    metaTitle: "Dryer Not Heating? 10 Causes to Check, in Order",
     metaDescription:
-      "Dryer running but not heating? It's usually a blown thermal fuse, clogged vent, or failed heating element. Learn the causes and when to call a pro.",
+      "Dryer tumbling but not getting hot? Check the heat setting, both breakers or the gas valve, and the vent first, then the fuse, element or gas valve coils.",
     excerpt:
-      "A dryer that tumbles but produces no heat is one of the most common repair calls we receive. The cause is almost always one of these five things.",
+      "A dryer that tumbles without heat is rarely beyond repair. Here are the ten causes in the order worth checking them, from the settings, breakers, gas valve and vent you can check yourself to the parts inside, plus what the LG, Samsung and Whirlpool heat codes mean.",
     relatedServiceId: "dryer-repair",
     content: [
       {
         paragraphs: [
+          "If your dryer tumbles but stays cold, start with the checks that need no tools: make sure a heated cycle is selected, reset both breakers on an electric dryer or check that the gas valve is open on a gas one, clean the lint screen, and feel for warm air at the vent outside. If all of that checks out, a part inside the cabinet has failed, usually the thermal fuse or thermal cutoff, the heating element, or on a gas dryer the igniter or the gas valve coils.",
           "When your dryer runs but doesn't heat, clothes come out damp no matter how long the cycle runs. The issue is almost always mechanical or electrical — and usually fixable without replacing the whole appliance.",
+          "The ten causes below are in the order worth checking them, cheapest and quickest first.",
         ],
       },
       {
-        heading: "Blown Thermal Fuse",
+        heading: "1. A No-Heat Setting Is Selected",
         paragraphs: [
-          "The thermal fuse is a one-time safety device that cuts power to the heating element if the dryer overheats. Once it blows, the dryer runs but produces no heat. It's inexpensive to replace but requires locating the correct part for your model.",
+          "Air Only, Air Fluff and No Heat settings tumble the load with room-temperature air on purpose, and on some dryers the temperature is a separate button that's easy to bump. Some dryers also keep tumbling without heat after the cycle ends. Whirlpool's Wrinkle Shield, for example, can tumble the load on and off for up to two hours with no heat, which feels like a broken heater if you open the door partway through.",
+          "To test the heat properly, empty the drum, choose a timed cycle on high heat and run it for five minutes. Then open the door and feel inside. If it's warm, the heater works and the problem is airflow or the load. If it's cold, keep going down this list.",
         ],
       },
       {
-        heading: "Clogged Vent Line",
+        heading: "2. Half the Breaker Has Tripped (Electric Dryers)",
+        paragraphs: [
+          "An electric dryer runs on 240 volts through two 30-amp circuits: one runs the motor, the other the heating element. If only one side trips, the drum still turns and the display still lights up, but the element gets nothing. A double breaker that has tripped on one side can look switched on at a glance.",
+          "Turn the dryer's breaker fully off, then back on. In a house with a fuse panel, the dryer runs on two fuses and one can blow without the other, so check both. If the breaker trips again straight away, leave it off and call, because something is drawing more current than it should.",
+        ],
+      },
+      {
+        heading: "3. The Gas Is Off (Gas Dryers)",
+        paragraphs: [
+          "Behind a gas dryer there's a shutoff valve on the supply pipe. When the handle runs in line with the pipe, the gas is on; when it sits across the pipe, the gas is off. Valves get closed when a dryer is pulled out for cleaning, new flooring or vent work, and nobody remembers to open them again. The drum tumbles normally either way.",
+          "If you smell gas at any point, don't flip switches or try to light anything. Leave the house and call your gas utility from outside.",
+        ],
+      },
+      {
+        heading: "4. A Lint Screen That Looks Clean but Isn't",
+        paragraphs: [
+          "Clean the lint screen after every load. A packed screen slows the air the dryer needs to carry heat and moisture out of the drum, so loads take longer even when the heater is fine.",
+          "Dryer sheets also leave a waxy film on the mesh that's hard to see. Every six months, scrub the screen with a nylon brush, hot water and a little liquid detergent, then let it dry completely before it goes back in.",
+        ],
+      },
+      {
+        heading: "5. A Clogged or Crushed Vent Line",
         paragraphs: [
           "A blocked exhaust vent is the number-one cause of thermal fuse failure. If you don't clear the vent after replacing the fuse, the new fuse will blow again. Clean your dryer vent at least once a year.",
+          "The quickest check is outside. Run the dryer on a heated cycle for five to ten minutes, then hold your hand under the exhaust hood on the outside wall. You should feel a strong, warm stream of air and see the flap open. Weak air, or none at all, means lint, a bird's nest or a crushed section somewhere along the run. After a heavy snowfall, make sure the hood isn't buried; fire safety groups, including the NFPA, single out snow-covered vent flaps.",
+          "Then look behind the dryer. Pushing it back against the wall can flatten the duct, and white plastic or thin foil ducting crushes easily. Whirlpool recommends replacing either with 4-inch rigid or flexible metal duct. Length matters too: the International Residential Code allows 35 feet of duct, minus 5 feet for each 90-degree elbow and 2.5 feet for each 45, and many dryer manuals set a shorter limit, so go by whichever is lower. A run with three 90-degree turns is already down to 20 feet.",
+        ],
+        links: [
+          { href: "/brands/lg", label: "LG dryer flashing d80? What it means" },
         ],
       },
       {
-        heading: "Failed Heating Element (Electric Dryers)",
+        heading: "6. Too Big a Load, or Clothes That Are Still Soaking",
+        paragraphs: [
+          "A dryer can heat perfectly and still leave clothes damp. Fill the drum no more than about three-quarters full so the clothes have room to tumble and air can move through them. A wet comforter or a heap of bath towels can need two cycles even in a healthy dryer.",
+          "If clothes come out of the washer dripping, the dryer isn't the problem. A washer that doesn't drain or spin properly hands the dryer far more water than it's built to remove. Run a drain-and-spin cycle and feel the clothes: they should be damp, not wet.",
+        ],
+        links: [
+          { href: "/blog/washing-machine-wont-drain", label: "Washer leaving clothes soaking wet? Start here" },
+          { href: "/services/washer-repair", label: "Washer repair" },
+        ],
+      },
+      {
+        heading: "7. A Blown Thermal Fuse or Thermal Cutoff",
+        paragraphs: [
+          "The thermal fuse is a one-time safety device that cuts power to the heating element if the dryer overheats. Once it blows, the dryer runs but produces no heat. It's inexpensive to replace but requires locating the correct part for your model.",
+          "Which part cuts the heat depends on the dryer. On many electric dryers built by Whirlpool, including Maytag, Amana and Kenmore models with a 110 model-number prefix, a blown thermal fuse stops the dryer from running at all. When one of those runs but stays cold, the usual culprit is the thermal cutoff on the heater housing. It's sold in a kit with the high-limit thermostat so the two are replaced together.",
+          "Testing either part means unplugging the dryer and taking a panel off. A good fuse or cutoff shows continuity on a multimeter; a blown one reads open.",
+        ],
+      },
+      {
+        heading: "8. A Failed Heating Element (Electric Dryers)",
         paragraphs: [
           "Electric dryers use a coiled heating element that can burn out over time. A multimeter test will confirm whether the element has continuity — if not, it needs to be replaced.",
+          "Some elements have two coils. When one breaks, the dryer still gets warm but takes far longer to dry, which is easy to mistake for a vent problem.",
+          "On a five-year-old Samsung dryer in Independence, the thermal fuse and the thermostat both tested good, and the element turned out to be the failed part. That dryer ran several heavy loads most days, and every heating cycle wears an element a little more. Testing the fuse and thermostat first is what ruled out the cheaper parts instead of guessing.",
+          "An element can also fail the opposite way. If a dryer gives off heat while it's switched off, or while the drum isn't turning, the element may be touching its metal housing. Turn the dryer off at the breaker and leave it off until it's inspected, because with the drum stopped nothing is moving that heat out of the cabinet.",
+        ],
+        links: [
+          { href: "/jobs/dryer-repair-independence", label: "The Independence Samsung dryer repair" },
+          { href: "/jobs/kenmore-dryer-heating-without-starting-shaker-heights", label: "A Kenmore dryer that heated without starting" },
         ],
       },
       {
-        heading: "Faulty Gas Valve Coils (Gas Dryers)",
+        heading: "9. A Failed Igniter or Gas Valve Coils (Gas Dryers)",
         paragraphs: [
           "Gas dryers use electromagnetic coils to open the gas valve. When one coil fails, the burner ignites briefly then shuts off — leading to long dry times or no heat at all.",
+          "Most gas dryers have a small sight hole near the burner. Start a heated cycle and watch what happens there:",
+        ],
+        list: [
+          "The igniter never glows: the igniter is cracked or burned out, the flame sensor has failed, or a fuse or cutoff upstream has blown.",
+          "The igniter glows, then goes dark with no flame: the gas valve coils aren't opening the valve, or the gas supply is off.",
+          "The flame lights, burns for a few minutes, goes out and won't light again until the dryer cools: this is the classic gas valve coil failure.",
+        ],
+        note: "Gas valve coils are usually replaced as a set rather than one at a time.",
+      },
+      {
+        heading: "10. A Damaged Blower Wheel",
+        paragraphs: [
+          "The blower wheel pulls air through the drum and pushes it out the vent. If it cracks or works loose on the motor shaft, airflow drops and the heat keeps cutting out on its safety limits, even with a clear vent. You'll often hear it before you find it: grinding or rattling from inside the cabinet.",
+          "That was the cause on a gas dryer in Cleveland Heights that stopped heating and started grinding at the same time. One damaged blower wheel explained both symptoms, and once it was replaced the dryer heated properly and ran quietly again.",
+        ],
+        links: [
+          { href: "/jobs/dryer-repair-cleveland-heights", label: "The Cleveland Heights gas dryer repair" },
+        ],
+      },
+      {
+        heading: "Dryer Heat and Airflow Codes by Brand",
+        paragraphs: [
+          "Newer dryers often report the problem themselves. These are the heat and airflow codes the manufacturers publish:",
+        ],
+        list: [
+          "LG: d75, d80, d90 and d95 mean the exhaust is roughly 75 to 95 percent blocked. On a gas model, d80 can also mean the dryer isn't getting gas.",
+          "Samsung: HC, hE, HC4 and 1 HC mean the dryer is running too hot, most often because of a clogged lint screen or vent. On electric models, Samsung says low supply voltage can trigger the same codes.",
+          "Whirlpool, Maytag and Amana: AF or a Check Vent light means airflow is restricted. The dryer keeps running, but drying slows down.",
+          "GE: a Check Vent alert means the dryer has sensed low airflow out of the vent.",
+          "Kenmore: the codes follow whoever built the dryer, and the first three digits of the model number tell you who that was.",
+        ],
+        links: [
+          { href: "/brands/lg", label: "LG dryer repair" },
+          { href: "/brands/samsung", label: "Samsung dryer repair" },
+          { href: "/brands/whirlpool", label: "Whirlpool dryer repair" },
+          { href: "/brands/maytag", label: "Maytag dryer repair" },
+          { href: "/brands/ge", label: "GE dryer repair" },
+          { href: "/brands/kenmore", label: "Kenmore dryer repair" },
+        ],
+      },
+      {
+        heading: "When to Stop and Call a Technician",
+        paragraphs: [
           "If your dryer isn't heating and you've checked the vent, it's time to call a technician. Our team diagnoses heating issues quickly and carries most common parts on the truck for same-day repairs.",
+          "Stop troubleshooting and call straight away if you smell gas, notice a burning or hot-lint smell, or the dryer heats with the drum stopped. Anything past the lint screen and the vent means unplugging the dryer and opening the cabinet, and on a gas dryer it means working next to the gas line.",
+          "A visit starts with an $89 diagnostic, waived if you go ahead with the repair, and you get the price before any work begins.",
+        ],
+        links: [
+          { href: "/services/dryer-repair", label: "Dryer repair in Cleveland & Parma" },
         ],
       },
     ],
@@ -292,6 +396,30 @@ export const blogPosts: BlogPost[] = [
         question: "Is a dryer that doesn't heat a fire risk?",
         answer:
           "A dryer that isn't heating usually isn't itself a fire risk, but a clogged vent — the most common underlying cause — is. It's worth having the vent cleaned regardless of what caused the heating issue.",
+      },
+      {
+        id: "fix-dryer-no-heat",
+        question: "How do I fix a dryer that won't heat?",
+        answer:
+          "Start with what needs no tools: pick a heated cycle, reset both breakers or open the gas valve, clean the lint screen, and check for strong, warm air at the vent outside. If the dryer still runs cold after that, a part inside has failed, usually the thermal fuse or cutoff, the heating element, or the gas valve coils, and it needs testing with a multimeter.",
+      },
+      {
+        id: "warm-not-hot",
+        question: "Why is my dryer warm but not hot enough?",
+        answer:
+          "Weak heat with long cycles usually comes down to airflow: a packed lint screen, a crushed duct behind the dryer, or lint built up in the vent run. A heating element with one broken coil, an overloaded drum, or clothes that weren't spun out properly in the washer cause the same complaint.",
+      },
+      {
+        id: "gas-dryer-stops-heating",
+        question: "Why does my gas dryer heat for a few minutes and then stop?",
+        answer:
+          "That's the classic sign of failing gas valve coils. The burner lights, the coils fail once they warm up, the flame goes out, and it won't light again until the dryer cools down. The coils are inexpensive and are usually replaced as a set.",
+      },
+      {
+        id: "one-breaker-no-heat",
+        question: "Can a tripped breaker stop a dryer heating but not running?",
+        answer:
+          "Yes, on an electric dryer. It uses two circuits, one for the motor and one for the heating element, so if only one side trips, the drum keeps turning with no heat. Switch the dryer's breaker fully off and back on.",
       },
     ],
   },

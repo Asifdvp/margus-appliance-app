@@ -161,6 +161,7 @@ export const brands: Brand[] = [
         links: [
           { href: "/services/washer-repair", label: "Washer repair" },
           { href: "/services/dryer-repair", label: "Dryer repair" },
+          { href: "/blog/dryer-not-heating", label: "Samsung dryer not heating? Check these first" },
         ],
       },
       {
