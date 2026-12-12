@@ -32,6 +32,27 @@ const nextConfig: NextConfig = {
         destination: "/images/recent-jobs/:job/cover.webp",
         permanent: true,
       },
+      // GSC's 404 report lists these brand URLs. Amana has no page planned,
+      // so it goes to the brand hub for good.
+      {
+        source: "/brands/amana",
+        destination: "/brands",
+        permanent: true,
+      },
+      // Kenmore and Wolf are repaired brands that are getting their own
+      // pages (Wolf as part of a Sub-Zero & Wolf page). Until those pages
+      // ship, send visitors to the hub with a temporary (307) redirect, then
+      // delete these two entries when the pages go live.
+      {
+        source: "/brands/kenmore",
+        destination: "/brands",
+        permanent: false,
+      },
+      {
+        source: "/brands/wolf",
+        destination: "/brands",
+        permanent: false,
+      },
     ];
   },
 
