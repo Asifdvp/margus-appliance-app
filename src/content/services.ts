@@ -11,7 +11,7 @@ export const SERVICES: Service[] = [
     icon: "/images/services/refrigator.webp",
     detailImage: "/images/services/refrigator.webp",
     heroTitle: "Refrigerator Repair in Cleveland & Parma",
-    metaTitle: "Refrigerator Not Cooling? Cleveland & Parma Repair",
+    metaTitle: "Refrigerator Repair Cleveland & Parma | Fridge Not Cooling?",
     metaDescription:
       "Same-day refrigerator repair in Cleveland & Parma, OH. Compressors, defrost heaters, condenser coils, water valves. $89 diagnostic waived on approval.",
     badges: [
@@ -153,7 +153,7 @@ export const SERVICES: Service[] = [
     icon: "/images/services/washer.webp",
     detailImage: "/images/services/washer.webp",
     heroTitle: "Washer & Washing Machine Repair in Cleveland & Parma",
-    metaTitle: "Washer Repair Cleveland & Parma | Same-Day Service",
+    metaTitle: "Washer & Washing Machine Repair in Cleveland & Parma",
     metaDescription:
       "Fast, same-day washer & washing machine repair in Cleveland & Parma, OH. Honest, upfront pricing, 180-day warranty, all major brands. Call today!",
     badges: [
