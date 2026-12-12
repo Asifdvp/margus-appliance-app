@@ -258,6 +258,7 @@ export const brands: Brand[] = [
         ],
         links: [
           { href: "/services/dishwasher-repair", label: "Dishwasher repair" },
+          { href: "/blog/dishwasher-not-draining", label: "Dishwasher not draining? 8 causes to check" },
           { href: "/services/refrigerator-repair", label: "Refrigerator repair" },
         ],
       },
@@ -344,6 +345,7 @@ export const brands: Brand[] = [
         ],
         links: [
           { href: "/services/dishwasher-repair", label: "Dishwasher repair" },
+          { href: "/blog/dishwasher-not-draining", label: "Dishwasher not draining? 8 causes to check" },
         ],
       },
       {
@@ -443,6 +445,7 @@ export const brands: Brand[] = [
         ],
         links: [
           { href: "/services/dishwasher-repair", label: "Dishwasher repair" },
+          { href: "/blog/dishwasher-not-draining", label: "Dishwasher not draining? 8 causes to check" },
           { href: "/blog/dishwasher-not-cleaning-dishes", label: "Dishwasher not cleaning dishes" },
         ],
       },
@@ -630,6 +633,7 @@ export const brands: Brand[] = [
         ],
         links: [
           { href: "/services/dishwasher-repair", label: "Dishwasher repair" },
+          { href: "/blog/dishwasher-not-draining", label: "Dishwasher not draining? 8 causes to check" },
           { href: "/blog/dishwasher-not-cleaning-dishes", label: "Dishwasher not cleaning dishes" },
           { href: "/services/stove-repair", label: "Stove & cooktop repair" },
           { href: "/services/oven-repair", label: "Oven repair" },

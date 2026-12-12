@@ -267,6 +267,9 @@ export const blogPosts: BlogPost[] = [
         paragraphs: [
           "Most dishwashers have a removable filter at the bottom of the tub. Remove it, rinse it under warm water, and scrub it gently with a soft brush. A clogged filter circulates dirty water back onto dishes.",
         ],
+        links: [
+          { href: "/blog/dishwasher-not-draining", label: "Water left in the bottom? See why a dishwasher won't drain" },
+        ],
       },
       {
         heading: "Use Rinse Aid",
@@ -1220,6 +1223,146 @@ export const blogPosts: BlogPost[] = [
         question: "When should I call a professional for a refrigerator leak?",
         answer:
           "If finding the source requires removing internal panels or reaching components that aren't easily accessible, or if you've checked the obvious points and the leak continues, professional diagnosis is the safer, more reliable option.",
+      },
+    ],
+  },
+  {
+    id: "17",
+    title: "Dishwasher Not Draining? 8 Causes and How to Fix Each",
+    slug: "dishwasher-not-draining",
+    date: "13.12.2026",
+    category: "Dishwasher Repair",
+    metaTitle: "Dishwasher Not Draining? 8 Causes and How to Fix Each",
+    metaDescription:
+      "Standing water in your dishwasher? Work through the 8 common causes in order, from the filter and disposal to the drain pump, plus brand drain codes.",
+    excerpt:
+      "Water sitting in the bottom of the dishwasher is almost always a blockage between the filter and the sink drain. Here are the eight causes, in the order to check them, plus the drain codes Bosch and Samsung use.",
+    relatedServiceId: "dishwasher-repair",
+    content: [
+      {
+        paragraphs: [
+          "When a dishwasher won't drain, the water is almost always stuck somewhere between the filter in the bottom of the tub and the drain under your sink. Work from the inside out: clean the filter, run the garbage disposal, check the drain hose and the air gap, then look at the drain pump. The first four checks need no tools.",
+          "Before you start, turn the dishwasher off, and switch it off at the breaker if you're going to reach into the sump or pull the unit out. Scoop the standing water out with a cup and soak up the rest with a towel so you can see the filter.",
+        ],
+      },
+      {
+        heading: "1. A Clogged Filter",
+        paragraphs: [
+          "The filter is the most common reason a dishwasher stops draining. It sits in the bottom of the tub under the lower rack, either in a back corner or around the base of the lower spray arm. Food, labels and broken glass collect there until water can't get through to the pump.",
+          "On most current Whirlpool, KitchenAid and Maytag dishwashers, the upper filter comes out with a quarter turn, and the lower filter lifts slightly and slides forward. Rinse both under warm running water and scrub with a soft brush; a wire brush or scouring pad can tear the mesh. Lock both parts back in place before you run the dishwasher, because running it with a loose filter can damage it.",
+          "How often to clean it: about once a month for most homes, and every two weeks if you run eight or more loads a week. Some models have self-cleaning filters instead; on those, check the sump opening for anything that has fallen in.",
+        ],
+        links: [
+          { href: "/blog/dishwasher-not-cleaning-dishes", label: "Dishwasher not cleaning dishes? The filter matters there too" },
+        ],
+      },
+      {
+        heading: "2. The Garbage Disposal",
+        paragraphs: [
+          "Most dishwashers drain through the garbage disposal. If the disposal is full of food, the dishwasher has nowhere to send its water, so run the disposal with cold water for a few seconds and try a drain cycle again.",
+          "If the disposal was just installed and the dishwasher has never drained properly since, the knockout plug inside the disposal's dishwasher inlet was probably never removed. It's a small plastic disc that has to be knocked out once during installation.",
+        ],
+      },
+      {
+        heading: "3. A Kinked or Pinched Drain Hose",
+        paragraphs: [
+          "The drain hose runs from the back of the dishwasher to the sink drain or disposal. Look under the sink for kinks, and if the dishwasher was recently installed or pushed back into its opening, it may be sitting on its own drain hose and pinching it shut.",
+          "The hose should also rise in a high loop under the counter before it drops to the drain. Without that loop, dirty sink water can run back into the dishwasher.",
+        ],
+      },
+      {
+        heading: "4. A Blocked Air Gap",
+        paragraphs: [
+          "Some installations have an air gap: a small chrome or plastic cap on the sink or countertop next to the faucet. If water spits out of it when the dishwasher drains, the air gap or the hose after it is blocked. Pull the cap off, clean out the debris, and run the drain again.",
+        ],
+      },
+      {
+        heading: "5. A Slow Sink Drain",
+        paragraphs: [
+          "If the sink the dishwasher drains into is slow too, the clog is in your plumbing, not in the dishwasher. Run water in that sink for about 30 seconds. If it backs up, clear the sink drain first; the dishwasher will usually drain on its own afterward.",
+        ],
+      },
+      {
+        heading: "6. A Jammed or Failed Drain Pump",
+        paragraphs: [
+          "If you can hear the dishwasher hum at the end of the cycle but no water leaves, the drain pump is running but can't move water. A piece of glass, a fruit pit or a bone fragment can jam the impeller; on some models the pump cover under the filter can be lifted to check for it. If the pump is silent or still hums with nothing blocking it, the pump motor has likely failed and needs to be replaced.",
+        ],
+      },
+      {
+        heading: "7. A Stuck Check Valve",
+        paragraphs: [
+          "The check valve lets water leave the dishwasher but stops it from flowing back in. When it sticks shut, the pump runs but the water stays put, and when it sticks open, dirty water drifts back into the tub between cycles. The valve sits at the pump outlet or in the drain line, depending on the model.",
+        ],
+      },
+      {
+        heading: "8. A Control or Sensor Fault",
+        paragraphs: [
+          "If the dishwasher stops partway through a cycle, shows an error, or never starts the drain at all, the problem may be electrical: a door switch, a sensor, or the control board. Unplug the dishwasher or switch the breaker off for a few minutes to reset it. If the code comes back, the dishwasher needs a technician to test the circuit behind it.",
+        ],
+      },
+      {
+        heading: "Dishwasher Drain Codes by Brand",
+        paragraphs: [
+          "Many dishwashers show a code when they can't drain. These are the ones the manufacturers publish:",
+        ],
+        list: [
+          "Bosch dishwasher not draining: E24 usually means a blocked filter or a kinked or clogged drain hose. E25 means the drain pump is blocked or its cover is loose.",
+          "Samsung dishwasher not draining: 5C, SC, 5E and SE are drain errors; OC and OE point to an overflow.",
+          "Whirlpool, KitchenAid and Maytag dishwasher not draining: these share the same filter design, so start with the two-part filter described above.",
+          "GE, Frigidaire and LG dishwasher not draining: the eight causes above apply, and drain codes vary by model, so match the code to your owner's manual.",
+        ],
+        links: [
+          { href: "/brands/bosch", label: "Bosch" },
+          { href: "/brands/samsung", label: "Samsung" },
+          { href: "/brands/whirlpool", label: "Whirlpool" },
+          { href: "/brands/kitchenaid", label: "KitchenAid" },
+          { href: "/brands/maytag", label: "Maytag" },
+          { href: "/brands/ge", label: "GE" },
+          { href: "/brands/frigidaire", label: "Frigidaire" },
+          { href: "/brands/lg", label: "LG" },
+        ],
+      },
+      {
+        heading: "When to Call a Technician",
+        paragraphs: [
+          "Call for repair if the filter, disposal, hose and air gap are all clear and water still sits in the tub; if the pump hums but nothing drains; or if you see water on the floor or smell something burning. Those point to the pump, the check valve or the controls, which mean taking the dishwasher apart.",
+          "We repair dishwashers across Cleveland and Parma, usually the same day. The $89 diagnostic is waived when you go ahead with the repair, and every repair is covered for 180 days, parts and labor.",
+        ],
+        links: [
+          { href: "/services/dishwasher-repair", label: "Dishwasher repair in Cleveland & Parma" },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        id: "standing-water",
+        question: "Why is there standing water in the bottom of my dishwasher?",
+        answer:
+          "Usually because the filter is clogged, the garbage disposal is full, or the drain hose is kinked. Clean the filter first, run the disposal, and check the hose under the sink. If the water is still there, the drain pump or check valve is the next suspect.",
+      },
+      {
+        id: "some-water-normal",
+        question: "Is a little water in the bottom of a dishwasher normal?",
+        answer:
+          "A small amount of clean water in the sump below the filter is normal on many models. Water sitting above the filter, dirty water, or water that smells is not, and points to a drain problem.",
+      },
+      {
+        id: "drain-standing-water",
+        question: "How do I drain a dishwasher that's full of water?",
+        answer:
+          "Turn it off, then scoop the water out with a cup and soak up the rest with towels. Once the filter is visible, remove and clean it, then run a short cycle or a drain cycle to see whether it drains.",
+      },
+      {
+        id: "drain-cleaner",
+        question: "Can I pour drain cleaner into my dishwasher?",
+        answer:
+          "No. Chemical drain cleaners can damage the pump, seals and hoses. Clear the filter, disposal and hose by hand instead, and if that doesn't work, have the pump checked.",
+      },
+      {
+        id: "cost",
+        question: "How much does it cost to fix a dishwasher that won't drain?",
+        answer:
+          "Cleaning the filter or clearing the hose costs nothing. A drain pump, check valve or control replacement is a repair job. In Cleveland and Parma, our $89 diagnostic is waived when you go ahead with the repair, and you get the price before any work starts.",
       },
     ],
   },

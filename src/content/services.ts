@@ -549,6 +549,9 @@ export const SERVICES: Service[] = [
           "A clogged air gap on the countertop, which stops the pump from clearing water",
         ],
         note: "None of these are faults in the dishwasher itself — which is why a technician who only looks at the machine will keep replacing the pump.",
+        links: [
+          { href: "/blog/dishwasher-not-draining", label: "Dishwasher not draining? The 8 causes, in order" },
+        ],
       },
       {
         heading: "Dishwasher Error Codes and What They Point To",
