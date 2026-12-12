@@ -1,6 +1,7 @@
 import Image from "next/image";
 import { Container } from "@/shared/layout/Container";
 import type { BlogPost } from "@/types";
+import { formatDateUS, formatISODayUS, toISODay } from "@/shared/lib/utils";
 
 type Props = { post: BlogPost };
 
@@ -8,10 +9,10 @@ export function BlogDetailHero({ post }: Props) {
   const coverSrc = post.coverImage ?? "/images/blogs/blog.webp";
   // Structured dateModified without a visible counterpart is a mismatch
   // Google discounts, so the "Updated" line renders whenever `updated` is set.
-  const updatedDisplay = post.updated?.split("-").reverse().join(".");
-  // `date` is stored DD.MM.YYYY for display; the datetime attribute has to be
-  // ISO or it is not a valid machine-readable date.
-  const publishedISO = post.date.split(".").reverse().join("-");
+  const updatedDisplay = post.updated ? formatISODayUS(post.updated) : undefined;
+  // `date` is stored DD.MM.YYYY; the datetime attribute has to be ISO or it
+  // is not a valid machine-readable date, and the visible date uses US style.
+  const publishedISO = toISODay(post.date);
 
   return (
     <section
@@ -33,7 +34,7 @@ export function BlogDetailHero({ post }: Props) {
                 dateTime={publishedISO}
                 className="font-manrope text-[12px] leading-4.5 md:text-[18px] md:leading-6 text-grey"
               >
-                {post.date}
+                {formatDateUS(post.date)}
               </time>
               {post.updated && (
                 <time

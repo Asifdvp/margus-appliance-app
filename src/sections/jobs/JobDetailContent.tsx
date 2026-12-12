@@ -5,6 +5,7 @@ import { SERVICES } from "@/content/services";
 import { brands } from "@/content/brands";
 import { SERVICE_AREA_HIGHLIGHTS } from "@/content/service-area-highlights";
 import type { RecentJob } from "@/types";
+import { formatDateUS, toISODay } from "@/shared/lib/utils";
 import PointIcon from "@/shared/icons/jobs/point.svg";
 import DateIcon from "@/shared/icons/jobs/date.svg";
 
@@ -29,7 +30,7 @@ export function JobDetailContent({ job, gallery = [] }: Props) {
           />
           {job.date && (
             <p className="mt-3 font-manrope text-xs leading-4.5 text-grey">
-              {job.date}
+              <time dateTime={toISODay(job.date)}>{formatDateUS(job.date)}</time>
             </p>
           )}
         </div>
@@ -221,9 +222,12 @@ export function JobDetailContent({ job, gallery = [] }: Props) {
                     <DateIcon className="w-5 h-5 shrink-0" aria-hidden="true" />
                     Date
                   </span>
-                  <span className="font-manrope text-base leading-6 text-dark font-normal">
-                    {job.date}
-                  </span>
+                  <time
+                    dateTime={toISODay(job.date)}
+                    className="font-manrope text-base leading-6 text-dark font-normal"
+                  >
+                    {formatDateUS(job.date)}
+                  </time>
                 </div>
               )}
             </div>

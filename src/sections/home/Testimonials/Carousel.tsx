@@ -1,7 +1,7 @@
 "use client";
 
 import { useRef, useEffect, useCallback, useState } from "react";
-import { cn } from "@/shared/lib/utils";
+import { cn, formatDateUS } from "@/shared/lib/utils";
 import type { Testimonial } from "@/types";
 import Image from "next/image";
 import StarIcon from "@/shared/icons/star.svg";
@@ -62,7 +62,7 @@ function TestimonialCard({ item }: { item: Testimonial }) {
           </p>
           <p className=" text-[13px] leading-4.5 md:text-sm md:leading-5.5 font-normal  text-[#585858]">
             {item.location}
-            {item.date ? ` · ${item.date}` : ""}
+            {item.date ? ` · ${formatDateUS(item.date)}` : ""}
           </p>
         </div>
       </div>
