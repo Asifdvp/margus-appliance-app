@@ -3,22 +3,23 @@ import type { BlogPost } from "@/types";
 export const blogPosts: BlogPost[] = [
   {
     id: "1",
-    title: "Washing Machine Won't Drain? Try These 4 Simple Steps Before Calling a Pro",
+    title: "Washing Machine Won't Drain? 7 Fixes to Try Before Calling a Pro",
     slug: "washing-machine-wont-drain",
     date: "01.02.2026",
+    updated: "2026-12-13",
     coverImage: "/images/blogs/washing-machine-wont-drain.webp",
     category: "Washer Repair",
-    metaTitle: "Washing Machine Won't Drain? 4 Fixes to Try First",
+    metaTitle: "Washing Machine Won't Drain? 7 Fixes to Try First",
     metaDescription:
-      "Washer stuck full of water? Try these 4 simple fixes before calling a pro — clogged filter, kinked hose, error codes, and more. Cleveland & Parma.",
+      "Washer full of water? Seven checks in order: filter, hose, drain cycle, error codes, lid lock, pump and house drain, plus how to empty it safely.",
     excerpt:
-      "A washing machine that won't drain is one of the most common appliance complaints. Try these four simple troubleshooting steps before calling a technician.",
+      "A washing machine that won't drain is usually blocked at the pump filter or the drain hose. Work through these seven checks in order, see what the drain codes mean on Samsung, LG and Whirlpool washers, and learn how to empty a full drum safely.",
     relatedServiceId: "washer-repair",
     content: [
       {
         paragraphs: [
           "A washing machine that refuses to drain is frustrating — especially when you're left with a drum full of soaking-wet clothes. The good news is that many drainage issues are caused by minor problems you can fix yourself in just a few minutes.",
-          "Before you schedule a repair call, work through these four steps. If none of them solve the problem, that's a clear sign it's time to call a certified technician.",
+          "Before you schedule a repair call, work through these seven steps. If none of them solve the problem, that's a clear sign it's time to call a certified technician.",
         ],
       },
       {
@@ -51,9 +52,54 @@ export const blogPosts: BlogPost[] = [
         ],
       },
       {
+        heading: "Step 5: Check the Lid Switch or Door Lock",
+        paragraphs: [
+          "A washer won't drain or spin if it can't confirm the lid or door is locked. On a top-loader, look for a broken plastic tab on the lid that presses the switch; on a front-loader, make sure nothing is caught in the door seal.",
+          "Some washers show a code for this. On Whirlpool top-load washers, F5 E3 means the lid lock isn't confirming, and the lid lock assembly usually has to be replaced if the code comes back after a reset.",
+        ],
+      },
+      {
+        heading: "Step 6: Listen to the Drain Pump",
+        paragraphs: [
+          "Start a drain or spin cycle and listen near the bottom of the washer. A steady hum with no water moving usually means something is jammed in the pump, often a sock, a coin or a hair clip that got past the filter. Silence can mean the pump has failed or isn't getting power from the control.",
+          "A jammed pump can sometimes be cleared through the filter opening on a front-loader. A pump that has failed needs to be replaced, which means opening the washer.",
+        ],
+      },
+      {
+        heading: "Step 7: Rule Out the House Drain",
+        paragraphs: [
+          "If water backs up out of the standpipe behind the washer, or the floor drain gurgles while the washer pumps out, the clog is in your plumbing rather than the washer. Pour a bucket of water into the standpipe: if it rises instead of disappearing, call a plumber, because no washer repair will fix it.",
+        ],
+      },
+      {
+        heading: "Washer Drain Error Codes by Brand",
+        paragraphs: [
+          "These are the drain codes the manufacturers publish for their washers:",
+        ],
+        list: [
+          "Samsung: nd, 5E, SE and 5C all mean the water isn't draining at the right speed, or at all.",
+          "LG: OE means the washer can't drain, usually because of a kinked drain hose or a clogged drain pump filter.",
+          "Whirlpool front-load: F21 indicates a drain problem.",
+          "GE, Maytag and Kenmore: codes vary by model, so match the code to your owner's manual.",
+        ],
+        links: [
+          { href: "/brands/samsung", label: "Samsung washer repair" },
+          { href: "/brands/lg", label: "LG washer repair" },
+          { href: "/brands/whirlpool", label: "Whirlpool washer repair" },
+          { href: "/brands/maytag", label: "Maytag washer repair" },
+        ],
+      },
+      {
+        heading: "How to Empty a Washer That's Full of Water",
+        paragraphs: [
+          "Unplug the washer first. On a front-loader, lay towels down and put a shallow pan under the filter door; many models have a small emergency drain hose behind that door, so drain through it slowly before you unscrew the filter cap.",
+          "On a top-loader, pull the washer out, take the drain hose out of the standpipe and lower it into a bucket on the floor. Water will siphon out as long as the hose end stays below the water level in the tub. If the hose is blocked, bail the tub out with a container instead.",
+        ],
+      },
+      {
         heading: "When to Call a Professional",
         paragraphs: [
-          "If you've worked through all four steps and the washer still won't drain, the problem is likely a failing drain pump, a faulty lid switch, or a damaged control board — all of which require professional repair.",
+          "If you've worked through all seven steps and the washer still won't drain, the problem is likely a failing drain pump, a faulty lid switch, or a damaged control board — all of which require professional repair.",
           "Our certified technicians at Margus Appliance provide same-day washer repair in Cleveland and Parma. We'll diagnose the exact issue and fix it right the first time, backed by our 180-day parts and labor warranty.",
         ],
       },
@@ -76,6 +122,18 @@ export const blogPosts: BlogPost[] = [
         question: "How much does it cost to fix a washer that won't drain?",
         answer:
           "It depends on the cause — a cleaned filter costs nothing, while a drain pump or control board replacement costs more. Our $89 diagnostic fee is waived when you proceed with the repair.",
+      },
+      {
+        id: "house-drain",
+        question: "Can a clogged house drain stop a washer from draining?",
+        answer:
+          "Yes. If the standpipe or the drain line behind it is clogged, the washer pumps water out and it comes straight back up. Water backing up out of the standpipe is the giveaway; that needs a plumber rather than a washer repair.",
+      },
+      {
+        id: "reset",
+        question: "How do I reset a washer that won't drain?",
+        answer:
+          "Unplug it, or switch it off at the breaker, for a few minutes, then run a Drain & Spin cycle on its own. That clears a temporary control fault. If the washer still won't drain, check the filter and hose before calling for repair.",
       },
     ],
   },
