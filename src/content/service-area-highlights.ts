@@ -97,7 +97,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
     serviceFocus: "refrigerator-repair",
     details: [
       {
-        heading: "Refrigerator, Dishwasher and Stove Repair in Cleveland",
+        heading: "Refrigerator, Ice Maker, Dishwasher and Stove Repair in Cleveland",
         paragraphs: [
           "Refrigerators, dishwashers, ice makers, washers, stoves, dryers and ovens are all covered at Cleveland addresses, and each has its own page explaining how it's diagnosed.",
           "On an ice maker, the useful question is where the cycle stopped. It runs a short sequence (fill, freeze, release, eject) and stops at one stage when something fails, so finding the stage it stopped at comes before choosing a part.",
@@ -181,7 +181,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
     serviceFocus: "oven-repair",
     details: [
       {
-        heading: "Older Homes, Older Laundry Setups",
+        heading: "Washer and Dryer Repair in Lakewood's Older Homes",
         paragraphs: [
           "About six in ten Lakewood homes were built before 1940, according to the Census Bureau's American Community Survey, which makes the city's housing some of the oldest in the region. In a house that age, the dryer vent run and the drain the washer empties into have often been extended or rerouted over the years, so they're worth checking alongside the machine itself.",
           "A dryer that takes two cycles is more often a long or crushed vent than a bad part, and a washer that backs up at the standpipe is often the house drain rather than the pump. Both get looked at before anything is replaced.",
@@ -229,13 +229,15 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
         ],
       },
       {
-        heading: "Dryer and Washer Repair in Westlake",
+        heading: "Dryer, Washer and Refrigerator Repair in Westlake",
         paragraphs: [
-          "For dryers, the dryer page walks through how a no-heat call is tested, from the vent to the element. On the washer side, the Maytag washer we fixed in Westlake had stopped filling altogether: the water supply checked out, the inlet valve had failed, and the new valve ran through several cycles before the job was closed.",
+          "For dryers, the dryer page walks through how a no-heat call is tested, from the vent to the element. On the washer side, the Maytag washer we fixed in Westlake had stopped filling altogether: the water supply checked out, the inlet valve had failed, and the new valve ran through several cycles before the job was closed. Refrigerators and standalone freezers in Westlake get the same test-first approach. On a refrigerator it starts with which compartment is warm, since a warm fridge and a thawing freezer are often different faults.",
         ],
         links: [
           { href: "/services/dryer-repair", label: "Dryer repair" },
           { href: "/jobs/washer-repair-westlake", label: "The Westlake Maytag washer repair" },
+          { href: "/services/refrigerator-repair", label: "Refrigerator repair" },
+          { href: "/services/freezer-repair", label: "Freezer repair" },
         ],
       },
     ],
@@ -282,6 +284,18 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
         links: [
           { href: "/services/dryer-repair", label: "Dryer repair" },
           { href: "/blog/dryer-not-heating", label: "Dryer not heating? 10 causes to check" },
+        ],
+      },
+      {
+        heading: "Oven, Range, Refrigerator and Freezer Repair in Avon Lake",
+        paragraphs: [
+          "Ovens, ranges, cooktops, refrigerators, freezers and washers are covered in Avon Lake and Avon the same way dryers are: test first, then name the part. A gas oven that won't heat usually comes down to a bake igniter too weak to open the gas valve, and an electric one to a failed element or a lost leg of its 240-volt supply. On a refrigerator, which compartment is warm decides where testing starts; on a standalone freezer, the start relay and the cold control come first.",
+        ],
+        links: [
+          { href: "/services/oven-repair", label: "Oven repair" },
+          { href: "/services/stove-repair", label: "Stove & cooktop repair" },
+          { href: "/services/refrigerator-repair", label: "Refrigerator repair" },
+          { href: "/services/freezer-repair", label: "Freezer repair" },
         ],
       },
     ],
@@ -429,7 +443,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
       {
         heading: "Washer, Dryer and Refrigerator Repair in Euclid",
         paragraphs: [
-          "With the range of machine ages in Euclid, the first step on a washer call is knowing which design it is. A top-loader fails around the lid lock, the drive and the suspension; a front-loader around the door boot, the drain pump filter and, on older machines, the drum bearings.",
+          "With the range of machine ages in Euclid, the first step on a washing machine call is knowing which design it is. A top-loader fails around the lid lock, the drive and the suspension; a front-loader around the door boot, the drain pump filter and, on older machines, the drum bearings.",
         ],
         links: [
           { href: "/services/washer-repair", label: "Washer repair" },
@@ -468,7 +482,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
       {
         heading: "Refrigerator Repair in Akron",
         paragraphs: [
-          "A refrigerator is the repair where time matters most. Before you call, check which compartment is warm, whether you can hear the compressor running, and whether there's frost on the freezer's back wall. Those three answers narrow the fault to the sealed system, a fan or the defrost system before anyone makes the drive.",
+          "A refrigerator is the repair where time matters most. Before you call, check which compartment is warm, whether you can hear the compressor running, and whether there's frost on the freezer's back wall. Those three answers narrow the fault to the sealed system, a fan or the defrost system before anyone makes the drive. If it's the ice maker that stopped, check that the freezer is cold enough first; an ice maker won't cycle in a warm freezer.",
           "Until the technician arrives, keep both doors shut. USDA says a closed refrigerator keeps food safe for about four hours, and a full freezer for about two days.",
         ],
         links: [
