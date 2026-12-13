@@ -19,8 +19,9 @@ export function ServicesList() {
           </h2>
           <p className="font-manrope text-secondary text-sm lg:text-base leading-6">
             Pick the machine that&apos;s giving you trouble. Each page covers
-            the faults our technicians actually see on that appliance, the
-            parts behind them, and what the repair involves.
+            the faults our technicians actually see on that appliance in
+            Cleveland and Parma homes, the parts behind them, and what the
+            repair involves.
           </p>
         </div>
         <ServicesGrid />

@@ -158,7 +158,7 @@ export const brands: Brand[] = [
       {
         heading: "Samsung Washer and Dryer Codes",
         paragraphs: [
-          "On Samsung washers, 5C, 5E, SE and nd all mean the water isn't draining, usually because of a clogged pump filter or a kinked hose. UE and Ub mean the load is unbalanced. dC is model-dependent: an unbalanced load on some washers, a door problem on others.",
+          "On Samsung washing machines, 5C, 5E, SE and nd all mean the water isn't draining, usually because of a clogged pump filter or a kinked hose. UE and Ub mean the load is unbalanced. dC is model-dependent: an unbalanced load on some washers, a door problem on others.",
           "On Samsung dryers, hE means the dryer is running too hot. The most common cause is a clogged lint screen or vent, which traps heat in the drum.",
         ],
         links: [
@@ -248,7 +248,7 @@ export const brands: Brand[] = [
       {
         heading: "GE Washer Repair",
         paragraphs: [
-          "GE washer problems usually fall into three groups: the washer won't drain, it won't spin, or it bangs and shifts during the spin cycle. Drain and spin faults tend to come from the drain pump, the lid lock on top-loaders, or the drive system. Banging on a top-loader usually means worn suspension that lets the tub knock against the cabinet.",
+          "GE washing machine problems usually fall into three groups: the washer won't drain, it won't spin, or it bangs and shifts during the spin cycle. Drain and spin faults tend to come from the drain pump, the lid lock on top-loaders, or the drive system. Banging on a top-loader usually means worn suspension that lets the tub knock against the cabinet.",
         ],
         links: [
           { href: "/services/washer-repair", label: "Washer repair" },

@@ -112,6 +112,18 @@ export const blogPosts: BlogPost[] = [
           "The most common cause is a clogged drain pump filter or a kinked drain hose. Both are quick to check yourself — if neither is the issue, a failing drain pump or lid switch is the likely cause.",
       },
       {
+        id: "wont-drain-or-spin",
+        question: "Why won't my washer drain or spin?",
+        answer:
+          "Most washers won't spin while water is still in the tub, so a drain fault usually shows up as a washer that does neither. Start with the drain pump filter and the hose. If the water drains on a drain-only cycle but the drum still won't spin, the fault is on the spin side instead, usually the lid lock or door lock, the drive belt or the motor.",
+      },
+      {
+        id: "partial-drain",
+        question: "Why is my washing machine not draining completely?",
+        answer:
+          "Water left in the drum after a cycle usually means it can still get out, just too slowly: a pump filter that's partly clogged, a drain hose that's kinked or partly blocked, a drain pump that's getting weak, or a slow house drain. Clean the filter first, then check the hose, then run a drain-only cycle and watch how fast the level drops.",
+      },
+      {
         id: "is-it-urgent",
         question: "Is a washing machine that won't drain an emergency?",
         answer:
@@ -1439,6 +1451,7 @@ export const blogPosts: BlogPost[] = [
         paragraphs: [
           "Finding water around your refrigerator doesn't necessarily mean the leak started where the puddle appeared. Water can travel along panels, tubing, or the bottom of a compartment before becoming visible.",
           "That's why one of the most important steps in diagnosing a refrigerator leak is identifying where the water first appears and tracing its path back toward the source.",
+          "Most of the water in a refrigerator comes from one of three places. Defrost water melts off the evaporator coil a few times a day and runs through a drain to a pan underneath, where it evaporates. On models with an ice maker or dispenser, a supply line brings water in from the house. And humid air that gets in when the door opens condenses on cold surfaces. Every leak traces back to one of those three, which is why the location of the water matters so much.",
           "Before assuming a part has failed, look at the location of the water. Is it in the freezer, inside the refrigerator compartment, under the crisper drawers, around the water filter, behind the refrigerator, or on the floor? The location can help narrow down which system needs to be inspected.",
         ],
       },
