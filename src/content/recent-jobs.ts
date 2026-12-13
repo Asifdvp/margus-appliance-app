@@ -790,4 +790,163 @@ export const RECENT_JOBS: RecentJob[] = [
       "Margus Appliance Repair proudly serves Parma and the Greater Cleveland area with professional oven diagnostics and repair. Margus Appliance Repair — where reputation matters.",
     ],
   },
+  {
+    id: "job-16",
+    slug: "samsung-dryer-roller-replacement-parma",
+    image: "/images/recent-jobs/job-16/cover.webp",
+    alt: "Samsung dryer stacked on a Samsung washer in a Parma laundry room, front panel and drum removed to reach the rollers",
+    service: "Dryer Repair",
+    location: "Parma",
+    problem: "Squeaking and grinding noise while the drum turned",
+    brand: "samsung",
+    heroTitle: "Samsung Dryer Repair in Parma — Squeaking and Grinding Noise",
+    badges: [
+      "Drum roller kit replaced",
+      "Stacked unit taken apart in place",
+      "Squeak and grind traced to the drum supports",
+    ],
+    metaTitle: "Samsung Dryer Squeaking & Grinding in Parma, OH",
+    metaDescription:
+      "Samsung dryer squeaking or grinding in Parma? On this stacked unit the noise came from the drum supports, and a new roller kit fixed it. Call (216) 304-0665.",
+    intro: [
+      "A Samsung dryer in Parma had started making a squeaking, grinding noise every time it ran. The dryer sat stacked on top of a Samsung washer in a small laundry room, so the repair had to be done with the dryer in place: front panel off, drum out, and the support parts behind it exposed.",
+      "A squeak that turns into a grind is one of the most common dryer complaints, and on most models it points to the parts the drum turns on rather than the motor or the heating side.",
+    ],
+    diagnosis:
+      "A dryer drum rides on rollers at the back and is guided by glides at the front, and it carries the full weight of wet laundry every cycle. As the rollers wear, their rubber flattens and their bearings dry out, so the drum stops turning smoothly: first you hear a rhythmic squeak, then a rumble or grind as the wear gets worse. On this Samsung, the noise came from the drum supports, which is why the fix was a roller kit rather than a single part.",
+    repairAction:
+      "We removed the front panel and the drum and replaced the drum roller kit, so the drum turns on new rollers again.",
+    result:
+      "With the new rollers in, the drum is supported the way it was designed to be, and the squeak and grind that came from the worn ones are gone.",
+    learnMoreIntro:
+      "Worn rollers are the usual source of a squeaking or grinding dryer, and catching them early keeps the wear from spreading to the drum and belt.",
+    commonProblems: [
+      "Dryer squeaking, thumping or grinding while it runs",
+      "Dryer not heating, or taking two cycles to dry",
+      "Drum not turning even though the motor hums",
+      "Dryer stops mid-cycle or won't start",
+      "Burning smell or very hot cabinet",
+      "Error codes on the display",
+    ],
+    whyChooseHeading: "Why Parma Homeowners Call Margus for Dryer Repair",
+    whyChoosePoints: [
+      "Stacked and tight laundry spaces handled without moving the whole set out",
+      "Dryer repair across Parma and Greater Cleveland",
+      "Honest, upfront pricing — an $89 diagnostic fee, waived when you proceed with the repair",
+      "Samsung and all major brands serviced",
+      "180-day parts & labor warranty on every repair",
+      "Locally owned and based in Parma",
+    ],
+    closingHeading: "Don't Ignore a Squeaking Dryer",
+    closingText: [
+      "A squeaking dryer still dries clothes, which is why the noise often gets ignored for months. The trouble is that a worn roller keeps wearing, and a drum that drags puts extra load on the belt and the motor. Replacing the rollers while it is still only noise is a simpler repair than waiting until something else gives.",
+      "Margus Appliance Repair serves Parma and the Greater Cleveland area with dryer diagnostics and repair. Margus Appliance Repair — where reputation matters.",
+    ],
+  },
+  {
+    id: "job-17",
+    slug: "lg-washer-oe-error-drain-pump-seven-hills",
+    image: "/images/recent-jobs/job-17/cover.webp",
+    alt: "LG front-load washer on its pedestal in Seven Hills, Ohio, with the top and front panels removed during a drain pump replacement",
+    service: "Washer Repair",
+    location: "Seven Hills",
+    problem: "Not draining, OE error on the display",
+    brand: "lg",
+    heroTitle: "LG Washer Repair in Seven Hills — Not Draining, OE Error",
+    badges: [
+      "OE error: washer not draining",
+      "Drain pump replaced",
+      "Front-load washer on a pedestal",
+    ],
+    metaTitle: "LG Washer OE Error & Not Draining | Seven Hills, OH",
+    metaDescription:
+      "LG washer showing OE and not draining in Seven Hills? We replaced the drain pump on this front-loader. What OE means and what to check. (216) 304-0665.",
+    intro: [
+      "An LG front-load washer in Seven Hills had stopped draining and was showing the OE error on its display. The washer sits on an LG pedestal.",
+      "OE is LG's drain error: the control expected the water to drain away within a set time and it didn't. The code tells you where the problem is, not which part caused it.",
+    ],
+    diagnosis:
+      "On an LG front-loader, OE can come from anything that stops water leaving the machine: a clogged drain pump filter behind the small door at the bottom front, a kinked or blocked drain hose, a house drain that backs up, or a drain pump that no longer moves water. The filter and the hose are worth checking first, because they are the easy fixes. On this washer, the drain pump itself was the cause, so it was replaced.",
+    repairAction:
+      "We opened up the washer and replaced the drain pump.",
+    result:
+      "With a new drain pump, the washer drains again and can finish its cycles without stopping on OE.",
+    learnMoreIntro:
+      "OE is the most common LG washer code, and on many machines a cleaned filter is all it takes — when it isn't, the pump is next in line.",
+    commonProblems: [
+      "OE, UE, LE or PE codes on an LG washer",
+      "Washer not draining or not spinning",
+      "Water left in the drum after the cycle",
+      "Loud noise or heavy shaking on spin",
+      "Water leaking under the washer",
+      "Door won't unlock at the end of the cycle",
+    ],
+    whyChooseHeading: "Why Seven Hills Homeowners Choose Margus",
+    whyChoosePoints: [
+      "LG front-load washers and pedestal units serviced",
+      "Washer repair across Seven Hills, Parma and Greater Cleveland",
+      "Honest, upfront pricing — an $89 diagnostic fee, waived when you proceed with the repair",
+      "All major brands serviced",
+      "180-day parts & labor warranty on every repair",
+      "Locally owned and based in Parma, next door to Seven Hills",
+    ],
+    closingHeading: "What to Try Before You Call About an LG OE Error",
+    closingText: [
+      "Before booking a repair, it is worth opening the small access door at the bottom front of the washer and cleaning the drain pump filter. Keep a shallow pan and towels ready, because the water still in the drum comes out there. Then make sure the drain hose isn't kinked behind the machine.",
+      "If the filter is clean, the hose is clear and the washer still shows OE, the pump or its wiring is the likely cause, and that is when a technician is the faster route. Margus Appliance Repair — where reputation matters.",
+    ],
+  },
+  {
+    id: "job-18",
+    slug: "ge-monogram-refrigerator-warm-moreland-hills",
+    image: "/images/recent-jobs/job-18/cover.webp",
+    alt: "Built-in GE Monogram side-by-side refrigerator in Moreland Hills, Ohio, with both doors open during an evaporator fan repair",
+    service: "Refrigerator Repair",
+    location: "Moreland Hills",
+    problem: "Freezer cold, fresh-food side warm",
+    brand: "ge",
+    heroTitle: "GE Monogram Refrigerator Repair in Moreland Hills — Freezer Cold, Fridge Warm",
+    badges: [
+      "Evaporator fan motor replaced",
+      "Built-in side-by-side",
+      "Cold air flowing to the fresh-food side again",
+    ],
+    metaTitle: "GE Monogram Refrigerator Warm, Freezer Cold | Moreland Hills",
+    metaDescription:
+      "GE Monogram fridge warm while the freezer stays cold, in Moreland Hills? We replaced the evaporator fan motor on this built-in. (216) 304-0665.",
+    intro: [
+      "A built-in GE Monogram side-by-side refrigerator in Moreland Hills had a split problem: the freezer was still cold, but the fresh-food side had gone warm.",
+      "That pattern is a useful clue. When the freezer works and the fridge doesn't, the cooling system is usually still making cold air, and the problem is getting that air to the fresh-food side.",
+    ],
+    diagnosis:
+      "In a side-by-side like this one, the cold is made at the evaporator coil in the freezer. A small evaporator fan blows air across the coil and pushes some of it through to the fresh-food side. If that fan stops, the freezer can stay cold from the coil alone while the fridge side slowly warms up. Frost blocking the coil or a damper that won't open can cause the same symptom, which is why the diagnosis matters before ordering parts. On this Monogram, the evaporator fan motor had failed.",
+    repairAction:
+      "We replaced the evaporator fan motor.",
+    result:
+      "With the new fan motor running, cold air moves from the freezer to the fresh-food side again.",
+    learnMoreIntro:
+      "A cold freezer with a warm fridge is one of the most common refrigerator calls, and it is usually an airflow fault rather than a failing compressor.",
+    commonProblems: [
+      "Freezer cold but fresh-food section warm",
+      "Refrigerator not cooling at all",
+      "Frost building up in the freezer",
+      "Ice maker not making ice",
+      "Water leaking inside or under the fridge",
+      "Loud buzzing, clicking or fan noise",
+    ],
+    whyChooseHeading: "Why Moreland Hills Homeowners Call Margus",
+    whyChoosePoints: [
+      "Built-in and high-end refrigerators, including GE Monogram",
+      "Refrigerator repair across Moreland Hills and Greater Cleveland",
+      "Honest, upfront pricing — an $89 diagnostic fee, waived when you proceed with the repair",
+      "All major brands serviced",
+      "180-day parts & labor warranty on every repair",
+      "Locally owned and based in Parma",
+    ],
+    closingHeading: "What to Do While the Fridge Side Is Warm",
+    closingText: [
+      "Move the food that spoils fastest, such as milk, meat and leftovers, into the freezer or a cooler, and keep the doors closed as much as you can. If you can open the freezer and hear no fan running, or the back wall of the freezer is covered in frost, mention it when you call: both point the technician in the right direction.",
+      "Margus Appliance Repair serves Moreland Hills and the Greater Cleveland area with refrigerator diagnostics and repair. Margus Appliance Repair — where reputation matters.",
+    ],
+  },
 ];
