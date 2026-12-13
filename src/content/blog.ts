@@ -514,16 +514,18 @@ export const blogPosts: BlogPost[] = [
     title: "When to Repair vs. Replace Your Home Appliance",
     slug: "repair-vs-replace-appliance",
     date: "22.02.2026",
+    updated: "2026-12-13",
     coverImage: "/images/blogs/repair-vs-replace-appliance.webp",
     category: "Expert Advice",
-    metaTitle: "Appliance Repair vs. Replace: How to Decide",
+    metaTitle: "Appliance Repair vs. Replace: When Fixing It Is Worth It",
     metaDescription:
-      "Not sure whether to repair or replace a broken appliance? The 50% rule, appliance age, and repair history all factor in. Here's how to decide.",
+      "Repair or replace? Weigh the 50% rule, the appliance's age and its repair history. Which repairs are worth it, which aren't, and what replacing really costs.",
     excerpt:
-      "The 50% rule is a useful starting point — but there's more to the decision than cost alone. Here's how our technicians think through repair vs. replace.",
+      "The 50% rule is a useful starting point, but age, repair history and the part that failed matter too. Here's how our technicians think through repair vs. replace.",
     content: [
       {
         paragraphs: [
+          "Repair an appliance when the fix costs less than half the price of a comparable new one and the machine still has years left. Replace it when the repair costs more than that, when it's near the end of its expected life, or when it keeps breaking. Whether it's better to repair or replace an appliance usually comes down to those three things: cost, age and history.",
           "One of the most common questions our technicians hear is: \"Should I repair this or just buy a new one?\" There's no single answer, but there are a few simple guidelines that help.",
         ],
       },
@@ -531,13 +533,50 @@ export const blogPosts: BlogPost[] = [
         heading: "The 50% Rule",
         paragraphs: [
           "If the repair cost is more than 50% of the price of a new comparable appliance, replacement usually makes more financial sense — especially if the appliance is already near the end of its expected lifespan.",
+          "Consumer Reports gives the same advice, and the rule cuts both ways. The more an appliance cost to begin with, the more often a repair is the better deal. A built-in Sub-Zero or a Wolf range is usually worth fixing even when the bill is large, while a basic top-freezer refrigerator can tip toward replacement on a mid-cost repair.",
+        ],
+        links: [
+          { href: "/brands/sub-zero", label: "Sub-Zero and Wolf repair" },
         ],
       },
       {
         heading: "Consider the Appliance's Age",
         paragraphs: [
-          "Washers and dryers typically last 10–13 years. Refrigerators average 14–17 years. Dishwashers last around 9–12 years. If your appliance is within 2–3 years of end-of-life, even a mid-cost repair may not be worth it.",
+          "The National Association of Home Builders puts average lifespans at about 13 years for refrigerators and dryers, 9 years for dishwashers, 15 years for a gas range and 13 for an electric one. Washers vary the most, roughly 5 to 13 years depending on the design and how hard they're used. If your appliance is within 2–3 years of end-of-life, even a mid-cost repair may not be worth it.",
+          "Age is a guide, not a verdict. A 12-year-old refrigerator that only needs a start relay is still worth fixing. The same refrigerator with a failed compressor usually isn't.",
         ],
+      },
+      {
+        heading: "Repairs That Are Almost Always Worth It",
+        paragraphs: [
+          "These parts wear out on a schedule, cost a fraction of a new machine, and replacing them leaves the rest of the appliance as it was:",
+        ],
+        list: [
+          "A dryer thermal fuse, thermal cutoff or heating element",
+          "A washer drain pump, or a pump filter that only needs clearing",
+          "A refrigerator start relay, condenser fan or evaporator fan",
+          "Door gaskets on refrigerators and dishwashers",
+          "A gas oven bake igniter",
+          "A dishwasher drain pump or a clogged filter",
+        ],
+        links: [
+          { href: "/blog/dryer-not-heating", label: "Dryer not heating? 10 causes to check" },
+          { href: "/blog/refrigerator-not-cooling", label: "Refrigerator not cooling? 10 causes" },
+          { href: "/blog/washing-machine-wont-drain", label: "Washing machine won't drain? 7 fixes" },
+        ],
+      },
+      {
+        heading: "Repairs That Usually Tip It Toward Replacing",
+        paragraphs: [
+          "These are the repairs where the bill gets close to the price of a new machine, or where the rest of an older appliance is likely to follow:",
+        ],
+        list: [
+          "A failed compressor or a refrigerant leak on an older standard refrigerator",
+          "Worn tub bearings on a front-load washer, which means taking the tub apart",
+          "A cracked tub, or rust that has eaten through the cabinet",
+          "A main control board on an older machine whose other parts are aging too",
+        ],
+        note: "None of these is automatic. On a high-end or built-in appliance, a compressor or a control board can still cost less than replacing the unit and refitting the cabinetry around it.",
       },
       {
         heading: "Think About Repair History",
@@ -548,8 +587,25 @@ export const blogPosts: BlogPost[] = [
       {
         heading: "Energy Efficiency Matters",
         paragraphs: [
-          "Older appliances — particularly refrigerators and washers — use significantly more energy than new ENERGY STAR models. A new fridge can cut energy costs by 15–30% per year, which factors into the true cost of keeping the old one running.",
+          "Older appliances use more energy than new ENERGY STAR models, refrigerators and washers most of all. ENERGY STAR estimates that an old refrigerator uses about 20% more energy than a certified one, and that replacing it saves about $150 over the new model's 12-year life. For a standard washer more than 10 years old, it puts the running cost at about $185 a year, against less than $80 for a new certified washer.",
+          "That's real money, but it rarely pays for a new appliance by itself. Treat it as the tiebreaker when the repair is borderline.",
+        ],
+      },
+      {
+        heading: "What Replacing Really Costs",
+        paragraphs: [
+          "The price on the tag is only part of it. Delivery and installation, hauling the old machine away, a new water line, gas connector or vent, and on built-ins, cabinetry that has to fit the new unit all add up. With a dead refrigerator there's also the food that spoils while you wait for delivery.",
+        ],
+      },
+      {
+        heading: "How We Help You Decide",
+        paragraphs: [
+          "The diagnostic is $89, and it comes off the bill if you go ahead with the repair. The technician tells you what failed, what the repair costs and whether it's worth doing on a machine of that age, all before any work starts. Every repair we complete is covered for 180 days, parts and labor.",
           "When in doubt, our technicians will give you an honest assessment. We'll tell you when repair makes sense — and when it doesn't.",
+        ],
+        links: [
+          { href: "/services", label: "Appliance repair services" },
+          { href: "/contact", label: "Book a diagnostic" },
         ],
       },
     ],
@@ -571,6 +627,24 @@ export const blogPosts: BlogPost[] = [
         question: "Does it make sense to repair an older appliance?",
         answer:
           "Often, yes — a newer unit with a common, low-cost fault is almost always worth repairing. It's when an older appliance needs a major component, or has already needed multiple repairs, that replacement usually makes more sense.",
+      },
+      {
+        id: "which-worth-repairing",
+        question: "Which appliances are worth repairing instead of replacing?",
+        answer:
+          "Ones with years left and a common, inexpensive fault: a dryer that needs a thermal fuse or element, a washer with a bad drain pump, a refrigerator with a failed start relay or fan. High-end and built-in appliances such as Sub-Zero, Wolf and Viking are usually worth repairing even for bigger faults, because replacing them costs so much more.",
+      },
+      {
+        id: "ten-year-old",
+        question: "Is it worth fixing a 10-year-old appliance?",
+        answer:
+          "It depends on the appliance and the part. A 10-year-old dryer or refrigerator still has a few years of expected life, so a small repair makes sense. A 10-year-old dishwasher is already past the typical 9 years, so anything beyond a minor fix is harder to justify.",
+      },
+      {
+        id: "bad-compressor",
+        question: "Should I replace a refrigerator with a bad compressor?",
+        answer:
+          "On an older standard refrigerator, usually yes, because sealed-system work costs close to what a new fridge does. On a built-in or a fairly new refrigerator, replacing the compressor is often still the better deal, so get the diagnosis and the price before deciding.",
       },
     ],
   },
