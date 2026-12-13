@@ -1927,6 +1927,7 @@ export const blogPosts: BlogPost[] = [
     excerpt:
       "Water around your refrigerator doesn't necessarily mean the leak started where the puddle appeared. Here's how to trace it back to the real source — freezer, fridge compartment, water line, filter, or ice maker — before assuming a part has failed.",
     relatedServiceId: "refrigerator-repair",
+    updated: "2026-12-13",
     content: [
       {
         paragraphs: [

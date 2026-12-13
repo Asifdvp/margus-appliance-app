@@ -108,6 +108,13 @@ export type RecentJob = {
   location?: string;
   date?: string;
   problem?: string;
+  /**
+   * ISO date this job page was published or its own content last changed in
+   * a way a reader would notice (copy, headings, links in the body). Takes
+   * precedence over `date` for the sitemap lastmod and sets the Article
+   * `dateModified`. Leave it alone for template, header or footer changes.
+   */
+  updated?: string;
   /** Brand id (e.g. "sub-zero") — cross-linked to /brands/{id} only if that brand has a detail page. */
   brand?: string;
   heroTitle?: string;
