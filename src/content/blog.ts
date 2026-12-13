@@ -931,30 +931,80 @@ export const blogPosts: BlogPost[] = [
     title: "Oven Not Heating Evenly? Here's What Our Technicians Look For",
     slug: "oven-not-heating-evenly",
     date: "15.03.2026",
+    updated: "2026-12-13",
     coverImage: "/images/blogs/oven-not-heating-evenly.webp",
     category: "Oven Repair",
-    metaTitle: "Oven Not Heating Evenly? What Causes It",
+    metaTitle: "Oven Not Heating Evenly? Causes and How to Fix It",
     metaDescription:
-      "Burnt edges, raw centers, or one side cooking faster? A failing heating element, temperature sensor, or blocked airflow is usually to blame.",
+      "Burnt edges, a raw middle or one side darker? Check preheat, pan spacing and rack position first, then the element, sensor, igniter, door gasket and fan.",
     excerpt:
-      "Uneven baking — burnt edges, raw centres — is almost always caused by one of three things. Our technicians explain what they check first.",
+      "Uneven baking usually starts with how the oven is loaded. When it doesn't, the element, the sensor, a gas igniter, the door gasket or the convection fan is the next place to look.",
     relatedServiceId: "oven-repair",
     content: [
       {
         paragraphs: [
-          "If your baked goods consistently come out with burnt edges and a raw centre, or one side of the oven cooks faster than the other, the oven isn't maintaining even temperature distribution.",
+          "An oven that bakes unevenly often isn't broken. The pans are too close together or to the walls, the oven wasn't fully preheated, dark pans are over-browning the bottoms, or foil on the oven floor is blocking the airflow. Once those are ruled out, the cause is in the oven: a bake element that has partly failed, a temperature sensor that has drifted or moved, a weak bake igniter on a gas oven, a worn door gasket, or on convection models a fan that has stopped.",
+          "If your baked goods consistently come out with burnt edges and a raw center, or one side of the oven cooks faster than the other, the oven isn't maintaining even temperature distribution.",
+        ],
+      },
+      {
+        heading: "Uneven Heat or the Wrong Temperature?",
+        paragraphs: [
+          "Two different problems look alike. Uneven heat means one part of the oven cooks differently: the back browns first, one side is darker, or the bottoms burn while the tops stay pale. A wrong temperature means everything comes out over- or undercooked by about the same amount.",
+          "Some swing is normal. GE notes that an oven cycles roughly 30°F above and below the set temperature, and many models let you adjust the setting by up to 35°F in either direction from the control panel, which your owner's manual explains. An oven thermometer gives a rough check, but read it over several minutes rather than once, because a single reading can catch the oven at the top or bottom of a cycle.",
+        ],
+      },
+      {
+        heading: "Check These Before Calling a Technician",
+        paragraphs: [
+          "Most uneven baking comes from how the oven is loaded and used. Run through these first:",
+        ],
+        list: [
+          "Preheat until the oven signals it's ready. Putting food in early leaves too much heat coming from the top element, which over-browns the tops.",
+          "Leave about 2 inches between pans and the oven walls, and don't let pans touch each other.",
+          "Bake on the center rack where you can. With two racks, spread them out so air can move between them.",
+          "Dark or nonstick pans absorb more heat. Lower the temperature 25°F or switch to a shiny pan.",
+          "Keep the door shut and check through the window with the oven light on.",
+          "Make sure the range is level. In an oven that isn't level, batter runs to one side and bakes thick there.",
         ],
       },
       {
         heading: "Failing Bake or Broil Element",
         paragraphs: [
           "In electric ovens, a partially failed heating element will heat unevenly. Look for visible damage: blistering, cracks, or dark spots on the element surface. A failed section will look different from the rest.",
+          "Many newer ovens hide the bake element under the floor, so you can't see it. A slow decline is a clue: on a Viking oven in Westlake, the element had been taking longer to preheat for weeks before it stopped heating, and it turned out to be burned and cracked.",
+        ],
+        links: [
+          { href: "/jobs/oven-repair-westlake", label: "The Westlake Viking oven repair" },
         ],
       },
       {
         heading: "Faulty Temperature Sensor",
         paragraphs: [
           "The temperature sensor (or thermostat) tells the oven when to cycle the heating elements on and off. A failing sensor can cause the oven to run too hot, too cool, or inconsistently across different zones.",
+          "Position matters too. The sensor is the thin probe on the back wall of the oven, and if it's been bent toward the wall or knocked out of place, it reads the wrong temperature. Whirlpool says it should stand at a right angle to the wall; once the oven is cold, you can check it and gently straighten it.",
+        ],
+      },
+      {
+        heading: "A Weak Bake Igniter (Gas Ovens)",
+        paragraphs: [
+          "A gas oven's bake igniter has to get hot enough to open the gas valve. As it ages it still glows, but it takes longer to do it, so the burner lights late, the oven is slow to preheat, and the temperature sags between cycles. Food on the lower rack can come out underdone while the top looks fine.",
+        ],
+        links: [
+          { href: "/jobs/oven-repair-lakewood", label: "A Lakewood gas oven that stopped heating" },
+          { href: "/services/oven-repair", label: "Oven repair" },
+        ],
+      },
+      {
+        heading: "A Worn Door Gasket or a Crooked Door",
+        paragraphs: [
+          "If heat leaks around the door, the front of the oven runs cooler than the back. Look for a gasket that's flattened, torn or pulled loose, and for a door that doesn't sit square. GE points out that a removable door can end up out of position after installation, so check that it closes evenly on both sides.",
+        ],
+      },
+      {
+        heading: "A Convection Fan That Has Stopped",
+        paragraphs: [
+          "If baking is even on regular Bake but uneven on a convection setting, the fan at the back of the oven may not be turning. Many ovens also lower the set temperature by 25°F on their own in convection mode, so don't mistake that for a fault.",
         ],
       },
       {
@@ -969,6 +1019,9 @@ export const blogPosts: BlogPost[] = [
         paragraphs: [
           "If your oven is still baking unevenly after checking for foil and obvious damage, Margus Appliance can test the heating elements, sensor, and control board to find the exact cause.",
           "Our diagnostic fee is $89, waived when you move forward with the repair, and every repair is backed by a 180-day parts and labor warranty.",
+        ],
+        links: [
+          { href: "/contact", label: "Book an oven repair visit" },
         ],
       },
     ],
@@ -990,6 +1043,24 @@ export const blogPosts: BlogPost[] = [
         question: "How do I know if my oven's heating element is bad?",
         answer:
           "Look for visible blistering, cracks, or dark spots on the element's surface — a failed section usually looks noticeably different from the rest. A technician can confirm with a continuity test.",
+      },
+      {
+        id: "raw-middle",
+        question: "Why does my oven not cook in the middle?",
+        answer:
+          "A raw middle with dark edges usually means the heat is reaching the outside too fast: the oven runs hot, the pan is dark, or the pan is smaller and deeper than the recipe expects. Check the temperature over a few cycles, try a shiny pan, and if the oven reads high, adjust it or have the sensor tested.",
+      },
+      {
+        id: "heat-evenly",
+        question: "How do I get my oven to heat evenly?",
+        answer:
+          "Preheat fully, bake on the center rack, leave about 2 inches around each pan, keep foil off the oven floor, and make sure the range is level. If one area still cooks faster, the element, sensor, igniter or door gasket is worth having checked.",
+      },
+      {
+        id: "calibrate-oven",
+        question: "Can I recalibrate my oven myself?",
+        answer:
+          "On many ovens, yes. The temperature can be offset by up to 35°F hotter or cooler from the control panel, and the owner's manual shows the button sequence. If it's off by more than that, or the offset doesn't hold, the sensor or control needs testing.",
       },
     ],
   },
