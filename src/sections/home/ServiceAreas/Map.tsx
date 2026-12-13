@@ -46,7 +46,7 @@ export function ServiceAreaMap({ flyTo = null, areas = SERVICE_AREAS }: Props) {
       />
       <FlyToController coords={flyTo} />
       {areas.map((area) => (
-        <Marker key={area.name} position={area.coords} icon={markerIcon}>
+        <Marker key={area.name} position={area.coords} icon={markerIcon} title={area.name} alt={area.name}>
           <Tooltip direction="top" offset={[0, -8]} opacity={1}>
             <span className="font-manrope text-[13px] font-semibold">{area.name}</span>
           </Tooltip>
