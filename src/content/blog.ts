@@ -1489,6 +1489,9 @@ export const blogPosts: BlogPost[] = [
           "Refrigerator cold, freezer warm: usually frost, a door that isn't closing, or a cold garage. On a Sub-Zero with separate compressors, the freezer side can fail on its own (causes 3, 9 and 10).",
           "Refrigerator cooling, but not enough to stay at 40°F: coils, door seals, overpacked shelves or a hot or cold room (causes 2 to 4 and 9).",
         ],
+        links: [
+          { href: "/blog/refrigerator-not-cooling-freezer-works", label: "Freezer cold, fridge warm? The detailed guide" },
+        ],
       },
       {
         heading: "1. Thermostat or Temperature Control Set Incorrectly",
@@ -2029,6 +2032,8 @@ export const blogPosts: BlogPost[] = [
     title: "Dishwasher Not Draining? 8 Causes and How to Fix Each",
     slug: "dishwasher-not-draining",
     date: "13.12.2026",
+    // Temporary: same photo as the not-cleaning guide until a job photo is supplied.
+    coverImage: "/images/blogs/dishwasher-not-draining.webp",
     category: "Dishwasher Repair",
     metaTitle: "Dishwasher Not Draining? 8 Causes and How to Fix Each",
     metaDescription:
@@ -2161,6 +2166,164 @@ export const blogPosts: BlogPost[] = [
         question: "How much does it cost to fix a dishwasher that won't drain?",
         answer:
           "Cleaning the filter or clearing the hose costs nothing. A drain pump, check valve or control replacement is a repair job. In Cleveland and Parma, our $89 diagnostic is waived when you go ahead with the repair, and you get the price before any work starts.",
+      },
+    ],
+  },
+  {
+    id: "18",
+    title: "Refrigerator Not Cooling but Freezer Works? 7 Causes to Check",
+    slug: "refrigerator-not-cooling-freezer-works",
+    date: "13.12.2026",
+    // Temporary: same photo as the main not-cooling guide until a job photo is supplied.
+    coverImage: "/images/blogs/refrigerator-not-cooling-freezer-works.webp",
+    category: "Refrigerator Repair",
+    metaTitle: "Refrigerator Not Cooling but Freezer Works? 7 Causes",
+    metaDescription:
+      "Freezer cold, fridge warm? The cold air isn't reaching the fresh-food side. Check the settings and vents, then the evaporator fan, defrost system and damper.",
+    excerpt:
+      "When the freezer stays cold and the fridge warms up, the cold air isn't getting through. Here are the seven causes, in the order to check them, and how to tell which one you have.",
+    relatedServiceId: "refrigerator-repair",
+    content: [
+      {
+        paragraphs: [
+          "When the freezer stays cold but the refrigerator section warms up, the cooling system itself is usually fine. The cold air made in the freezer just isn't reaching the fresh-food side. Most refrigerators cool both compartments from one evaporator coil behind the freezer's back panel, and a fan pushes part of that air through a damper and a set of vents into the fridge. So the causes are almost all about airflow: a control set wrong, vents blocked by food, an evaporator fan that has stopped, a coil iced over because the defrost system failed, or a damper stuck shut.",
+          "It can look as if the refrigerator is not running while the freezer is, but on most models there's only one compressor, and it's still running. That's why a refrigerator that has stopped cooling while the freezer works is rarely a compressor problem: if the compressor or the refrigerant were failing, the freezer would warm up too.",
+        ],
+      },
+      {
+        heading: "First, Confirm It's Only the Fridge Side",
+        paragraphs: [
+          "Put an appliance thermometer in a glass of water on a middle shelf and another in the freezer, and read them after a few hours. USDA's targets are 40°F or below for the refrigerator and 0°F for the freezer. If the freezer is near 0°F and the refrigerator is well above 40°F, you have a fridge that's not cold while the freezer works, and the causes below apply. If both are warming, the cause is different.",
+          "Perishable food that has been above 40°F for more than 4 hours should be thrown out, so move milk, meat and leftovers into the freezer or a cooler while you troubleshoot.",
+        ],
+        links: [
+          { href: "/blog/refrigerator-not-cooling", label: "Both sides warm? The full not-cooling guide" },
+        ],
+      },
+      {
+        heading: "1. A Control Set Too Warm or an Airflow Knob Moved",
+        paragraphs: [
+          "Start with the settings, because they're often bumped during cleaning. GE explains that the freezer supplies cold air to both compartments through a damper, and the fresh-food control decides how much of that air goes into the refrigerator. On top-freezer models and older side-by-sides, the control that sets the split is often in the freezer.",
+          "Many Whirlpool top-freezer refrigerators have a separate airflow control on the freezer's back wall. Set it back to the recommended position, return the temperature controls to the middle setting, and give the refrigerator a full 24 hours before changing anything again.",
+        ],
+      },
+      {
+        heading: "2. Vents Blocked Between the Compartments",
+        paragraphs: [
+          "Cold air comes into the refrigerator through a vent, usually high on the back wall or in the ceiling of the fresh-food section, and returns to the freezer through another. Whirlpool notes that if the return vents are blocked by bulky items, the airflow loop breaks and the refrigerator compartment warms up.",
+          "Look on both sides. A packed freezer can block the outlet, and a box or a bag pushed against the fridge's back wall can block the inlet. Leave a little space around the vents and between items so air can move around the shelves.",
+        ],
+      },
+      {
+        heading: "3. An Evaporator Fan That Has Stopped",
+        paragraphs: [
+          "The evaporator fan sits behind the freezer's back panel. If it stops, the freezer stays fairly cold because it sits right against the coil, while the fresh-food side gets little or no cold air.",
+          "On many models the fan shuts off whenever a door is open, so it can seem dead when it isn't. With the freezer door open, press and hold the door switch (often the button that turns the light off) and listen for the fan, or feel for air at the freezer vents. Silence while the compressor is running points to the fan motor. A ticking or scraping sound means the blade is hitting ice, which leads to the next cause. Samsung reports a stopped fan as 22 E, and LG as Er FF.",
+        ],
+        links: [
+          { href: "/blog/refrigerator-making-loud-noise", label: "What each refrigerator noise means" },
+        ],
+      },
+      {
+        heading: "4. Ice on the Evaporator: a Failed Defrost System",
+        paragraphs: [
+          "A frost-free refrigerator melts the frost off its evaporator coil several times a day with a defrost heater. If the heater, the defrost thermostat or the control that runs them fails, frost keeps building until it blocks the air passing through the coil. The freezer may still feel cold, but almost no air reaches the refrigerator.",
+          "Signs to look for: frost or ice on the freezer's back panel, a fan that ticks against ice, and a refrigerator that cools normally for a few days after being unplugged and then slowly warms again. That last pattern is the clearest clue, because unplugging melts the ice without fixing whatever stopped the defrost cycle.",
+          "A Samsung in Cleveland came in exactly like this: freezer cold, fresh-food section warm. Ice had packed around the evaporator fan, the fan itself still worked, and the defrost heater tested open. Replacing the heater fixed it; just melting the ice would have brought the problem back within days.",
+        ],
+        links: [
+          { href: "/jobs/refrigerator-repair-cleveland", label: "The Cleveland Samsung repair" },
+          { href: "/blog/freezer-frost-buildup", label: "Frost building up in the freezer?" },
+        ],
+      },
+      {
+        heading: "5. A Damper Stuck Closed",
+        paragraphs: [
+          "The damper is a small door between the freezer and the refrigerator air passage. Older and top-freezer models often use a manual baffle tied to the control knob; newer ones use a motorized damper that the control board opens and closes based on the fresh-food temperature. If it sticks shut, breaks, or freezes closed, the fan can run normally while the refrigerator gets almost no air.",
+          "With the fan running and the doors held shut by the switch, feel for air coming out of the vent in the refrigerator compartment. Strong airflow in the freezer but none in the fridge points to the damper or a blocked duct between them.",
+        ],
+      },
+      {
+        heading: "6. A Faulty Fresh-Food Sensor or Control",
+        paragraphs: [
+          "On electronic models, a temperature sensor (thermistor) in the refrigerator compartment tells the control board how warm it is. If the sensor reads colder than the real temperature, the board keeps the damper closed or doesn't run the fan for the fridge side. A technician checks the sensor's resistance against the manufacturer's chart before suspecting the board, since the sensor fails far more often.",
+        ],
+      },
+      {
+        heading: "7. A Fridge Door That Isn't Sealing",
+        paragraphs: [
+          "A leaking door seal on the refrigerator side lets warm, humid air in, and the freezer is unaffected. Condensation or water droplets inside the fresh-food compartment are a common sign. Close the door on a sheet of paper at several points around the gasket; where it slides out without resistance, the seal isn't holding. Also check that the door isn't held open by a drawer or an overfilled door bin.",
+        ],
+      },
+      {
+        heading: "Dual-Evaporator and Built-In Refrigerators Work Differently",
+        paragraphs: [
+          "Some refrigerators don't share one coil. Samsung's Twin Cooling models have a separate evaporator and fan for the fresh-food section, so a warm fridge there points to frost or a fan on the refrigerator side, and there's no damper to check. Many built-ins, including Sub-Zero, go further and use separate compressors for the two compartments, which means the refrigerator side can have its own sealed-system failure while the freezer keeps working.",
+        ],
+        links: [
+          { href: "/brands/samsung", label: "Samsung refrigerator repair" },
+          { href: "/brands/sub-zero", label: "Sub-Zero refrigerator repair" },
+        ],
+      },
+      {
+        heading: "What You Can Do Before Calling",
+        paragraphs: [
+          "Work through these in order. The first three cost nothing; the fourth is a temporary fix that also tells you a lot:",
+        ],
+        list: [
+          "Reset the controls to the middle or recommended setting and wait 24 hours",
+          "Clear the vents in both compartments and leave space for air around them",
+          "Hold the door switch and listen for the evaporator fan",
+          "If there's frost on the freezer's back panel, unplug the refrigerator with the doors open for about a day to melt it (move the food first and lay towels down). If cooling returns and then fades again, the defrost system needs repair.",
+        ],
+      },
+      {
+        heading: "Refrigerator Repair in Cleveland & Parma",
+        paragraphs: [
+          "If the fan is silent, the frost keeps coming back, or there's no air at the fridge vent, the part needs testing and replacing. Margus Appliance diagnoses refrigerators on site for $89, waived when you go ahead with the repair, with a 180-day parts and labor warranty on the work.",
+        ],
+        links: [
+          { href: "/services/refrigerator-repair", label: "Refrigerator repair" },
+          { href: "/contact", label: "Book a refrigerator repair visit" },
+        ],
+      },
+    ],
+    faqs: [
+      {
+        id: "compressor-or-airflow",
+        question: "Is it the compressor if only the refrigerator side is warm?",
+        answer:
+          "Rarely, on a standard refrigerator. One compressor and one coil cool both compartments, so a compressor problem warms the freezer too. A cold freezer with a warm fridge points to airflow: the evaporator fan, frost on the coil, a stuck damper or blocked vents. Built-ins with separate compressors, such as Sub-Zero, are the exception.",
+      },
+      {
+        id: "evaporator-fan-bad",
+        question: "How do I know if my evaporator fan is bad?",
+        answer:
+          "Open the freezer, hold the door switch in so the refrigerator thinks the door is closed, and listen while the compressor is running. No sound and no air from the freezer vents points to the fan motor. A ticking or scraping sound usually means ice has built up around the blade.",
+      },
+      {
+        id: "damper-stuck",
+        question: "How can I tell if the damper is stuck closed?",
+        answer:
+          "With the evaporator fan running, feel for air at the vent in the refrigerator compartment. If air is moving in the freezer but nothing comes into the fridge, the damper or the duct between the compartments is the likely problem.",
+      },
+      {
+        id: "unplug-fix",
+        question: "Will unplugging the refrigerator fix it?",
+        answer:
+          "It can bring the cooling back for a few days by melting ice off the evaporator, but if the defrost system has failed, the ice comes back. Treat it as a test: cooling that returns and then fades again points to the defrost heater, its thermostat or the control.",
+      },
+      {
+        id: "side-by-side-warm",
+        question: "Why is my side-by-side refrigerator not cooling but the freezer is fine?",
+        answer:
+          "On a side-by-side, cold air crosses from the freezer to the refrigerator through vents near the top, so ice in that passage, a stopped evaporator fan or a closed damper cuts off the fridge side. Check the vents first, then listen for the fan with the door switch held in.",
+      },
+      {
+        id: "move-food",
+        question: "Should I move food to the freezer while I wait for a repair?",
+        answer:
+          "Yes for perishables. USDA advises throwing out perishable food that has been above 40°F for more than 4 hours, so move meat, dairy and leftovers into the freezer or a cooler with ice until the refrigerator holds 40°F again.",
       },
     ],
   },

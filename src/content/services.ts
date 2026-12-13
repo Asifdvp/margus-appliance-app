@@ -55,6 +55,7 @@ export const SERVICES: Service[] = [
         ],
         links: [
           { href: "/blog/refrigerator-not-cooling", label: "Why a refrigerator stops cooling" },
+          { href: "/blog/refrigerator-not-cooling-freezer-works", label: "Freezer cold, fridge warm: 7 causes" },
           { href: "/blog/refrigerator-making-loud-noise", label: "What a loud refrigerator means" },
         ],
       },
