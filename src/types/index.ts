@@ -108,6 +108,9 @@ export type RecentJob = {
   location?: string;
   date?: string;
   problem?: string;
+  /** ISO date the page itself was published or last substantially changed.
+   *  Feeds the sitemap's lastmod when the job has no shown `date`. */
+  updated?: string;
   /** Brand id (e.g. "sub-zero") — cross-linked to /brands/{id} only if that brand has a detail page. */
   brand?: string;
   heroTitle?: string;

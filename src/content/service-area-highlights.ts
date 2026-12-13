@@ -2,6 +2,8 @@ import type { BlogSection, FaqItem } from "@/types";
 
 export type ServiceAreaHighlight = {
   name: string;
+  /** ISO date of the last real content change; feeds the sitemap's lastmod. */
+  updated?: string;
   /** URL slug for /service-areas/{slug}. */
   slug: string;
   text: string;
@@ -43,6 +45,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "Parma",
     slug: "parma",
+    updated: "2026-12-13",
     serviceFocus: "washer-repair",
     details: [
       {
@@ -94,6 +97,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "Cleveland",
     slug: "cleveland",
+    updated: "2026-12-13",
     serviceFocus: "refrigerator-repair",
     details: [
       {
@@ -142,6 +146,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "Cleveland Heights",
     slug: "cleveland-heights",
+    updated: "2026-12-13",
     serviceFocus: "dryer-repair",
     details: [
       {
@@ -178,6 +183,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "Lakewood",
     slug: "lakewood",
+    updated: "2026-12-13",
     serviceFocus: "oven-repair",
     details: [
       {
@@ -214,6 +220,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "Westlake",
     slug: "westlake",
+    updated: "2026-12-13",
     serviceFocus: "oven-repair",
     details: [
       {
@@ -273,6 +280,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "Avon Lake",
     slug: "avon-lake",
+    updated: "2026-12-13",
     serviceFocus: "dryer-repair",
     details: [
       {
@@ -332,6 +340,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "Strongsville",
     slug: "strongsville",
+    updated: "2026-12-13",
     serviceFocus: "refrigerator-repair",
     details: [
       {
@@ -367,6 +376,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "Brecksville",
     slug: "brecksville",
+    updated: "2026-12-13",
     serviceFocus: "refrigerator-repair",
     details: [
       {
@@ -401,6 +411,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "North Olmsted",
     slug: "north-olmsted",
+    updated: "2026-12-13",
     serviceFocus: "refrigerator-repair",
     details: [
       {
@@ -434,6 +445,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "Euclid",
     slug: "euclid",
+    updated: "2026-12-13",
     // Washing machine 53 impressions at 6.4, dryer 28, fridge 30 + 16 / 90 days.
     metaTitle: "Euclid Appliance Repair | Washer, Dryer & Refrigerator",
     metaDescription:
@@ -477,6 +489,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "Akron",
     slug: "akron",
+    updated: "2026-12-13",
     serviceFocus: "refrigerator-repair",
     details: [
       {
@@ -516,6 +529,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "Solon",
     slug: "solon",
+    updated: "2026-12-13",
     serviceFocus: "ice-maker-repair",
     text: "Solon calls skew toward newer-construction homes, and the appliance issues we see most often there are ice maker and water-dispenser problems rather than mechanical breakdowns.",
     faqs: [
@@ -536,6 +550,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "Independence",
     slug: "independence",
+    updated: "2026-12-13",
     serviceFocus: "dryer-repair",
     details: [
       {
@@ -572,6 +587,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "Shaker Heights",
     slug: "shaker-heights",
+    updated: "2026-12-13",
     serviceFocus: "refrigerator-repair",
     details: [
       {
@@ -607,6 +623,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "Parma Heights",
     slug: "parma-heights",
+    updated: "2026-12-13",
     serviceFocus: "ice-maker-repair",
     text: "Parma Heights borders our home base in Parma, so it's one of the fastest areas for us to reach. A recent call there was a Whirlpool refrigerator that had stopped making ice — we worked through freezer temperature and water supply before replacing the ice maker itself, rather than guessing at the part.",
     jobSlug: "refrigerator-repair-parma-heights",
