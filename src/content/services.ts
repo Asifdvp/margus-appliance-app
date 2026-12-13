@@ -191,7 +191,7 @@ export const SERVICES: Service[] = [
       {
         heading: "Fill, Wash, Drain, Spin: Where a Washer Actually Fails",
         paragraphs: [
-          "A washer runs the same four stages on every load, and each stage leans on different parts. Filling depends on the water inlet valve and a pressure sensor that reads the water level through a thin hose on the tub. Washing depends on the motor and, on a top-loader, the agitator or impeller drive. Draining depends on the pump, its filter and the drain hose. Spinning depends on the motor, the door or lid lock, and the suspension that keeps a heavy, wet drum steady at speed.",
+          "A clothes washer runs the same four stages on every load, and each stage leans on different parts. Filling depends on the water inlet valve and a pressure sensor that reads the water level through a thin hose on the tub. Washing depends on the motor and, on a top-loader, the agitator or impeller drive. Draining depends on the pump, its filter and the drain hose. Spinning depends on the motor, the door or lid lock, and the suspension that keeps a heavy, wet drum steady at speed.",
           "Where the cycle stops is the first clue. A washer that never fills points at the inlet valve or the water supply; on a Maytag in Westlake that had stopped filling, the inlet valve had failed and was no longer letting water in. Water left sitting in the drum points at the drain side. A machine that fills and drains but won't spin is usually the lid or door lock, an unbalanced load or the drive. Testing in that order means the first part replaced is the one that actually failed.",
         ],
         links: [
