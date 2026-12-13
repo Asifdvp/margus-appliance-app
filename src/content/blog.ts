@@ -112,10 +112,10 @@ export const blogPosts: BlogPost[] = [
           "The most common cause is a clogged drain pump filter or a kinked drain hose. Both are quick to check yourself — if neither is the issue, a failing drain pump or lid switch is the likely cause.",
       },
       {
-        id: "wont-drain-or-spin",
-        question: "Why won't my washer drain or spin?",
+        id: "spin-without-draining",
+        question: "Will a washer spin if it can't drain?",
         answer:
-          "Most washers won't spin while water is still in the tub, so a drain fault usually shows up as a washer that does neither. Start with the drain pump filter and the hose. If the water drains on a drain-only cycle but the drum still won't spin, the fault is on the spin side instead, usually the lid lock or door lock, the drive belt or the motor.",
+          "Usually not. Most washers won't spin while water is still in the tub, so a drain fault tends to look like a washer that neither drains nor spins. If the water does drain on a drain-only cycle but the drum still won't spin, the fault is on the spin side instead, usually the lid lock or door lock, the drive belt or the motor.",
       },
       {
         id: "partial-drain",
@@ -720,43 +720,104 @@ export const blogPosts: BlogPost[] = [
     title: "Why Is My Washing Machine Making a Loud Banging Noise?",
     slug: "washing-machine-banging-noise",
     date: "05.03.2026",
+    updated: "2026-12-13",
     coverImage: "/images/blogs/washing-machine-banging-noise.webp",
     category: "Washer Repair",
-    metaTitle: "Washer Making a Loud Banging Noise? Here's Why",
+    metaTitle: "Washing Machine Banging Noise on Spin? 8 Causes to Check",
     metaDescription:
-      "A washer that bangs or thumps during the spin cycle usually means an unbalanced load, unlevel feet, or worn bearings. Learn what to check first.",
+      "Washer banging or knocking on spin? Check the load, the feet and the shipping bolts first, then the shocks, suspension, counterweight and drum support.",
     excerpt:
-      "A banging or thumping washer is more than just annoying — it's a sign that something is wrong. Here are the most likely causes and what to do about each one.",
+      "A banging washer is usually off balance. When it isn't, the sound tells you which part has worn or worked loose. Here are the eight causes, in the order worth checking.",
     relatedServiceId: "washer-repair",
     content: [
       {
         paragraphs: [
+          "A washing machine that bangs during the spin cycle is usually off balance: a heavy item has bunched on one side of the drum, the machine isn't level, or on a new front-loader the shipping bolts are still in. If it keeps banging with a balanced load and steady feet, something that holds the tub in place has worn or worked loose, such as the shock absorbers, the suspension rods, a counterweight or the drum support.",
           "A washing machine that bangs, thumps, or walks across the floor during the spin cycle is one of the most alarming appliance problems homeowners encounter. In most cases, the fix is straightforward.",
         ],
       },
       {
-        heading: "Unbalanced Load",
+        heading: "What the Sound Tells You",
+        paragraphs: [
+          "Listen to when the noise starts and what it sounds like. That narrows it down before you move the machine:",
+        ],
+        list: [
+          "Thumping that builds as the spin speeds up and stops once you rearrange the clothes: an unbalanced load",
+          "The whole washer rocking or creeping across the floor: feet that aren't level, or a floor that flexes",
+          "Violent shaking from the very first spin of a new front-loader: shipping bolts left in",
+          "A metal clank or rattle that comes and goes: something loose between the drum and the tub",
+          "Knocking on every spin, even with a small load: worn shocks or suspension, or a loose counterweight",
+          "A rumble or roar that gets louder with speed: worn drum bearings",
+        ],
+      },
+      {
+        heading: "1. Unbalanced Load",
         paragraphs: [
           "The most common cause by far. A single heavy item — like a bath towel or jeans — can bunch up on one side of the drum and throw the machine off balance. Stop the cycle, redistribute the load evenly, and restart.",
+          "Comforters, bath mats and a mix of heavy and light pieces that wind around each other cause most of it. A front-loader tries to sort it out on its own by tumbling the load back and forth before it spins. When that fails, it slows down or stops, and many models show an unbalance code such as UE on an LG or Ub on a Samsung.",
         ],
       },
       {
-        heading: "Unlevel Machine",
+        heading: "2. Unlevel Machine",
         paragraphs: [
           "If all four feet aren't firmly on the floor, the washer will rock during agitation. Adjust the leveling feet and confirm stability by pressing on each corner — the machine shouldn't rock at all.",
+          "Once it's level, tighten the lock nuts on the feet so they can't creep. A washer on a wooden floor shakes more than one on concrete, and so does one on a pedestal or stacking kit that isn't bolted to it properly.",
         ],
       },
       {
-        heading: "Worn Drum Bearings",
+        heading: "3. Shipping Bolts Still In (New Front-Loaders)",
         paragraphs: [
-          "A deep rumbling or grinding noise — especially one that gets worse over time — usually means the drum bearings are worn. This is a more serious repair but very much worth doing if the machine is otherwise in good condition.",
+          "Front-loaders leave the factory with bolts through the back panel, usually four, that lock the tub so it can't move in transit. If they aren't taken out during installation, the tub can't float on its suspension, and the washer shakes and bangs hard from its first spin. LG warns that running it this way can damage the washer permanently.",
+          "Look at the back of the machine for bolt heads with plastic spacers. Remove them with the wrench that came with the washer, cap the holes and keep the bolts for any future move. Top-loaders don't use them.",
         ],
       },
       {
-        heading: "Damaged Shock Absorbers or Suspension Rods",
+        heading: "4. Something Loose in the Drum",
+        paragraphs: [
+          "Coins, keys, buttons and bra underwires can slip between the drum and the outer tub, where they clank or rattle with every turn. Check pockets before a wash. On a front-loader, a lot of it ends up in the drain pump filter behind the small panel at the bottom front, so look there first.",
+        ],
+      },
+      {
+        heading: "5. Damaged Shock Absorbers or Suspension Rods",
         paragraphs: [
           "Front-load washers use shock absorbers; top-loaders use suspension rods. When these wear out, the drum has too much movement during the spin cycle, causing banging against the cabinet.",
+          "The damage doesn't stay with the suspension. On a washer in Cleveland Heights, worn shocks let the tub swing hard enough to pull a hose off the outer tub, and the first sign was a leak, not the noise.",
+        ],
+        links: [
+          { href: "/jobs/washer-repair-cleveland-heights", label: "The Cleveland Heights washer leak" },
+          { href: "/services/washer-repair", label: "Washer repair" },
+        ],
+      },
+      {
+        heading: "6. A Loose Counterweight",
+        paragraphs: [
+          "Front-loaders carry heavy concrete weights bolted to the outer tub to steady it at high speed, and some top-loaders have one too. When a bolt works loose, the weight knocks against the tub on every spin. Tightening it is quick once the panel is off; a cracked weight has to be replaced.",
+        ],
+      },
+      {
+        heading: "7. A Cracked Drum Support",
+        paragraphs: [
+          "On a front-loader the drum hangs from an aluminum bracket at the back, usually called the spider arm. Years of water and detergent residue can corrode it until an arm cracks. Then the drum wobbles and slams the tub, and it gets worse quickly. Like bearings, it's a tub-apart repair, so on an older machine weigh it against replacing.",
+        ],
+        links: [
+          { href: "/blog/repair-vs-replace-appliance", label: "When to repair and when to replace" },
+        ],
+      },
+      {
+        heading: "8. Worn Drum Bearings",
+        paragraphs: [
+          "A deep rumbling or grinding noise — especially one that gets worse over time — usually means the drum bearings are worn. This is a more serious repair but very much worth doing if the machine is otherwise in good condition.",
+          "On a front-loader the bearings sit at the back of the outer tub, and they often fail after the seal in front of them starts letting water through. On an older machine, this is where replacing often wins.",
+        ],
+      },
+      {
+        heading: "When to Stop Using It",
+        paragraphs: [
+          "Stop the washer if the tub hits the cabinet hard enough to move the machine, if there's water on the floor, or if a loud new knock starts with a small, balanced load. Every spin with a loose tub works on the hoses, the door seal and the electronics.",
           "If the noise persists after balancing the load and leveling the machine, call a technician. Bearing and suspension repairs done early prevent the vibration from causing additional damage.",
+        ],
+        links: [
+          { href: "/contact", label: "Book a washer repair visit" },
         ],
       },
     ],
@@ -778,6 +839,24 @@ export const blogPosts: BlogPost[] = [
         question: "Is it safe to keep using a washer that bangs loudly?",
         answer:
           "For a few cycles while you troubleshoot, yes. But ongoing banging accelerates wear on the drum bearings and suspension, so it's worth addressing before it turns into a bigger repair.",
+      },
+      {
+        id: "knocks-only-on-spin",
+        question: "Why does my washer knock only when it spins?",
+        answer:
+          "Spin is when the drum turns fastest, so anything loose shows up then: a counterweight bolt, worn shocks or suspension rods, a cracked drum support, or an object trapped between the drum and the tub. If it knocks on spin even when empty, the cause is mechanical rather than the load.",
+      },
+      {
+        id: "new-washer-shakes",
+        question: "Why does my new washer shake so much?",
+        answer:
+          "On a new front-loader, check the back for shipping bolts first; leaving them in makes the tub shake hard and can damage the machine. After that, check that it's level, that the lock nuts on the feet are tight, and that any pedestal is secured.",
+      },
+      {
+        id: "diy-banging",
+        question: "Can I fix a banging washer myself?",
+        answer:
+          "Often, yes. Rebalancing the load, leveling the feet, removing shipping bolts and clearing out coins are all owner jobs. Shocks and suspension rods are replaceable on many models with basic tools. Drum bearings and a cracked drum support mean taking the tub apart, which is technician work.",
       },
     ],
   },

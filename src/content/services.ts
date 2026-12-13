@@ -299,10 +299,10 @@ export const SERVICES: Service[] = [
           "Yes, front-load and top-load washers alike, including stackable front-loaders. On front-loaders the usual repairs are the drain pump and its filter, the door lock, the door boot, the shock absorbers and, on older machines, the drum bearings. A front-loader that won't drain often has a clogged pump filter behind the small panel at the bottom front.",
       },
       {
-        id: "shaking-walking",
-        question: "Why does my washer shake or move across the floor?",
+        id: "shaking-worth-repairing",
+        question: "Is a washer that shakes on every load worth repairing?",
         answer:
-          "Start with the simple causes: an unbalanced load, a washer that isn't level and, on a new front-loader, shipping bolts that were never removed. If it shakes on every load, the suspension is worn: shock absorbers on a front-loader, suspension rods or springs on a top-loader. It's worth fixing early, because the shaking loosens hoses and leads to leaks.",
+          "Usually, yes. Once the load, the leveling feet and, on a new front-loader, the shipping bolts are ruled out, constant shaking means worn shock absorbers on a front-loader or worn suspension rods or springs on a top-loader, and both are moderate repairs. Fixing it early matters, because the shaking loosens hoses and leads to leaks. The exception is an older front-loader that needs drum bearings or a new drum support, where replacing can make more sense.",
       },
       {
         id: "wont-fill",
