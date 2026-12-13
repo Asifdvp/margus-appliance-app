@@ -145,6 +145,7 @@ export const SERVICES: Service[] = [
     ],
   },
   {
+    updated: "2026-12-13",
     id: "washer-repair",
     title: "Washer Repair",
     description:
@@ -155,7 +156,7 @@ export const SERVICES: Service[] = [
     heroTitle: "Washer & Washing Machine Repair in Cleveland & Parma",
     metaTitle: "Washer & Washing Machine Repair in Cleveland & Parma",
     metaDescription:
-      "Fast, same-day washer & washing machine repair in Cleveland & Parma, OH. Honest, upfront pricing, 180-day warranty, all major brands. Call today!",
+      "Washer not draining, spinning or filling? Same-day washing machine repair in Cleveland & Parma, OH, front-load and top-load. 180-day parts & labor warranty.",
     badges: [
       "Same-day service",
       "Honest upfront pricing",
@@ -174,6 +175,7 @@ export const SERVICES: Service[] = [
       "Loud banging, grinding, or squealing noises",
       "Drum not agitating, or clothes still dirty after a wash",
       "Bad odor or mildew smell from the machine",
+      "Error code on the display, such as OE, UE, PE, nd or F21",
     ],
     commonProblemsNote:
       "If your problem isn't listed here, call us anyway — our diagnostic visit will pinpoint the exact issue.",
@@ -187,15 +189,75 @@ export const SERVICES: Service[] = [
         ],
       },
       {
+        heading: "Fill, Wash, Drain, Spin: Where a Washer Actually Fails",
+        paragraphs: [
+          "A washer runs the same four stages on every load, and each stage leans on different parts. Filling depends on the water inlet valve and a pressure sensor that reads the water level through a thin hose on the tub. Washing depends on the motor and, on a top-loader, the agitator or impeller drive. Draining depends on the pump, its filter and the drain hose. Spinning depends on the motor, the door or lid lock, and the suspension that keeps a heavy, wet drum steady at speed.",
+          "Where the cycle stops is the first clue. A washer that never fills points at the inlet valve or the water supply; on a Maytag in Westlake that had stopped filling, the inlet valve had failed and was no longer letting water in. Water left sitting in the drum points at the drain side. A machine that fills and drains but won't spin is usually the lid or door lock, an unbalanced load or the drive. Testing in that order means the first part replaced is the one that actually failed.",
+        ],
+        links: [
+          { href: "/blog/washing-machine-wont-drain", label: "Washer won't drain? 7 fixes to try first" },
+          { href: "/jobs/washer-repair-westlake", label: "The Westlake Maytag that wouldn't fill" },
+        ],
+      },
+      {
+        heading: "Front-Load and Top-Load Washers Fail in Different Places",
+        paragraphs: [
+          "A front-loader turns its drum on its side, so the door seal, the drain pump filter and the rear bearings do work a top-loader never asks of them. The rubber door boot holds water and lint after every load, which is why manufacturers tell owners to leave the door open between loads and wipe the seal regularly. The drain pump filter sits behind a small access panel at the bottom front, and LG recommends cleaning it monthly; a clogged one is behind plenty of slow drains and OE codes.",
+          "The expensive front-load failure is the drum bearings. They sit at the back of the outer tub, often fail after the seal in front of them starts letting water through, and show up as a roar or grind that gets louder as the spin speeds up. Reaching them means taking the tub apart, so on an older machine this is the repair where replacing starts to make more sense.",
+          "Top-loaders fail around the lid lock or lid switch, the drive (agitator, coupler or transmission, depending on the design) and the suspension. Worn suspension rods or springs let the tub swing and bang, and a washer that walks across the floor or throws an unbalance code on every load is usually telling you the suspension is worn, not the motor.",
+        ],
+        note: "A brand-new front-loader that shakes violently from its first spin usually still has its shipping bolts in. LG warns that running it that way can damage the washer permanently.",
+      },
+      {
+        heading: "When the Shaking Is the Real Fault",
+        paragraphs: [
+          "Vibration rarely stays a vibration problem. A tub that moves more than it should pulls on everything attached to it, and the first thing to give is often a hose rather than the suspension itself.",
+          "That was the case with a washer in Cleveland Heights that leaked during the wash cycle. The pressure hose had come off the outer tub, and reattaching it would have stopped the leak for a while. The reason it came off was worn shock absorbers letting the tub shake during spin, so the shocks were replaced and the hose was secured at the same time.",
+          "A top-load LG in Parma showed the same pattern through an error code. Its PE code meant a wrong water-level reading, and the pressure sensor had failed. On top-load LGs, worn suspension rods are often what shakes the sensor hose loose, so the hose was reseated and secured along with the new sensor. A new sensor on a loose hose brings the code straight back.",
+        ],
+        links: [
+          { href: "/jobs/washer-repair-cleveland-heights", label: "The Cleveland Heights washer leak" },
+          { href: "/jobs/lg-washer-pe-error-parma", label: "The Parma LG washer with a PE code" },
+          { href: "/blog/washing-machine-banging-noise", label: "Washer banging during spin? What it means" },
+        ],
+      },
+      {
+        heading: "Washer Error Codes and What They Report",
+        paragraphs: [
+          "A washer's display reports the stage that failed, not the part. The common ones:",
+        ],
+        list: [
+          "LG OE, Samsung nd, 5C, 5E or SE, Whirlpool front-load F21: the washer couldn't drain in time. Filter, pump, hose or the house drain",
+          "LG UE, Samsung UE or Ub: the load is out of balance. If it shows on every load, it points at the suspension or the leveling",
+          "LG PE: the water-level reading is wrong. The pressure sensor or the hose that feeds it",
+          "LG LE: the motor is locked or overloaded",
+          "Whirlpool top-load F5 E3: the lid lock isn't locking",
+          "Samsung dC: the door or the balance, depending on the model",
+        ],
+        note: "A code names a circuit. The part behind it is found by testing, which is why two washers showing the same code can need different repairs.",
+        links: [
+          { href: "/brands/lg", label: "LG washer repair" },
+          { href: "/brands/samsung", label: "Samsung washer repair" },
+          { href: "/brands/whirlpool", label: "Whirlpool washer repair" },
+        ],
+      },
+      {
         heading: "Should You Repair or Replace Your Washer?",
         paragraphs: [
           "It comes down to three things: the machine's age, the repair cost, and warranty coverage. As a rule of thumb, a washer under 8 years old with a common fault (like a bad pump or belt) is usually worth repairing, while a very old machine with a failed motor or transmission may cost more to fix than it's worth. Our technician gives you an honest, upfront quote based on the actual fault found on-site — so you can decide with facts, not guesswork.",
+          "Pumps, inlet valves, lid locks, belts, shock absorbers and suspension rods are modest repairs on almost any washer. Front-load drum bearings and a failed control board on an older machine are where the numbers usually turn.",
+        ],
+        links: [
+          { href: "/blog/repair-vs-replace-appliance", label: "When to repair and when to replace an appliance" },
         ],
       },
       {
         heading: "Washer Repair Across Greater Cleveland",
         paragraphs: [
           "We provide washer and washing machine repair throughout the Greater Cleveland area, including Parma, Lakewood, Strongsville, Cleveland Heights, North Olmsted, Westlake, Solon, Euclid, Avon, and Medina, plus many surrounding communities.",
+        ],
+        links: [
+          { href: "/service-areas", label: "See every city we cover" },
         ],
       },
     ],
@@ -230,6 +292,36 @@ export const SERVICES: Service[] = [
         answer:
           "Yes. We offer same-day service across Cleveland, Parma, and surrounding areas whenever our schedule allows.",
       },
+      {
+        id: "front-load",
+        question: "Do you repair front-load washers?",
+        answer:
+          "Yes, front-load and top-load washers alike, including stackable front-loaders. On front-loaders the usual repairs are the drain pump and its filter, the door lock, the door boot, the shock absorbers and, on older machines, the drum bearings. A front-loader that won't drain often has a clogged pump filter behind the small panel at the bottom front.",
+      },
+      {
+        id: "shaking-walking",
+        question: "Why does my washer shake or move across the floor?",
+        answer:
+          "Start with the simple causes: an unbalanced load, a washer that isn't level and, on a new front-loader, shipping bolts that were never removed. If it shakes on every load, the suspension is worn: shock absorbers on a front-loader, suspension rods or springs on a top-loader. It's worth fixing early, because the shaking loosens hoses and leads to leaks.",
+      },
+      {
+        id: "wont-fill",
+        question: "Why won't my washer fill with water?",
+        answer:
+          "First check that both supply valves behind the washer are open and the hoses aren't kinked. If water reaches the machine but doesn't go in, the inlet valve or the screens inside it are the usual cause, which was the fault on a Maytag we repaired in Westlake. A failed water-level sensor can also stop the fill.",
+      },
+    ],
+    whyChoosePoints: [
+      "Where the cycle stops is tested first (fill, drain, spin or lock), so the part replaced is the part that failed",
+      "Vibration is treated as a cause: worn shocks or suspension rods are fixed along with the hose or sensor they shook loose",
+      "Stored error codes are read and the circuit behind them tested, rather than a part ordered off the code",
+      "Front-load drain filters, door boots and bearings, and top-load lid locks and suspensions, are routine work",
+      "180-day parts and labor warranty on every completed washer repair",
+    ],
+    closingHeading: "Washer Repair That Finds What Shook It Loose",
+    closingText: [
+      "The repeat call on a washer usually comes from fixing only the symptom. A hose gets reattached or a sensor gets replaced, the leak or the code stops, and a few weeks later it's back, because the tub is still shaking hard enough to work things loose.",
+      "So we look at why a part failed as well as which part failed: the suspension, the load balance and the leveling get checked alongside the pump, valve or sensor in front of us. You get the failed part named and priced before the work starts. Same-day and next-day appointments across Cleveland, Parma and Greater Cleveland when scheduling allows.",
     ],
   },
   {
