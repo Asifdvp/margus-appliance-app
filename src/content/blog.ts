@@ -305,14 +305,19 @@ export const blogPosts: BlogPost[] = [
         heading: "7. A Blown Thermal Fuse or Thermal Cutoff",
         paragraphs: [
           "The thermal fuse is a one-time safety device that cuts power to the heating element if the dryer overheats. Once it blows, the dryer runs but produces no heat. It's inexpensive to replace but requires locating the correct part for your model.",
+          "Thermal fuse failures are common, and a fuse usually blows because something made the dryer run too hot: most often a clogged vent, a packed lint screen or a blower wheel that stopped moving air. A new fuse on a restricted vent can blow again. On a gas dryer, a shorted gas valve coil can take one out too.",
           "Which part cuts the heat depends on the dryer. On many electric dryers built by Whirlpool, including Maytag, Amana and Kenmore models with a 110 model-number prefix, a blown thermal fuse stops the dryer from running at all. When one of those runs but stays cold, the usual culprit is the thermal cutoff on the heater housing. It's sold in a kit with the high-limit thermostat so the two are replaced together.",
           "Testing either part means unplugging the dryer and taking a panel off. A good fuse or cutoff shows continuity on a multimeter; a blown one reads open.",
+        ],
+        links: [
+          { href: "/services/dryer-repair", label: "Dryer repair that finds why the fuse blew" },
         ],
       },
       {
         heading: "8. A Failed Heating Element (Electric Dryers)",
         paragraphs: [
           "Electric dryers use a coiled heating element that can burn out over time. A multimeter test will confirm whether the element has continuity — if not, it needs to be replaced.",
+          "Heating element failures are common on electric dryers too. Every heating cycle stresses the coil, and a restricted vent makes it run hotter than it should, which shortens its life.",
           "Some elements have two coils. When one breaks, the dryer still gets warm but takes far longer to dry, which is easy to mistake for a vent problem.",
           "On a five-year-old Samsung dryer in Independence, the thermal fuse and the thermostat both tested good, and the element turned out to be the failed part. That dryer ran several heavy loads most days, and every heating cycle wears an element a little more. Testing the fuse and thermostat first is what ruled out the cheaper parts instead of guessing.",
           "An element can also fail the opposite way. If a dryer gives off heat while it's switched off, or while the drum isn't turning, the element may be touching its metal housing. Turn the dryer off at the breaker and leave it off until it's inspected, because with the drum stopped nothing is moving that heat out of the cabinet.",
@@ -992,7 +997,7 @@ export const blogPosts: BlogPost[] = [
           "Both sides warm, with the compressor running: the heat isn't leaving the cabinet. Look at the coils and the condenser fan first, a sealed-system problem last (causes 4, 5 and 10).",
           "Freezer cold, refrigerator warm: almost always an airflow problem, meaning the evaporator fan or an iced-over evaporator coil (causes 6 and 7).",
           "Refrigerator cold, freezer warm: usually frost, a door that isn't closing, or a cold garage. On a Sub-Zero with separate compressors, the freezer side can fail on its own (causes 3, 9 and 10).",
-          "Cold, but not cold enough: coils, door seals, overpacked shelves or a hot or cold room (causes 2 to 4 and 9).",
+          "Refrigerator cooling, but not enough to stay at 40°F: coils, door seals, overpacked shelves or a hot or cold room (causes 2 to 4 and 9).",
         ],
       },
       {

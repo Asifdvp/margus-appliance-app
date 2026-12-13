@@ -427,7 +427,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
         id: "north-ridgeville",
         question: "Do you cover North Ridgeville?",
         answer:
-          "Yes. North Ridgeville is on our city list, about 15 miles from the Parma shop and roughly 5 miles southwest of North Olmsted. It doesn't have a page of its own yet, so this one covers it, with the same $89 diagnostic, waived when you go ahead with the repair, and the same 180-day parts and labor warranty.",
+          "Yes, we do appliance repair in North Ridgeville. It's on our city list, about 15 miles from the Parma shop and roughly 5 miles southwest of North Olmsted. It doesn't have a page of its own yet, so this one covers it, with the same $89 diagnostic, waived when you go ahead with the repair, and the same 180-day parts and labor warranty.",
       },
     ],
   },
