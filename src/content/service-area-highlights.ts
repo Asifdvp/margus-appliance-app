@@ -2,7 +2,11 @@ import type { BlogSection, FaqItem } from "@/types";
 
 export type ServiceAreaHighlight = {
   name: string;
-  /** ISO date of the last real content change; feeds the sitemap's lastmod. */
+  /**
+   * ISO date this city page's own copy last changed (intro, sections, FAQs,
+   * links in the body). Feeds the sitemap's lastmod. Never bump it for
+   * template-wide changes; leave it unset when the date isn't known.
+   */
   updated?: string;
   /** URL slug for /service-areas/{slug}. */
   slug: string;
@@ -529,7 +533,6 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "Solon",
     slug: "solon",
-    updated: "2026-12-13",
     serviceFocus: "ice-maker-repair",
     text: "Solon calls skew toward newer-construction homes, and the appliance issues we see most often there are ice maker and water-dispenser problems rather than mechanical breakdowns.",
     faqs: [
@@ -623,7 +626,6 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "Parma Heights",
     slug: "parma-heights",
-    updated: "2026-12-13",
     serviceFocus: "ice-maker-repair",
     text: "Parma Heights borders our home base in Parma, so it's one of the fastest areas for us to reach. A recent call there was a Whirlpool refrigerator that had stopped making ice — we worked through freezer temperature and water supply before replacing the ice maker itself, rather than guessing at the part.",
     jobSlug: "refrigerator-repair-parma-heights",

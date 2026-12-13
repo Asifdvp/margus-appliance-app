@@ -106,6 +106,7 @@ export const RECENT_JOBS: RecentJob[] = [
   {
     id: "job-3",
     slug: "refrigerator-repair-brecksville",
+    updated: "2026-12-13",
     image: "/images/recent-jobs/job-3/cover.webp",
     alt: "Refrigerator repair in Brecksville",
     service: "Refrigerator Repair",

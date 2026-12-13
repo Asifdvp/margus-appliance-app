@@ -6,27 +6,72 @@ import { brands } from "@/content/brands";
 import { SERVICE_AREA_HIGHLIGHTS } from "@/content/service-area-highlights";
 import { SITE_URL as BASE_URL } from "@/shared/lib/seo";
 
-// lastModified is intentionally omitted below wherever there's no real
-// per-item content date to report — a build-time `new Date()` for every
-// entry is indistinguishable from a fake "everything just changed" signal
-// (see commit history for the bug this replaced). blogPages/jobPages have
-// real per-post/per-job dates, so those keep lastModified.
+// lastModified must be the date of the page's last *significant* change —
+// its own copy, headings, structured data or links in the body. Google only
+// uses lastmod when it stays verifiably accurate, so a build-time
+// `new Date()` on every entry (the bug this replaced) or a bump for a
+// header/footer/template tweak teaches it to ignore the field site-wide.
+// Entries with no known content date leave lastModified out.
+
+// Pages without a content file of their own. Bump an entry when that page's
+// own content changes; leave it for template-wide changes. 2026-12-13:
+// contact and brands hub rewritten; home and /jobs gained the new job cards;
+// /blog the new guide and rewritten titles; /service-areas rewritten city
+// snippets; /services a new intro; /sitemap links to the new pages.
+const STATIC_UPDATED: Record<string, string> = {
+  "/": "2026-12-13",
+  "/services": "2026-12-13",
+  "/contact": "2026-12-13",
+  "/blog": "2026-12-13",
+  "/jobs": "2026-12-13",
+  "/service-areas": "2026-12-13",
+  "/brands": "2026-12-13",
+  "/sitemap": "2026-12-13",
+};
+
+const ddmmyyyyToISO = (d: string) => d.split(".").reverse().join("-");
+const latest = (...dates: (string | undefined)[]) =>
+  dates.filter((d): d is string => !!d).sort().pop();
+
+// Hubs that list guides or jobs change whenever a new one is published, so
+// their date can never be older than the newest item they show.
+const newestPost = latest(...blogPosts.map((p) => ddmmyyyyToISO(p.date)));
+const newestJob = latest(
+  ...RECENT_JOBS.map((j) => j.updated ?? (j.date ? ddmmyyyyToISO(j.date) : undefined)),
+);
+const HUB_ITEMS: Record<string, (string | undefined)[]> = {
+  "/blog": [newestPost],
+  "/jobs": [newestJob],
+  "/sitemap": [newestPost, newestJob],
+};
+
+function staticEntry(
+  path: string,
+  changeFrequency: MetadataRoute.Sitemap[number]["changeFrequency"],
+  priority: number,
+): MetadataRoute.Sitemap[number] {
+  const date = latest(STATIC_UPDATED[path], ...(HUB_ITEMS[path] ?? []));
+  return {
+    url: `${BASE_URL}${path}`,
+    ...(date ? { lastModified: new Date(date) } : {}),
+    changeFrequency,
+    priority,
+  };
+}
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const staticPages: MetadataRoute.Sitemap = [
-    { url: `${BASE_URL}/`, changeFrequency: "weekly", priority: 1.0 },
-    { url: `${BASE_URL}/about`, changeFrequency: "monthly", priority: 0.8 },
-    { url: `${BASE_URL}/services`, changeFrequency: "weekly", priority: 0.9 },
-    // Real dates only: the contact page and the brands hub were rewritten on
-    // 2026-12-13. The other static pages have had no dated content change.
-    { url: `${BASE_URL}/contact`, lastModified: new Date("2026-12-13"), changeFrequency: "monthly", priority: 0.7 },
-    { url: `${BASE_URL}/blog`, changeFrequency: "weekly", priority: 0.8 },
-    { url: `${BASE_URL}/jobs`, changeFrequency: "weekly", priority: 0.7 },
-    { url: `${BASE_URL}/service-areas`, changeFrequency: "monthly", priority: 0.8 },
-    { url: `${BASE_URL}/brands`, lastModified: new Date("2026-12-13"), changeFrequency: "monthly", priority: 0.5 },
-    { url: `${BASE_URL}/privacy-policy`, changeFrequency: "yearly", priority: 0.2 },
-    { url: `${BASE_URL}/terms-of-service`, changeFrequency: "yearly", priority: 0.2 },
-    { url: `${BASE_URL}/sitemap`, changeFrequency: "monthly", priority: 0.3 },
+    staticEntry("/", "weekly", 1.0),
+    staticEntry("/about", "monthly", 0.8),
+    staticEntry("/services", "weekly", 0.9),
+    staticEntry("/contact", "monthly", 0.7),
+    staticEntry("/blog", "weekly", 0.8),
+    staticEntry("/jobs", "weekly", 0.7),
+    staticEntry("/service-areas", "monthly", 0.8),
+    staticEntry("/brands", "monthly", 0.5),
+    staticEntry("/privacy-policy", "yearly", 0.2),
+    staticEntry("/terms-of-service", "yearly", 0.2),
+    staticEntry("/sitemap", "monthly", 0.3),
   ];
 
   const servicePages: MetadataRoute.Sitemap = SERVICES.map((service) => ({
