@@ -799,23 +799,23 @@ export const RECENT_JOBS: RecentJob[] = [
     location: "Parma",
     problem: "Squeaking and grinding noise while the drum turned",
     brand: "samsung",
-    heroTitle: "Samsung Dryer Repair in Parma — Squeaking and Grinding Noise",
+    heroTitle: "Samsung Dryer Squeaking in Parma — Drum Roller Replacement",
     badges: [
       "Drum roller kit replaced",
       "Stacked unit taken apart in place",
       "Squeak and grind traced to the drum supports",
     ],
-    metaTitle: "Samsung Dryer Squeaking & Grinding in Parma, OH",
+    metaTitle: "Samsung Dryer Squeaking & Grinding | Roller Kit, Parma",
     metaDescription:
-      "Samsung dryer squeaking or grinding in Parma? On this stacked unit the noise came from the drum supports, and a new roller kit fixed it. Call (216) 304-0665.",
+      "Samsung dryer squeaking or making a grinding noise? On this Parma dryer the drum rollers were the source, and a roller kit replacement fixed it. (216) 304-0665.",
     intro: [
-      "A Samsung dryer in Parma had started making a squeaking, grinding noise every time it ran. The dryer sat stacked on top of a Samsung washer in a small laundry room, so the repair had to be done with the dryer in place: front panel off, drum out, and the support parts behind it exposed.",
-      "A squeak that turns into a grind is one of the most common dryer complaints, and on most models it points to the parts the drum turns on rather than the motor or the heating side.",
+      "A Samsung dryer in Parma was making a squeaking noise that had turned into a grinding noise every time it ran. The dryer sat stacked on top of a Samsung washer in a small laundry room, so the repair had to be done with the dryer in place: front panel off, drum out, and the support parts behind it exposed.",
+      "A dryer squeaking and then grinding is one of the most common dryer complaints. On most models, Samsung included, it points to the parts the drum turns on rather than the motor or the heating side, which is worth knowing before booking Samsung dryer repair.",
     ],
     diagnosis:
-      "A dryer drum rides on rollers at the back and is guided by glides at the front, and it carries the full weight of wet laundry every cycle. As the rollers wear, their rubber flattens and their bearings dry out, so the drum stops turning smoothly: first you hear a rhythmic squeak, then a rumble or grind as the wear gets worse. On this Samsung, the noise came from the drum supports, which is why the fix was a roller kit rather than a single part.",
+      "A dryer drum rides on rollers at the back and is guided by glides at the front, and it carries the full weight of wet laundry every cycle. As the dryer drum rollers wear, their rubber flattens and their bearings dry out, so the drum stops turning smoothly. That is why the first sign is usually a dryer making squeaking noises, and a dryer making grinding noises comes later as the wear gets worse. On this Samsung, the noise came from the drum supports, which is why the fix was a full roller kit rather than a single part.",
     repairAction:
-      "We removed the front panel and the drum and replaced the drum roller kit, so the drum turns on new rollers again.",
+      "We removed the front panel and the drum and did a Samsung dryer roller replacement with a full drum roller kit, so the drum turns on new rollers again.",
     result:
       "With the new rollers in, the drum is supported the way it was designed to be, and the squeak and grind that came from the worn ones are gone.",
     learnMoreIntro:
@@ -839,7 +839,7 @@ export const RECENT_JOBS: RecentJob[] = [
     ],
     closingHeading: "Don't Ignore a Squeaking Dryer",
     closingText: [
-      "A squeaking dryer still dries clothes, which is why the noise often gets ignored for months. The trouble is that a worn roller keeps wearing, and a drum that drags puts extra load on the belt and the motor. Replacing the rollers while it is still only noise is a simpler repair than waiting until something else gives.",
+      "A squeaking dryer still dries clothes, which is why the noise often gets ignored for months. The trouble is that a worn roller keeps wearing, and a drum that drags puts extra load on the belt and the motor. A dryer roller replacement while it is still only noise is a simpler repair than waiting until something else gives.",
       "Margus Appliance Repair serves Parma and the Greater Cleveland area with dryer diagnostics and repair. Margus Appliance Repair — where reputation matters.",
     ],
   },
@@ -852,27 +852,27 @@ export const RECENT_JOBS: RecentJob[] = [
     location: "Seven Hills",
     problem: "Not draining, OE error on the display",
     brand: "lg",
-    heroTitle: "LG Washer Repair in Seven Hills — Not Draining, OE Error",
+    heroTitle: "LG Washer OE Code in Seven Hills — Not Draining, Drain Pump Replaced",
     badges: [
-      "OE error: washer not draining",
+      "OE code: washer not draining",
       "Drain pump replaced",
       "Front-load washer on a pedestal",
     ],
-    metaTitle: "LG Washer OE Error & Not Draining | Seven Hills, OH",
+    metaTitle: "LG Washer OE Code & Not Draining | Seven Hills, OH",
     metaDescription:
-      "LG washer showing OE and not draining in Seven Hills? We replaced the drain pump on this front-loader. What OE means and what to check. (216) 304-0665.",
+      "LG washer showing the OE code and not draining in Seven Hills? We replaced the drain pump. What OE means and what to check first. (216) 304-0665.",
     intro: [
-      "An LG front-load washer in Seven Hills had stopped draining and was showing the OE error on its display. The washer sits on an LG pedestal.",
-      "OE is LG's drain error: the control expected the water to drain away within a set time and it didn't. The code tells you where the problem is, not which part caused it.",
+      "This call in Seven Hills was an LG washer not draining, with the OE code on its display. It is a front-loader on an LG pedestal.",
+      "The LG washer OE code is a drain error: the control expected the water to drain away within a set time and it didn't. Like any washer not draining, the code tells you where the problem is, not which part caused it.",
     ],
     diagnosis:
-      "On an LG front-loader, OE can come from anything that stops water leaving the machine: a clogged drain pump filter behind the small door at the bottom front, a kinked or blocked drain hose, a house drain that backs up, or a drain pump that no longer moves water. The filter and the hose are worth checking first, because they are the easy fixes. On this washer, the drain pump itself was the cause, so it was replaced.",
+      "On an LG front-loader, OE can come from anything that stops water leaving the machine: a clogged LG washer drain filter behind the small door at the bottom front, a kinked or blocked drain hose, a house drain that backs up, or an LG washer drain pump that no longer moves water. The filter and the hose are worth checking first, because they are the easy fixes. On this washer, the drain pump itself was the cause.",
     repairAction:
-      "We opened up the washer and replaced the drain pump.",
+      "We opened up the washer and did an LG washer drain pump replacement.",
     result:
       "With a new drain pump, the washer drains again and can finish its cycles without stopping on OE.",
     learnMoreIntro:
-      "OE is the most common LG washer code, and on many machines a cleaned filter is all it takes — when it isn't, the pump is next in line.",
+      "OE is one of the most common LG washer codes. On many machines a cleaned filter is all it takes; when it isn't, the pump is next in line, and that is where LG washer repair comes in.",
     commonProblems: [
       "OE, UE, LE or PE codes on an LG washer",
       "Washer not draining or not spinning",
@@ -911,21 +911,21 @@ export const RECENT_JOBS: RecentJob[] = [
       "Built-in side-by-side",
       "Cold air flowing to the fresh-food side again",
     ],
-    metaTitle: "GE Monogram Refrigerator Warm, Freezer Cold | Moreland Hills",
+    metaTitle: "GE Monogram Refrigerator Repair | Fridge Warm, Freezer Cold",
     metaDescription:
-      "GE Monogram fridge warm while the freezer stays cold, in Moreland Hills? We replaced the evaporator fan motor on this built-in. (216) 304-0665.",
+      "GE Monogram refrigerator not cooling but the freezer is cold? In Moreland Hills the evaporator fan motor had failed, and we replaced it. (216) 304-0665.",
     intro: [
-      "A built-in GE Monogram side-by-side refrigerator in Moreland Hills had a split problem: the freezer was still cold, but the fresh-food side had gone warm.",
-      "That pattern is a useful clue. When the freezer works and the fridge doesn't, the cooling system is usually still making cold air, and the problem is getting that air to the fresh-food side.",
+      "A built-in GE Monogram side-by-side refrigerator in Moreland Hills had a split problem: freezer cold, fridge warm. The freezer was still holding temperature, but the fresh-food side had gone warm.",
+      "That pattern is a useful clue. A refrigerator not cooling but freezer is still cold usually means the cooling system is still making cold air, and the problem is getting that air to the fresh-food side.",
     ],
     diagnosis:
-      "In a side-by-side like this one, the cold is made at the evaporator coil in the freezer. A small evaporator fan blows air across the coil and pushes some of it through to the fresh-food side. If that fan stops, the freezer can stay cold from the coil alone while the fridge side slowly warms up. Frost blocking the coil or a damper that won't open can cause the same symptom, which is why the diagnosis matters before ordering parts. On this Monogram, the evaporator fan motor had failed.",
+      "In a side-by-side like this one, the cold is made at the evaporator coil in the freezer. The refrigerator evaporator fan blows air across the coil and pushes some of it through to the fresh-food side. If the evaporator fan motor stops, the freezer can stay cold from the coil alone while the fridge side slowly warms up. That is why a side by side refrigerator not cooling on one side so often comes down to airflow. Frost blocking the coil or a damper that won't open can cause the same symptom, which is why the diagnosis matters before ordering parts. On this Monogram, the evaporator fan motor had failed.",
     repairAction:
       "We replaced the evaporator fan motor.",
     result:
       "With the new fan motor running, cold air moves from the freezer to the fresh-food side again.",
     learnMoreIntro:
-      "A cold freezer with a warm fridge is one of the most common refrigerator calls, and it is usually an airflow fault rather than a failing compressor.",
+      "A cold freezer with a warm fridge is one of the most common refrigerator calls, on a GE refrigerator not cooling as much as on any other brand, and it is usually an airflow fault rather than a failing compressor.",
     commonProblems: [
       "Freezer cold but fresh-food section warm",
       "Refrigerator not cooling at all",
