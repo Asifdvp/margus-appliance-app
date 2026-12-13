@@ -58,6 +58,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     .filter((b) => b.intro)
     .map((brand) => ({
       url: `${BASE_URL}/brands/${brand.id}`,
+      ...(brand.updated ? { lastModified: new Date(brand.updated) } : {}),
       changeFrequency: "monthly",
       priority: 0.6,
     }));

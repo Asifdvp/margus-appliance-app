@@ -1,6 +1,7 @@
 ﻿import type { Metadata } from "next";
 import { PageHero } from "@/shared/ui/PageHero";
 import { ContactSection } from "@/sections/contact/ContactSection";
+import { ContactDetails } from "@/sections/contact/ContactDetails";
 import { canonicalUrl } from "@/shared/lib/seo";
 
 export const metadata: Metadata = {
@@ -41,6 +42,8 @@ const contactPageSchema = {
   url: "https://margusappliancerepair.com/contact",
   description:
     "Contact page for Margus Appliance — certified appliance repair in Cleveland, Parma, and surrounding areas.",
+  // Points at the LocalBusiness defined once in app/layout.tsx (phone, address, hours).
+  mainEntity: { "@id": "https://margusappliancerepair.com/#organization" },
 };
 
 export default function ContactPage() {
@@ -53,9 +56,10 @@ export default function ContactPage() {
       <PageHero
         src="/service-hero.webp"
         alt="Contact Margus Appliance for appliance repair services"
-        heading="Contact Us"
+        heading="Contact Margus Appliance Repair"
       />
       <ContactSection />
+      <ContactDetails />
     </>
   );
 }

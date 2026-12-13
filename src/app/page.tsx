@@ -59,7 +59,10 @@ export default function HomePage() {
           the bare origin (no trailing slash), so it's rendered manually here
           to match the homepage's real URL. */}
       <link rel="canonical" href={`${SITE_URL}/`} />
-      <main>
+      {/* The root layout now wraps every page in <main>; a second <main>
+          here would nest landmarks. A plain block wrapper keeps the home
+          page's layout exactly as it was. */}
+      <div>
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
@@ -76,7 +79,7 @@ export default function HomePage() {
         <Testimonials />
         <FAQ />
         {/* <FloatingCTA /> */}
-      </main>
+      </div>
     </>
   );
 }

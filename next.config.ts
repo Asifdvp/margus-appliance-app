@@ -32,6 +32,21 @@ const nextConfig: NextConfig = {
         destination: "/images/recent-jobs/:job/cover.webp",
         permanent: true,
       },
+      // GSC's 404 report lists these brand URLs. Amana has no page planned,
+      // so it goes to the brand hub for good.
+      {
+        source: "/brands/amana",
+        destination: "/brands",
+        permanent: true,
+      },
+      // Wolf and Sub-Zero are one company, and Wolf is covered on the
+      // Sub-Zero page. (/brands/kenmore, also in the 404 report, now has its
+      // own page.)
+      {
+        source: "/brands/wolf",
+        destination: "/brands/sub-zero",
+        permanent: true,
+      },
     ];
   },
 

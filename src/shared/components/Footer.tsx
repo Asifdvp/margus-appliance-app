@@ -15,7 +15,7 @@ interface FooterProps {
 const SOCIAL_LINKS = [
   {
     label: "Facebook",
-    href: "https://www.facebook.com/share/19699YsqAt/?mibextid=wwXIfr",
+    href: "https://www.facebook.com/people/Margus-Appliance-Repair/61591496157093/",
     Icon: FacebookIcon,
   },
   {

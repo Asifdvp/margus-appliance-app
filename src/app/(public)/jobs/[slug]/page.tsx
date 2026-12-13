@@ -28,7 +28,9 @@ function getGalleryImages(jobId: string): string[] {
     return [];
   }
   return files
-    .filter((f) => !/^cover\./i.test(f))
+    // Images only: a note or any other file dropped in the folder must not
+    // end up in the gallery as a broken image.
+    .filter((f) => /\.(webp|avif|jpe?g|png)$/i.test(f) && !/^cover\./i.test(f))
     .sort((a, b) => a.localeCompare(b, undefined, { numeric: true }))
     .map((f) => `/images/recent-jobs/${jobId}/${f}`);
 }

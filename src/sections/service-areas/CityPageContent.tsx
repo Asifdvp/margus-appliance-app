@@ -5,6 +5,7 @@ import { RECENT_JOBS } from "@/content/recent-jobs";
 import type { ServiceAreaHighlight } from "@/content/service-area-highlights";
 import { milesFromParma } from "@/shared/lib/geo";
 import ArrowIcon from "@/shared/icons/right-arrow.svg";
+import { InfoSection } from "@/shared/ui/InfoSection";
 
 type Props = {
   city: ServiceAreaHighlight;
@@ -29,6 +30,14 @@ export function CityPageContent({ city, nearbyCities }: Props) {
             </p>
           )}
         </div>
+
+        {city.details && city.details.length > 0 && (
+          <div className="max-w-211.5 mb-6 lg:mb-10">
+            {city.details.map((section, i) => (
+              <InfoSection key={section.heading ?? i} section={section} />
+            ))}
+          </div>
+        )}
 
         {cityJobs.length > 0 && (
           <div className="mb-8 lg:mb-12">

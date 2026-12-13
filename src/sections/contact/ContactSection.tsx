@@ -4,6 +4,7 @@ import { useState } from "react";
 import { Container } from "@/shared/layout/Container";
 import { ServiceAreaMapDynamic } from "@/shared/ui/ServiceAreaMapDynamic";
 import { CONTACT_INFO } from "@/constants";
+import { trackLead } from "@/shared/lib/analytics";
 import ArrowIcon from "@/shared/icons/right-arrow.svg";
 import MailIcon from "@/shared/icons/mail.svg";
 import { cn } from "@/shared/lib/utils";
@@ -88,6 +89,7 @@ export function ContactSection() {
         body: JSON.stringify({ ...form, hp: honeypot }),
       });
       if (res.ok) {
+        trackLead("contact");
         setSubmitted(true);
       } else {
         setServerError(true);
@@ -107,7 +109,7 @@ export function ContactSection() {
           {/* Left — form */}
           <div>
             <h2 className="font-work-sans font-bold text-dark text-[30px] leading-8.75 lg:text-[48px] lg:leading-14 mb-4 lg:mb-6">
-              Let&apos;s Chat, Reach out to Us
+              Send Us a Message
             </h2>
             <p className="font-manrope text-xs leading-4.5 lg:text-base lg:leading-6 text-secondary mb-4 lg:mb-6">
               Have questions or feedback about our services? We are here to help.

@@ -27,29 +27,26 @@ export function ServiceCard({
         className,
       )}
     >
-      {/* Mobile: icon + title yan-yana | Desktop: yalnız icon */}
-      <div className="flex items-center justify-start gap-3 lg:block">
+      {/* One <h3> for both layouts. On mobile the grid puts the icon and the
+          title side by side; on desktop the card is a column with a spacer
+          pushing the title down. Before, the title was rendered twice (a
+          mobile and a desktop copy), so every card on the home page, the
+          services hub and the brand pages shipped its heading twice. */}
+      <div className="grid grid-cols-[auto_1fr] items-center gap-x-3 lg:flex lg:flex-1 lg:flex-col lg:items-stretch">
         <div className="relative shrink-0 w-12 h-12 lg:w-auto lg:h-32.5">
           <Image
             src={icon}
-            alt={`${title} icon`}
+            alt=""
             fill
             sizes="(min-width: 1024px) 130px, 48px"
             className="object-contain object-left"
           />
         </div>
-        <h3 className="font-work-sans text-[15px] font-bold leading-5 text-dark lg:hidden">
+        <div className="hidden lg:block flex-1 grow" />
+        <h3 className="font-work-sans text-[15px] font-bold leading-5 text-dark lg:mb-3 lg:text-[24px] lg:leading-7.5">
           {title}
         </h3>
       </div>
-
-      {/* Desktop spacer */}
-      <div className="hidden lg:block flex-1 grow" />
-
-      {/* Desktop title */}
-      <h3 className="hidden lg:block mb-3 font-work-sans text-[24px] font-bold leading-7.5 text-dark">
-        {title}
-      </h3>
 
       <p className="mt-2 font-manrope text-[13px] leading-4.5 text-secondary lg:mt-3 lg:text-[16px] lg:leading-6">
         {description}

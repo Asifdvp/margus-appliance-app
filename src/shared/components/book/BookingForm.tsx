@@ -5,6 +5,7 @@ import { SERVICES } from "@/content/services";
 import { CONTACT_INFO } from "@/constants";
 import RightArrowIcon from "@/shared/icons/right-arrow.svg";
 import { cn } from "@/shared/lib/utils";
+import { trackLead } from "@/shared/lib/analytics";
 import { BookingField } from "./BookingField";
 import { BookingSelect } from "./BookingSelect";
 
@@ -82,6 +83,7 @@ export function BookingForm({ onSuccess }: Props) {
         body: JSON.stringify({ ...form, hp: honeypot }),
       });
       if (res.ok) {
+        trackLead("booking");
         onSuccess();
       } else {
         setServerError(true);

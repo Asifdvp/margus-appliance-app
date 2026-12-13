@@ -10,6 +10,7 @@ import { BookingModalProvider } from "@/shared/components/book";
 import { ADDRESS, CONTACT_INFO } from "@/constants";
 import { SITE_URL } from "@/shared/lib/seo";
 import { getRatingSummary } from "@/shared/lib/googleReviews";
+import { ALL_SERVICE_AREAS } from "@/content/service-areas";
 
 const manrope = Manrope({
   subsets: ["latin"],
@@ -95,26 +96,15 @@ function buildOrganizationSchema() {
     ],
     description:
       "Certified appliance repair services in Cleveland, Parma, and surrounding areas. Same-day service with transparent pricing and a 180-day parts & labor warranty.",
-    areaServed: [
-      "Cleveland", "Parma", "Akron", "Lakewood", "Euclid", "Strongsville",
-      "Cleveland Heights", "North Ridgeville", "Westlake", "North Royalton",
-      "Avon Lake", "Avon", "Willoughby", "Solon", "Hudson", "South Euclid",
-      "Rocky River", "Broadview Heights", "Twinsburg", "Brook Park", "Berea",
-      "Aurora", "Fairview Park", "Bay Village", "Brecksville", "Beachwood",
-      "Lyndhurst", "Wickliffe", "Macedonia", "Brooklyn", "Richmond Heights",
-      "Columbia Station", "Sheffield Lake", "Olmsted Falls", "Hinckley",
-      "Independence", "Elyria", "Cuyahoga Falls", "Brunswick", "Stow",
-      "North Olmsted", "Garfield Heights", "Medina", "Wadsworth",
-      "Maple Heights", "Tallmadge", "Streetsboro", "Eastlake", "Bedford",
-      "Shaker Heights", "Kirtland", "Mentor", "Chagrin Falls", "Richfield",
-      "Fairlawn", "Sagamore Hills", "Gates Mills",
-    ].map((name) => ({ "@type": "City", name })),
+    // Built from the site's own city list so the schema can't drift from it
+    // (it had 57 of the 58 cities; Parma Heights was missing).
+    areaServed: ALL_SERVICE_AREAS.map((area) => ({ "@type": "City", name: area.name })),
     serviceType: "Appliance Repair",
     priceRange: "$$",
     sameAs: [
-      "https://www.facebook.com/share/19699YsqAt/?mibextid=wwXIfr",
+      "https://www.facebook.com/people/Margus-Appliance-Repair/61591496157093/",
       "https://www.instagram.com/margusappliancerepair",
-      "https://share.google/PdsmvDTZFQKkUaDI9",
+      "https://www.google.com/maps?cid=10031934310880840475",
       "https://www.yelp.com/biz/margus-appliance-repair-parma",
       "https://www.mapquest.com/us/ohio/margus-appliance-repair-776434435",
       "https://margus-appliance-repair.wheree.com/",
@@ -137,12 +127,23 @@ export default async function RootLayout({
           src="https://www.googletagmanager.com/gtag/js?id=G-DFS4YRDR0T"
           strategy="afterInteractive"
         />
+        {/* Calls are the main way customers book, but GA4 never saw them.
+            The click listener below catches every tel: link on the site
+            (header, emergency bar, sticky mobile button, page bodies) and
+            sends "phone_call_click". Mark it as a key event in GA4
+            (Admin -> Events) so calls count as conversions. */}
         <Script id="google-analytics" strategy="afterInteractive">
           {`
             window.dataLayer = window.dataLayer || [];
             function gtag(){dataLayer.push(arguments);}
             gtag('js', new Date());
             gtag('config', 'G-DFS4YRDR0T');
+            document.addEventListener('click', function (e) {
+              var t = e.target;
+              var a = t && t.closest ? t.closest('a[href^="tel:"]') : null;
+              if (!a) return;
+              gtag('event', 'phone_call_click', { link_url: a.getAttribute('href') });
+            });
           `}
         </Script>
         <script
@@ -152,7 +153,12 @@ export default async function RootLayout({
         <BookingModalProvider>
           <Emergency />
           <Navbar />
-          {children}
+          {/* Every page's content sits in one <main> landmark (only the home
+              page had one). flex-col keeps children laid out exactly as they
+              were when they sat directly in <body>. */}
+          <main id="main-content" className="flex flex-col">
+            {children}
+          </main>
           <Footer />
           <MobileStickyCTA />
         </BookingModalProvider>

@@ -377,9 +377,9 @@ export const RECENT_JOBS: RecentJob[] = [
       "Ice buildup cleared from the evaporator",
       "Cooling restored to the fresh-food section",
     ],
-    metaTitle: "Samsung Refrigerator Repair in Cleveland | Freezer Cold, Fridge Warm Fixed",
+    metaTitle: "Samsung Fridge Repair Cleveland | Freezer Cold, Fridge Warm",
     metaDescription:
-      "Samsung French-door refrigerator freezer staying cold but the fridge section warm in Cleveland? We found a failed defrost heater behind an ice buildup and fixed it. Call (216) 304-0665.",
+      "Samsung French-door fridge warm while the freezer stays cold in Cleveland? We found a failed defrost heater behind the ice and replaced it. (216) 304-0665.",
     intro: [
       "A Cleveland homeowner called us about their Samsung French-door refrigerator: the freezer was cold and working fine, but the fresh-food section had started getting warm. A closer look revealed an important clue — ice had built up on the rear wall and around the air vents inside the refrigerator compartment.",
     ],
@@ -481,9 +481,9 @@ export const RECENT_JOBS: RecentJob[] = [
       "Diagnosed a weak oven igniter",
       "Fixed same-day",
     ],
-    metaTitle: "Gas Oven Repair in Lakewood, OH | Oven & Burner Ignition Fixed",
+    metaTitle: "Gas Oven Repair in Lakewood, OH | Igniter & Burner Fixed",
     metaDescription:
-      "Gas oven not heating and a burner not igniting in Lakewood, Ohio? We cleaned the burner ignition area and replaced a weak oven igniter — fixed same-day. Call (216) 304-0665.",
+      "Gas oven not heating and a burner not lighting in Lakewood, OH? We cleaned the burner and replaced a weak oven igniter, same-day. Call (216) 304-0665.",
     intro: [
       "A customer in Lakewood, Ohio had two complaints about the same gas range: the oven wasn't heating, and one of the surface burners wouldn't ignite. Two symptoms on one appliance don't always share a cause, so we diagnosed each separately.",
     ],
@@ -533,9 +533,9 @@ export const RECENT_JOBS: RecentJob[] = [
       "Diagnosed a failed ice maker",
       "Fixed same-day",
     ],
-    metaTitle: "Whirlpool Refrigerator Repair in Parma Heights | Ice Maker Fixed",
+    metaTitle: "Whirlpool Refrigerator Repair, Parma Heights | Ice Maker",
     metaDescription:
-      "Whirlpool refrigerator not making ice in Parma Heights? We checked freezer temperature and water supply first, then diagnosed and replaced the failed ice maker. Call (216) 304-0665.",
+      "Whirlpool fridge not making ice in Parma Heights? We ruled out freezer temperature and water supply, then replaced the failed ice maker. Call (216) 304-0665.",
     intro: [
       "A Whirlpool refrigerator in Parma Heights, Ohio had completely stopped producing ice. There were several possible causes, so instead of assuming the ice maker itself had failed, we worked through the system in order — temperature, water supply, then the ice maker.",
     ],
@@ -587,7 +587,7 @@ export const RECENT_JOBS: RecentJob[] = [
     ],
     metaTitle: "Samsung Dryer Repair in Independence, OH | No Heat Fixed",
     metaDescription:
-      "Samsung dryer not heating in Independence, Ohio? We tested the thermostat and thermal fuse, traced the problem to a failed heating element, and fixed it same-day. Call (216) 304-0665.",
+      "Samsung dryer not heating in Independence, OH? We tested the thermostat and thermal fuse, then replaced the failed heating element same-day. (216) 304-0665.",
     intro: [
       "A customer in Independence, Ohio called us about a five-year-old Samsung dryer that had stopped heating. The dryer was still running normally — tumbling and cycling as expected — but the clothes weren't getting the heat they needed. Since a no-heat complaint can have several causes, we didn't assume the heating element was the problem right away.",
     ],
@@ -788,6 +788,165 @@ export const RECENT_JOBS: RecentJob[] = [
       "Self-Clean operates at temperatures far above normal baking temperatures, which is why a door-lock problem that appears after the cycle deserves a proper inspection. The same heat that cleans the oven also stresses the latch assembly, the wiring near the control, and the temperature-sensing circuit.",
       "Assuming the lock itself is the only problem is the most common mistake here. The lock mechanism or motor, the latch switch, the wiring, the electronic control, and the temperature-sensing circuit can all produce the identical symptom — a door that simply will not open.",
       "Margus Appliance Repair proudly serves Parma and the Greater Cleveland area with professional oven diagnostics and repair. Margus Appliance Repair — where reputation matters.",
+    ],
+  },
+  {
+    id: "job-16",
+    slug: "samsung-dryer-roller-replacement-parma",
+    image: "/images/recent-jobs/job-16/cover.webp",
+    alt: "Samsung dryer stacked on a Samsung washer in a Parma laundry room, front panel and drum removed to reach the rollers",
+    service: "Dryer Repair",
+    location: "Parma",
+    problem: "Squeaking and grinding noise while the drum turned",
+    brand: "samsung",
+    heroTitle: "Samsung Dryer Squeaking in Parma — Drum Roller Replacement",
+    badges: [
+      "Drum roller kit replaced",
+      "Stacked unit taken apart in place",
+      "Squeak and grind traced to the drum supports",
+    ],
+    metaTitle: "Samsung Dryer Squeaking & Grinding | Roller Kit, Parma",
+    metaDescription:
+      "Samsung dryer squeaking or making a grinding noise? On this Parma dryer the drum rollers were the source, and a roller kit replacement fixed it. (216) 304-0665.",
+    intro: [
+      "A Samsung dryer in Parma was making a squeaking noise that had turned into a grinding noise every time it ran. The dryer sat stacked on top of a Samsung washer in a small laundry room, so the repair had to be done with the dryer in place: front panel off, drum out, and the support parts behind it exposed.",
+      "A dryer squeaking and then grinding is one of the most common dryer complaints. On most models, Samsung included, it points to the parts the drum turns on rather than the motor or the heating side, which is worth knowing before booking Samsung dryer repair.",
+    ],
+    diagnosis:
+      "A dryer drum rides on rollers at the back and is guided by glides at the front, and it carries the full weight of wet laundry every cycle. As the dryer drum rollers wear, their rubber flattens and their bearings dry out, so the drum stops turning smoothly. That is why the first sign is usually a dryer making squeaking noises, and a dryer making grinding noises comes later as the wear gets worse. On this Samsung, the noise came from the drum supports, which is why the fix was a full roller kit rather than a single part.",
+    repairAction:
+      "We removed the front panel and the drum and did a Samsung dryer roller replacement with a full drum roller kit, so the drum turns on new rollers again.",
+    result:
+      "With the new rollers in, the drum is supported the way it was designed to be, and the squeak and grind that came from the worn ones are gone.",
+    learnMoreIntro:
+      "Worn rollers are the usual source of a squeaking or grinding dryer, and catching them early keeps the wear from spreading to the drum and belt.",
+    commonProblems: [
+      "Dryer squeaking, thumping or grinding while it runs",
+      "Dryer not heating, or taking two cycles to dry",
+      "Drum not turning even though the motor hums",
+      "Dryer stops mid-cycle or won't start",
+      "Burning smell or very hot cabinet",
+      "Error codes on the display",
+    ],
+    whyChooseHeading: "Why Parma Homeowners Call Margus for Dryer Repair",
+    whyChoosePoints: [
+      "Stacked and tight laundry spaces handled without moving the whole set out",
+      "Dryer repair across Parma and Greater Cleveland",
+      "Honest, upfront pricing — an $89 diagnostic fee, waived when you proceed with the repair",
+      "Samsung and all major brands serviced",
+      "180-day parts & labor warranty on every repair",
+      "Locally owned and based in Parma",
+    ],
+    closingHeading: "Don't Ignore a Squeaking Dryer",
+    closingText: [
+      "A squeaking dryer still dries clothes, which is why the noise often gets ignored for months. The trouble is that a worn roller keeps wearing, and a drum that drags puts extra load on the belt and the motor. A dryer roller replacement while it is still only noise is a simpler repair than waiting until something else gives.",
+      "Margus Appliance Repair serves Parma and the Greater Cleveland area with dryer diagnostics and repair. Margus Appliance Repair — where reputation matters.",
+    ],
+  },
+  {
+    id: "job-17",
+    slug: "lg-washer-oe-error-drain-pump-seven-hills",
+    image: "/images/recent-jobs/job-17/cover.webp",
+    alt: "LG front-load washer on its pedestal in Seven Hills, Ohio, with the top and front panels removed during a drain pump replacement",
+    service: "Washer Repair",
+    location: "Seven Hills",
+    problem: "Not draining, OE error on the display",
+    brand: "lg",
+    heroTitle: "LG Washer OE Code in Seven Hills — Not Draining, Drain Pump Replaced",
+    badges: [
+      "OE code: washer not draining",
+      "Drain pump replaced",
+      "Front-load washer on a pedestal",
+    ],
+    metaTitle: "LG Washer OE Code & Not Draining | Seven Hills, OH",
+    metaDescription:
+      "LG washer showing the OE code and not draining in Seven Hills? We replaced the drain pump. What OE means and what to check first. (216) 304-0665.",
+    intro: [
+      "This call in Seven Hills was an LG washer not draining, with the OE code on its display. It is a front-loader on an LG pedestal.",
+      "The LG washer OE code is a drain error: the control expected the water to drain away within a set time and it didn't. Like any washer not draining, the code tells you where the problem is, not which part caused it.",
+    ],
+    diagnosis:
+      "On an LG front-loader, OE can come from anything that stops water leaving the machine: a clogged LG washer drain filter behind the small door at the bottom front, a kinked or blocked drain hose, a house drain that backs up, or an LG washer drain pump that no longer moves water. The filter and the hose are worth checking first, because they are the easy fixes. On this washer, the drain pump itself was the cause.",
+    repairAction:
+      "We opened up the washer and did an LG washer drain pump replacement.",
+    result:
+      "With a new drain pump, the washer drains again and can finish its cycles without stopping on OE.",
+    learnMoreIntro:
+      "OE is one of the most common LG washer codes. On many machines a cleaned filter is all it takes; when it isn't, the pump is next in line, and that is where LG washer repair comes in.",
+    commonProblems: [
+      "OE, UE, LE or PE codes on an LG washer",
+      "Washer not draining or not spinning",
+      "Water left in the drum after the cycle",
+      "Loud noise or heavy shaking on spin",
+      "Water leaking under the washer",
+      "Door won't unlock at the end of the cycle",
+    ],
+    whyChooseHeading: "Why Seven Hills Homeowners Choose Margus",
+    whyChoosePoints: [
+      "LG front-load washers and pedestal units serviced",
+      "Washer repair across Seven Hills, Parma and Greater Cleveland",
+      "Honest, upfront pricing — an $89 diagnostic fee, waived when you proceed with the repair",
+      "All major brands serviced",
+      "180-day parts & labor warranty on every repair",
+      "Locally owned and based in Parma, next door to Seven Hills",
+    ],
+    closingHeading: "What to Try Before You Call About an LG OE Error",
+    closingText: [
+      "Before booking a repair, it is worth opening the small access door at the bottom front of the washer and cleaning the drain pump filter. Keep a shallow pan and towels ready, because the water still in the drum comes out there. Then make sure the drain hose isn't kinked behind the machine.",
+      "If the filter is clean, the hose is clear and the washer still shows OE, the pump or its wiring is the likely cause, and that is when a technician is the faster route. Margus Appliance Repair — where reputation matters.",
+    ],
+  },
+  {
+    id: "job-18",
+    slug: "ge-monogram-refrigerator-warm-moreland-hills",
+    image: "/images/recent-jobs/job-18/cover.webp",
+    alt: "Built-in GE Monogram side-by-side refrigerator in Moreland Hills, Ohio, with both doors open during an evaporator fan repair",
+    service: "Refrigerator Repair",
+    location: "Moreland Hills",
+    problem: "Freezer cold, fresh-food side warm",
+    brand: "ge",
+    heroTitle: "GE Monogram Refrigerator Repair in Moreland Hills — Freezer Cold, Fridge Warm",
+    badges: [
+      "Evaporator fan motor replaced",
+      "Built-in side-by-side",
+      "Cold air flowing to the fresh-food side again",
+    ],
+    metaTitle: "GE Monogram Refrigerator Repair | Fridge Warm, Freezer Cold",
+    metaDescription:
+      "GE Monogram refrigerator not cooling but the freezer is cold? In Moreland Hills the evaporator fan motor had failed, and we replaced it. (216) 304-0665.",
+    intro: [
+      "A built-in GE Monogram side-by-side refrigerator in Moreland Hills had a split problem: freezer cold, fridge warm. The freezer was still holding temperature, but the fresh-food side had gone warm.",
+      "That pattern is a useful clue. A refrigerator not cooling but freezer is still cold usually means the cooling system is still making cold air, and the problem is getting that air to the fresh-food side.",
+    ],
+    diagnosis:
+      "In a side-by-side like this one, the cold is made at the evaporator coil in the freezer. The refrigerator evaporator fan blows air across the coil and pushes some of it through to the fresh-food side. If the evaporator fan motor stops, the freezer can stay cold from the coil alone while the fridge side slowly warms up. That is why a side by side refrigerator not cooling on one side so often comes down to airflow. Frost blocking the coil or a damper that won't open can cause the same symptom, which is why the diagnosis matters before ordering parts. On this Monogram, the evaporator fan motor had failed.",
+    repairAction:
+      "We replaced the evaporator fan motor.",
+    result:
+      "With the new fan motor running, cold air moves from the freezer to the fresh-food side again.",
+    learnMoreIntro:
+      "A cold freezer with a warm fridge is one of the most common refrigerator calls, on a GE refrigerator not cooling as much as on any other brand, and it is usually an airflow fault rather than a failing compressor.",
+    commonProblems: [
+      "Freezer cold but fresh-food section warm",
+      "Refrigerator not cooling at all",
+      "Frost building up in the freezer",
+      "Ice maker not making ice",
+      "Water leaking inside or under the fridge",
+      "Loud buzzing, clicking or fan noise",
+    ],
+    whyChooseHeading: "Why Moreland Hills Homeowners Call Margus",
+    whyChoosePoints: [
+      "Built-in and high-end refrigerators, including GE Monogram",
+      "Refrigerator repair across Moreland Hills and Greater Cleveland",
+      "Honest, upfront pricing — an $89 diagnostic fee, waived when you proceed with the repair",
+      "All major brands serviced",
+      "180-day parts & labor warranty on every repair",
+      "Locally owned and based in Parma",
+    ],
+    closingHeading: "What to Do While the Fridge Side Is Warm",
+    closingText: [
+      "Move the food that spoils fastest, such as milk, meat and leftovers, into the freezer or a cooler, and keep the doors closed as much as you can. If you can open the freezer and hear no fan running, or the back wall of the freezer is covered in frost, mention it when you call: both point the technician in the right direction.",
+      "Margus Appliance Repair serves Moreland Hills and the Greater Cleveland area with refrigerator diagnostics and repair. Margus Appliance Repair — where reputation matters.",
     ],
   },
 ];

@@ -104,6 +104,22 @@ export default async function CityServiceAreaPage({ params }: Props) {
     serviceType: "Appliance Repair",
   };
 
+  // Only this city's own questions go into the schema. The two shared ones
+  // (travel fee, city not listed) are identical on all fifteen city pages and
+  // already sit in the /service-areas hub's FAQPage, so repeating them here
+  // would publish the same FAQ fifteen times.
+  const faqSchema = city.faqs?.length
+    ? {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        mainEntity: city.faqs.map((f) => ({
+          "@type": "Question",
+          name: f.question,
+          acceptedAnswer: { "@type": "Answer", text: f.answer },
+        })),
+      }
+    : null;
+
   const breadcrumbSchema = {
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
@@ -129,6 +145,12 @@ export default async function CityServiceAreaPage({ params }: Props) {
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
+      {faqSchema && (
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(faqSchema) }}
+        />
+      )}
       <PageHero
         src="/service-hero.webp"
         alt={`Appliance repair in ${city.name}, Ohio`}
@@ -147,7 +169,7 @@ export default async function CityServiceAreaPage({ params }: Props) {
         items={[...(city.faqs ?? []), ...SERVICE_AREA_FAQS]}
         heading={`${city.name} Appliance Repair Questions`}
       />
-      <Blogs />
+      <Blogs serviceId={city.serviceFocus} />
       <CTABanner />
     </>
   );
