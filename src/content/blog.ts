@@ -736,17 +736,19 @@ export const blogPosts: BlogPost[] = [
     title: "How to Clean Your Refrigerator Coils and Why It Matters",
     slug: "clean-refrigerator-coils",
     date: "01.03.2026",
+    updated: "2026-12-13",
     coverImage: "/images/blogs/clean-refrigerator-coils.webp",
     category: "Maintenance Tips",
-    metaTitle: "How to Clean Refrigerator Condenser Coils",
+    metaTitle: "How to Clean Refrigerator Condenser Coils, and How Often",
     metaDescription:
-      "Dirty condenser coils force your fridge's compressor to work overtime. Here's where to find them and how to clean them in about 15 minutes.",
+      "Where your refrigerator's condenser coils are, how to clean them in about 15 minutes, and how often to do it according to Whirlpool and Sub-Zero.",
     excerpt:
-      "Dirty condenser coils are one of the most common — and most preventable — causes of refrigerator breakdowns. Cleaning them takes about 15 minutes and costs nothing.",
+      "Dirty condenser coils make the compressor work harder. Here's where they are, how to clean them, and how often the manufacturers actually say to do it.",
     relatedServiceId: "refrigerator-repair",
     content: [
       {
         paragraphs: [
+          "How often you need to clean refrigerator coils depends on the refrigerator and the house. Whirlpool says most of its refrigerators don't need routine coil cleaning in a normal home, but homes with pets, a lot of dust or heavy kitchen traffic should check and clean them every 3 to 6 months. Sub-Zero recommends cleaning the condenser every 3 to 6 months on its built-ins. When it's needed, the job takes about 15 minutes with a coil brush and a vacuum.",
           "Condenser coils release heat from the refrigerant as it cycles through your fridge. When they're covered in dust and pet hair, heat can't dissipate — and the compressor has to work much harder to keep your food cold.",
         ],
       },
@@ -754,13 +756,23 @@ export const blogPosts: BlogPost[] = [
         heading: "Where Are the Coils?",
         paragraphs: [
           "On most modern refrigerators, the coils are behind a grille at the bottom front of the unit. On older models, they're often coiled tubes on the back. Refer to your owner's manual if you're unsure.",
+          "Built-in refrigerators such as Sub-Zero usually have the condenser at the top, behind the grille above the doors. On some models the condenser is closed in and meant to be cleaned only by a service technician, which the manual will say.",
         ],
       },
       {
         heading: "How to Clean Them",
         paragraphs: [
           "Unplug the refrigerator. Remove the front grille (it usually snaps off). Use a coil-cleaning brush or a vacuum with a brush attachment to gently remove dust buildup. Plug the fridge back in.",
-          "The whole process takes about 15 minutes and should be done at least once a year — twice if you have pets.",
+          "Clean the grille itself and the open area behind it too, not just the face of the coil. The whole process takes about 15 minutes. With pets or a dusty house, look at the coils every few months; otherwise follow what your manual recommends.",
+        ],
+      },
+      {
+        heading: "Signs the Coils Need Attention",
+        paragraphs: [
+          "Dirty coils show up as a refrigerator that runs almost constantly, sides or a floor area that feel unusually warm, a fresh-food section that creeps above 40°F, or a fan at the bottom that sounds louder than it used to. If cleaning doesn't change any of that, the condenser fan may have stopped instead.",
+        ],
+        links: [
+          { href: "/blog/refrigerator-not-cooling", label: "Refrigerator not cooling? Causes 4 and 5" },
         ],
       },
       {
@@ -775,6 +787,9 @@ export const blogPosts: BlogPost[] = [
           "If cleaning the coils doesn't solve a cooling problem, the issue is likely something else inside the fridge. Margus Appliance provides same-day refrigerator repair across Cleveland and Parma, OH, with certified technicians who diagnose the real cause.",
           "Our diagnostic fee is $89, waived when you move forward with the repair, and every repair is backed by a 180-day parts and labor warranty.",
         ],
+        links: [
+          { href: "/services/refrigerator-repair", label: "Refrigerator repair" },
+        ],
       },
     ],
     faqs: [
@@ -782,7 +797,7 @@ export const blogPosts: BlogPost[] = [
         id: "coil-cleaning-frequency",
         question: "How often should I clean my refrigerator's condenser coils?",
         answer:
-          "At least once a year for most households, and twice a year if you have pets. Homes with more dust or pet hair in the air will need it more often.",
+          "It depends on the model and the house. Whirlpool says routine cleaning usually isn't needed in a normal home, but homes with pets, dust or heavy kitchen traffic should clean every 3 to 6 months. Sub-Zero recommends every 3 to 6 months for its built-ins. Your owner's manual has the figure for your model.",
       },
       {
         id: "where-are-coils",
@@ -795,6 +810,12 @@ export const blogPosts: BlogPost[] = [
         question: "What happens if I never clean my refrigerator's coils?",
         answer:
           "The compressor has to run longer and hotter to compensate, which leads to higher energy bills and, over time, premature compressor failure — one of the most expensive refrigerator repairs.",
+      },
+      {
+        id: "coils-stop-cooling",
+        question: "Can dirty coils make a refrigerator stop cooling?",
+        answer:
+          "Badly clogged coils can. With heat trapped at the condenser, the compressor runs nonstop and the fresh-food section drifts warm. Clean them first; if the refrigerator is still warm a day later, the condenser fan, a start relay or the sealed system is the next suspect.",
       },
     ],
   },
@@ -948,18 +969,36 @@ export const blogPosts: BlogPost[] = [
     title: "Freezer Frost Buildup: Causes and How to Fix It",
     slug: "freezer-frost-buildup",
     date: "10.03.2026",
+    updated: "2026-12-13",
     coverImage: "/images/blogs/freezer-frost-buildup.webp",
     category: "Freezer Repair",
-    metaTitle: "Freezer Frost Buildup: Causes & How to Fix It",
+    metaTitle: "Freezer Frost Buildup: Causes and How to Fix It",
     metaDescription:
-      "Thick ice buildup in your freezer usually means a defrost system problem or a bad door seal. Learn what's causing it and how to fix it.",
+      "Thick frost in the freezer? Where it forms tells you why: a door seal, the defrost system or a clogged drain. Plus when to defrost a chest freezer.",
     excerpt:
-      "Excessive frost in your freezer is a sign your defrost system isn't working properly. Here's what causes it and whether you can fix it yourself.",
+      "Excessive frost in a frost-free freezer points to the door seal or the defrost system. Here's how to tell which, and what's normal on a chest freezer.",
     relatedServiceId: "freezer-repair",
     content: [
       {
         paragraphs: [
+          "Thick frost in a frost-free freezer means one of two things: warm, humid air is getting in, or the defrost system has stopped melting the frost off. Check the door seal and how the door closes first. If the frost is mostly on the back wall, over the vent panel, the defrost heater, its thermostat or the control that runs them is the likely fault. Manual-defrost chest and upright freezers are different: they're meant to build frost, and you clear it yourself.",
           "A thin layer of frost in the freezer is normal. A thick buildup of ice — one you have to chip away every few weeks — is a sign something is wrong with the defrost system.",
+        ],
+      },
+      {
+        heading: "Where the Frost Is Tells You Why",
+        paragraphs: [
+          "Look at where the frost is collecting before you start pulling food out:",
+        ],
+        list: [
+          "Around the door opening and along the front edges: a door seal that isn't sealing, or a door that doesn't close all the way",
+          "On the back wall or over the vent cover, often with the refrigerator side warming up: the defrost system",
+          "Inside food packages: air trapped in the packaging, or warm food put in before it cooled",
+          "A sheet of ice on the freezer floor: a clogged defrost drain",
+        ],
+        links: [
+          { href: "/blog/refrigerator-leak-find-source", label: "Ice on the freezer floor? Tracing the water" },
+          { href: "/blog/refrigerator-not-cooling", label: "Refrigerator warm and freezer frosted? Cause 7" },
         ],
       },
       {
@@ -972,6 +1011,7 @@ export const blogPosts: BlogPost[] = [
         heading: "Check the Door Seal First",
         paragraphs: [
           "Before assuming the defrost system is faulty, inspect the door gasket for cracks, tears, or areas that don't make full contact. Warm, humid air leaking into the freezer will produce frost quickly — and a new gasket is a simple, inexpensive fix.",
+          "A quick test: close the door on a dollar bill, half in and half out, and pull it. If it slides out with no drag, that part of the seal isn't holding. Also check that nothing in the door bins, or an overfilled basket, is stopping the door from closing fully.",
         ],
       },
       {
@@ -981,10 +1021,20 @@ export const blogPosts: BlogPost[] = [
         ],
       },
       {
+        heading: "Chest and Manual-Defrost Freezers",
+        paragraphs: [
+          "A chest freezer or a manual-defrost upright has no defrost heater, so frost is expected. GE's guidance for manual-defrost models is to defrost once the frost is a quarter to half an inch thick, and not to let one go more than six months without a full defrost. Thick frost makes the freezer work harder and takes up space.",
+          "Move the food into coolers, unplug the freezer, open the drain plug if it has one, and let the frost melt with the lid or door open. Don't chip at it with a knife or anything sharp, because a puncture in the cooling line ends the freezer.",
+        ],
+      },
+      {
         heading: "Same-Day Freezer Repair in Cleveland & Parma",
         paragraphs: [
           "If the frost keeps coming back after checking the door seal and manually defrosting, Margus Appliance can pinpoint the exact cause — from a failed defrost heater to a bad thermostat — and fix it the same day.",
           "Our diagnostic fee is $89, waived when you move forward with the repair, and every repair is backed by a 180-day parts and labor warranty.",
+        ],
+        links: [
+          { href: "/services/freezer-repair", label: "Freezer repair" },
         ],
       },
     ],
@@ -1006,6 +1056,18 @@ export const blogPosts: BlogPost[] = [
         question: "Can a bad door seal cause frost buildup?",
         answer:
           "Yes. A gasket with cracks, tears, or gaps lets humid air into the freezer, which turns to frost quickly. Replacing a worn gasket is inexpensive and often the fix.",
+      },
+      {
+        id: "chest-freezer-defrost",
+        question: "How often should I defrost a chest freezer?",
+        answer:
+          "When the frost reaches about a quarter to half an inch, and at least every six months on a manual-defrost model, following GE's guidance. In a humid basement or with frequent opening, that comes around sooner.",
+      },
+      {
+        id: "frost-back-wall",
+        question: "Why is the frost only on the back wall of my freezer?",
+        answer:
+          "On a frost-free freezer, frost on the back wall or over the vent panel points to the defrost system. The evaporator coil sits behind that panel, and when the defrost heater or its thermostat fails, the frost grows out from there and eventually blocks the airflow.",
       },
     ],
   },
@@ -1288,42 +1350,75 @@ export const blogPosts: BlogPost[] = [
     title: "How to Prepare Your Appliances for Winter in Cleveland",
     slug: "prepare-appliances-for-winter",
     date: "25.03.2026",
+    updated: "2026-12-13",
     coverImage: "/images/blogs/prepare-appliances-for-winter.webp",
     category: "Maintenance Tips",
-    metaTitle: "How to Prepare Your Appliances for Winter",
+    metaTitle: "How to Prepare Your Appliances for Winter in Cleveland",
     metaDescription:
-      "Cleveland winters are hard on appliances. Clean dryer vents, check fridge seals, and inspect washer hoses before the cold hits. Full checklist inside.",
+      "Cleveland winters are hard on appliances. Clean the dryer vent, protect garage fridges and washers from the cold, test door seals, and time the oven self-clean.",
     excerpt:
       "Cleveland winters put extra stress on home appliances. A little preparation before the cold sets in can prevent breakdowns when you need your appliances most.",
     content: [
       {
         paragraphs: [
-          "Cleveland winters are hard on everything — including your home appliances. Cold temperatures, increased usage, and reduced air circulation in closed-up homes all contribute to higher appliance failure rates between November and March.",
+          "To prepare your appliances for winter in Cleveland, clean the dryer vent and check the outside flap, keep an eye on any refrigerator or washer in an unheated garage or basement, replace old washer fill hoses, test the refrigerator and freezer door seals, and don't run an oven's self-clean right before a holiday. Each of those heads off a common cold-weather breakdown.",
+          "Cleveland winters are hard on everything — including your home appliances. Cold garages and basements, heavier use, and homes closed up for the season all put extra load on them.",
         ],
       },
       {
         heading: "Clean Your Dryer Vent Before Heavy Use Season",
         paragraphs: [
           "Families dry more laundry in winter. A partially clogged vent that was manageable in summer becomes a fire hazard and a heating efficiency problem in winter. Have it cleaned before the season starts.",
+          "The U.S. Fire Administration found that home dryer fires rise through fall and winter and peak in January, and that failure to clean was the leading factor behind them. Outside, make sure the vent flap opens and closes freely and isn't buried by snow, and that nothing has nested in it.",
+        ],
+        links: [
+          { href: "/blog/dryer-not-heating", label: "Dryer running but not heating?" },
+          { href: "/services/dryer-repair", label: "Dryer repair" },
         ],
       },
       {
-        heading: "Inspect Refrigerator Door Seals",
+        heading: "Refrigerators and Freezers in a Cold Garage",
         paragraphs: [
-          "Cold, dry air in winter dries out rubber gaskets. Run your finger around the door seal and check for gaps, stiffness, or areas that don't spring back when pressed. Replacing a worn gasket is inexpensive and improves efficiency significantly.",
+          "Many refrigerators are rated for rooms between about 55°F and 110°F. A garage that drops below that confuses a refrigerator that senses temperature in the fresh-food section: the cold air keeps the compressor from running, and the freezer side warms up. If a garage fridge stops freezing in January, the cold may be the cause, not a failed part.",
+        ],
+        links: [
+          { href: "/blog/refrigerator-not-cooling", label: "A refrigerator in a cold garage (cause 9)" },
         ],
       },
       {
         heading: "Check Your Washer's Water Inlet Hoses",
         paragraphs: [
           "Rubber inlet hoses can crack in cold conditions — especially if the laundry area is in a basement or garage that gets cold. Replace rubber hoses with braided stainless steel hoses, which are far more durable and resistant to temperature changes.",
+          "If the laundry area can drop below freezing, water left in the hoses, the inlet valve and the drain pump can freeze and split them. Keep the space above freezing, and shut off the supply valves behind the washer before a winter trip.",
         ],
       },
       {
-        heading: "Schedule a Pre-Season Check",
+        heading: "Inspect Refrigerator Door Seals",
         paragraphs: [
-          "The best time to discover a problem with your heating appliances — your dryer, your range — is before you need them most. A quick inspection by a technician in October or November can catch worn components before they fail mid-January.",
-          "Margus Appliance offers appliance inspections for homeowners in Cleveland, Parma, and surrounding areas. Contact us to schedule yours before winter arrives.",
+          "Gaskets stiffen and flatten with age. Run your finger around the door seal and check for gaps, stiffness, or areas that don't spring back when pressed. Replacing a worn gasket is inexpensive.",
+          "Close the door on a dollar bill, half in and half out, and pull it out. If it slides out with no resistance, that part of the seal is letting cold air out and warm air in, which also shows up as frost in the freezer.",
+        ],
+        links: [
+          { href: "/blog/freezer-frost-buildup", label: "Frost building up in the freezer?" },
+        ],
+      },
+      {
+        heading: "Before the Holidays: Go Easy on Self-Clean",
+        paragraphs: [
+          "Self-clean runs far hotter than baking, and that heat stresses the door lock, the wiring near the control and the temperature sensor. If you want a clean oven for Thanksgiving, run the cycle a few weeks ahead, not the night before. On a GE wall oven in Parma, the door stayed locked after self-clean and the lock circuit had to be opened up to release it.",
+        ],
+        links: [
+          { href: "/jobs/oven-door-locked-after-self-clean-parma", label: "The Parma oven locked after self-clean" },
+        ],
+      },
+      {
+        heading: "Have a Problem Looked At Before It Gets Cold",
+        paragraphs: [
+          "The best time to discover a problem with your heating appliances — your dryer, your range — is before you need them most. If a dryer is taking longer to dry or an oven is slow to preheat, have it diagnosed in October or November rather than in the middle of January.",
+          "Margus Appliance serves homeowners in Cleveland, Parma and 58 cities across Greater Cleveland. The diagnostic is $89, waived when you go ahead with the repair, and every repair carries a 180-day parts and labor warranty.",
+        ],
+        links: [
+          { href: "/contact", label: "Book a visit before winter" },
         ],
       },
     ],
@@ -1332,7 +1427,7 @@ export const blogPosts: BlogPost[] = [
         id: "how-to-prepare-winter",
         question: "How do I prepare my appliances for winter?",
         answer:
-          "Clean the dryer vent, inspect refrigerator door seals, check washer inlet hoses for cracks, and schedule a pre-season inspection for your dryer and range before the cold sets in.",
+          "Clean the dryer vent and check the outside flap, test refrigerator and freezer door seals, replace old washer inlet hoses, protect appliances in unheated spaces from freezing, and have a dryer or oven that's already acting up looked at before the cold sets in.",
       },
       {
         id: "cold-weather-washer-damage",
@@ -1345,6 +1440,18 @@ export const blogPosts: BlogPost[] = [
         question: "Why should I clean my dryer vent before winter?",
         answer:
           "Families dry more laundry in winter, and a vent that was manageable in summer can become a fire hazard and an efficiency problem under heavier use. It's worth having it cleaned before the season starts.",
+      },
+      {
+        id: "self-clean-before-holiday",
+        question: "Is it safe to run oven self-clean before a holiday?",
+        answer:
+          "It's safer to run it a few weeks ahead. Self-clean runs much hotter than baking, and if a door lock or sensor fails during the cycle, the oven can be out of use until it's repaired.",
+      },
+      {
+        id: "test-door-seal",
+        question: "How do I check my refrigerator door seal?",
+        answer:
+          "Close the door on a dollar bill so half of it sticks out, then pull. If it slides out with no drag, that part of the seal isn't holding. Repeat around the door, and look for tears or flattened sections.",
       },
     ],
   },
