@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { RecentJob } from "@/types";
+import { formatDateUS, toISODay } from "@/shared/lib/utils";
 import PointIcon from "@/shared/icons/jobs/point.svg";
 import DateIcon from "@/shared/icons/jobs/date.svg";
 import JobsIcon from "@/shared/icons/jobs/problem.svg";
@@ -54,9 +55,12 @@ export function JobCard({
               <DateIcon className="w-3.5 h-3.5 md:h-5 md:w-5 shrink-0" aria-hidden="true" />
               Date
             </span>
-            <span className="max-w-[54%] font-manrope text-xs leading-5 md:text-base md:leading-6 text-dark font-normal text-right">
-              {date}
-            </span>
+            <time
+              dateTime={toISODay(date)}
+              className="max-w-[54%] font-manrope text-xs leading-5 md:text-base md:leading-6 text-dark font-normal text-right"
+            >
+              {formatDateUS(date)}
+            </time>
           </div>
         )}
 

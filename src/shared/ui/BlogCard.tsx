@@ -2,15 +2,18 @@ import Image from "next/image";
 import Link from "next/link";
 import type { BlogPost } from "@/types";
 import { cn } from "@/shared/lib/utils";
-import { formatDateShort } from "@/shared/lib/utils";
+import { formatDateUS, toISODay } from "@/shared/lib/utils";
 
 interface BlogCardProps {
   post: BlogPost;
   className?: string;
   full?: boolean;
+  /** A carousel copy: the title is plain text, not a heading. */
+  decorative?: boolean;
 }
 
-export function BlogCard({ post, className, full = false }: BlogCardProps) {
+export function BlogCard({ post, className, full = false, decorative = false }: BlogCardProps) {
+  const Title = decorative ? "p" : "h3";
   return (
     <article className={cn("group", className)}>
       <Link
@@ -42,17 +45,17 @@ export function BlogCard({ post, className, full = false }: BlogCardProps) {
       </Link>
 
       <div className="mt-3 md:mt-5 space-y-1">
-        <time dateTime={post.date} className="block text-xs leading-5 md:text-base md:leading-6 text-secondary font-manrope">
-          {formatDateShort(post.date)}
+        <time dateTime={toISODay(post.date)} className="block text-xs leading-5 md:text-base md:leading-6 text-secondary font-manrope">
+          {formatDateUS(post.date)}
         </time>
-        <h3 className="mt-2 font-work-sans text-base leading-6 font-bold lg:text-[20px] lg:leading-7 text-dark">
+        <Title className="mt-2 font-work-sans text-base leading-6 font-bold lg:text-[20px] lg:leading-7 text-dark">
           <Link
             href={`/blog/${post.slug}`}
             className="hover:underline focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 rounded-sm"
           >
             {post.title}
           </Link>
-        </h3>
+        </Title>
       </div>
     </article>
   );

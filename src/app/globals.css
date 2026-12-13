@@ -11,7 +11,7 @@
   --color-secondary-brand: #5723FF;
   --color-main-orange: #FFBF3D;
   --color-secondary:#535756;
-  --color-grey:#757B7A;
+  --color-grey:#6B7170; /* was #757B7A: 4.3:1 on the #F6F6F6 cards, under the 4.5:1 AA minimum */
   --font-manrope: var(--font-manrope);
   --font-work-sans: var(--font-work-sans);
   --animate-marquee: marquee 22s linear infinite;

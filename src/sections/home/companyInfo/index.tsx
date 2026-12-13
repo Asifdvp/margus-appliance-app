@@ -14,15 +14,17 @@ function FlexItem({ icon, title, description }: FlexItemProps) {
       <div className="relative w-9 h-9 md:w-24.5 md:h-24.5 shrink-0 ">
         <Image
           src={icon}
-          alt={title}
+          alt=""
           fill
           sizes="(min-width: 768px) 98px, 36px"
           className="object-contain"
         />
       </div>
-      <h3 className="font-bold text-[14px] leading-4.5 md:text-[22px] md:leading-7 font-work-sans text-dark">
+      {/* A <p>, not an <h3>: these four labels sit straight under the h1,
+          before the first h2, so as headings they broke the outline. */}
+      <p className="font-bold text-[14px] leading-4.5 md:text-[22px] md:leading-7 font-work-sans text-dark">
         {title}
-      </h3>
+      </p>
       <p className="text-[12.5px] font-manrope leading-4 md:text-[18px] md:leading-7 text-secondary">
         {description}
       </p>
@@ -49,7 +51,7 @@ const ITEMS: FlexItemProps[] = [
   {
     icon: "/licensed.webp",
     title: "Licensed and Insured",
-    description: "Professional Service Packed by 180-day Warranty.",
+    description: "Professional Service Backed by 180-day Warranty.",
   },
 ];
 
