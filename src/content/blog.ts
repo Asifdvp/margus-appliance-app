@@ -442,36 +442,70 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: "5",
-    title: "Dishwasher Leaving Dishes Dirty? Try These Fixes First",
+    title: "Dishwasher Not Cleaning Dishes? Try These Fixes First",
     slug: "dishwasher-not-cleaning-dishes",
     date: "18.02.2026",
+    updated: "2026-12-13",
     coverImage: "/images/blogs/dishwasher-not-cleaning-dishes.webp",
     category: "Dishwasher Repair",
-    metaTitle: "Dishwasher Not Cleaning Dishes? Try This First",
+    metaTitle: "Dishwasher Not Cleaning Dishes or Rinsing? Try This First",
     metaDescription:
-      "Dishes coming out dirty, spotty, or filmy? Clogged spray arms, a dirty filter, or low water temp are the usual culprits. Fixes inside.",
+      "Dishes dirty, gritty or filmy? Clean the spray arms and filter, check water temperature and loading, then test film vs etching. When a part has failed.",
     excerpt:
-      "A dishwasher that doesn't clean properly is often a maintenance issue, not a mechanical one. These easy fixes solve the problem most of the time.",
+      "A dishwasher that doesn't clean properly is often a maintenance issue, not a mechanical one. Here's what to check, in order, and what it means when a part has failed.",
     relatedServiceId: "dishwasher-repair",
     content: [
       {
         paragraphs: [
+          "When a dishwasher is not cleaning dishes, the water usually isn't reaching them with enough force or heat: the spray arms are clogged, the filter is dirty, the water is too cool, or the load is blocking the arms. Spots and white film are a separate problem, usually hard water or detergent. If all of that checks out and dishes still come out dirty or soapy, the dishwasher isn't filling, circulating or rinsing the way it should.",
           "If your dishwasher is leaving food residue, white film, or spots on dishes, the problem often isn't a broken component — it's a maintenance issue you can resolve at home.",
+        ],
+      },
+      {
+        heading: "Start With What You See",
+        paragraphs: [
+          "What's left on the dishes points to the cause:",
+        ],
+        list: [
+          "Food stuck on, worst on the top rack: blocked spray arms or a clogged filter",
+          "A gritty, sandy layer: a dirty filter sending debris back around",
+          "White film or spots: hard water or too much detergent (see the vinegar test below)",
+          "Soap left on the dishes or detergent still in the cup: the dispenser didn't open, or the dishwasher isn't rinsing",
+          "Clean but wet: rinse aid or the heating side, not the wash",
+        ],
+        links: [
+          { href: "/brands/bosch", label: "Why Bosch dishes come out wet" },
         ],
       },
       {
         heading: "Clean the Spray Arms",
         paragraphs: [
           "Remove the spray arms and hold them under running water. Use a toothpick to clear any blocked holes. Clogged spray arms are one of the most common causes of poor washing performance.",
+          "After loading, turn each arm by hand. A pan handle or a tall utensil hanging below the rack can stop it, and an arm that doesn't turn leaves a whole section unwashed. Look for cracks too, because a cracked arm loses pressure.",
         ],
       },
       {
         heading: "Clean or Replace the Filter",
         paragraphs: [
           "Most dishwashers have a removable filter at the bottom of the tub. Remove it, rinse it under warm water, and scrub it gently with a soft brush. A clogged filter circulates dirty water back onto dishes.",
+          "On many models the filter sits under the lower spray arm or in a back corner of the tub, and it has to be cleaned by hand. Whirlpool suggests soaking it in warm, soapy water. An inch or more of water standing in the tub after a cycle means the filter or the drain is clogged.",
         ],
         links: [
           { href: "/blog/dishwasher-not-draining", label: "Water left in the bottom? See why a dishwasher won't drain" },
+        ],
+      },
+      {
+        heading: "Load So the Water Can Reach",
+        paragraphs: [
+          "Face the dirtiest surfaces down and toward the center, where the spray is strongest, and leave room between pieces. The corners get the least water, so keep mugs and pots with baked-on food out of them. Don't let anything block the detergent dispenser door.",
+          "Scrape plates, but you don't need to rinse them. Maytag notes that a dishwasher with a soil sensor doesn't need pre-rinsed dishes to clean properly; rinsed dishes can even make the sensor run a lighter cycle.",
+        ],
+      },
+      {
+        heading: "Check the Water Temperature",
+        paragraphs: [
+          "Dishwashers need water at 120°F (49°C) to activate detergent effectively. Run your kitchen faucet on hot until the water is steaming before starting a cycle — this ensures hot water enters the machine from the first fill.",
+          "GE says the water heater should deliver at least 120°F to the dishwasher. If yours is set lower, that alone can explain greasy dishes.",
         ],
       },
       {
@@ -481,10 +515,41 @@ export const blogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: "Check the Water Temperature",
+        heading: "White Film or Etching? The Vinegar Test",
         paragraphs: [
-          "Dishwashers need water at 120°F (49°C) to activate detergent effectively. Run your kitchen faucet on hot until the water is steaming before starting a cycle — this ensures hot water enters the machine from the first fill.",
+          "Rub a cloudy glass gently with a little white vinegar. If the haze comes off, it's film from hard water or too much detergent, and it can be fixed with rinse aid, the right detergent dose and, in very hard water, a softener. Whirlpool recommends a softener above 15 grains per gallon. If the haze doesn't come off, the glass is etched, which is permanent. Etching comes from soft water, too much detergent and very hot water working on lightly soiled glasses, so use less detergent from then on.",
+        ],
+      },
+      {
+        heading: "Use Fresh Detergent and the Right Cycle",
+        paragraphs: [
+          "Detergent that has sat open in a humid spot clumps and dissolves poorly. Quick and eco cycles use less water and lower heat, so a heavily soiled load needs Normal or Heavy. If detergent is still in the cup at the end, the dispenser door didn't open: check that nothing blocked it before suspecting the latch.",
+          "These checks are the same whether it's a Whirlpool, GE, Bosch or KitchenAid dishwasher. Only the filter's location and how it comes out differ, so keep the owner's manual handy.",
+        ],
+      },
+      {
+        heading: "When a Part Has Failed",
+        paragraphs: [
           "If you've tried all of the above and dishes are still coming out dirty, the issue may be a failing wash pump or water inlet valve. Our technicians can diagnose and fix it the same day.",
+        ],
+        list: [
+          "Low water in the tub during the wash: the water inlet valve, or a supply valve under the sink that isn't fully open",
+          "Water in the tub but weak spray: the circulation pump or its motor",
+          "Detergent left in the cup with nothing blocking it: the dispenser latch",
+          "Water never gets hot: the heating element or the temperature sensor",
+        ],
+        links: [
+          { href: "/services/dishwasher-repair", label: "Dishwasher repair" },
+          { href: "/brands/whirlpool", label: "Whirlpool dishwasher repair" },
+        ],
+      },
+      {
+        heading: "Same-Day Dishwasher Repair in Cleveland & Parma",
+        paragraphs: [
+          "Our diagnostic fee is $89, waived when you move forward with the repair. You get the price before any work starts, and every repair is backed by a 180-day parts and labor warranty.",
+        ],
+        links: [
+          { href: "/contact", label: "Book a dishwasher repair visit" },
         ],
       },
     ],
@@ -506,6 +571,24 @@ export const blogPosts: BlogPost[] = [
         question: "How often should I clean my dishwasher filter?",
         answer:
           "About once a month for most households, or every two weeks if you run the dishwasher daily. A clogged filter recirculates dirty water back onto your dishes.",
+      },
+      {
+        id: "not-rinsing",
+        question: "Why is my dishwasher not rinsing?",
+        answer:
+          "Usually the water isn't circulating well, so dirty wash water and detergent stay on the dishes: blocked spray arms, a clogged filter, or a low fill from the inlet valve or a half-closed supply valve. If detergent is left in the cup, the dispenser isn't opening.",
+      },
+      {
+        id: "top-rack-dirty",
+        question: "Why is the top rack not getting clean?",
+        answer:
+          "The upper spray arm or the tube that feeds it is blocked, or something tall on the bottom rack is stopping the lower arm from reaching up. Clear the arm's holes, check the feed tube and turn each arm by hand after loading.",
+      },
+      {
+        id: "pre-rinse",
+        question: "Should I rinse dishes before putting them in the dishwasher?",
+        answer:
+          "No, just scrape off large food. Dishwashers with a soil sensor are designed for scraped, unrinsed dishes, and fully rinsed loads can make the sensor choose a lighter cycle.",
       },
     ],
   },
