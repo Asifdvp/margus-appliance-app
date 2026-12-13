@@ -109,7 +109,7 @@ export function ContactSection() {
           {/* Left — form */}
           <div>
             <h2 className="font-work-sans font-bold text-dark text-[30px] leading-8.75 lg:text-[48px] lg:leading-14 mb-4 lg:mb-6">
-              Let&apos;s Chat, Reach out to Us
+              Send Us a Message
             </h2>
             <p className="font-manrope text-xs leading-4.5 lg:text-base lg:leading-6 text-secondary mb-4 lg:mb-6">
               Have questions or feedback about our services? We are here to help.
