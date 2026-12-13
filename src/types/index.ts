@@ -85,6 +85,12 @@ export type Brand = {
   closingHeading?: string;
   closingText?: string[];
   faqs?: FaqItem[];
+  /**
+   * ISO date this brand page's content was last genuinely rewritten, used as
+   * the sitemap's lastmod. Same rule as Service.updated: set it only when the
+   * body copy actually changed.
+   */
+  updated?: string;
 };
 
 export type NavLink = {

@@ -49,7 +49,7 @@ const ITEMS: FlexItemProps[] = [
   {
     icon: "/licensed.webp",
     title: "Licensed and Insured",
-    description: "Professional Service Packed by 180-day Warranty.",
+    description: "Professional Service Backed by 180-day Warranty.",
   },
 ];
 

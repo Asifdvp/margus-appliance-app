@@ -377,9 +377,9 @@ export const RECENT_JOBS: RecentJob[] = [
       "Ice buildup cleared from the evaporator",
       "Cooling restored to the fresh-food section",
     ],
-    metaTitle: "Samsung Refrigerator Repair in Cleveland | Freezer Cold, Fridge Warm Fixed",
+    metaTitle: "Samsung Fridge Repair Cleveland | Freezer Cold, Fridge Warm",
     metaDescription:
-      "Samsung French-door refrigerator freezer staying cold but the fridge section warm in Cleveland? We found a failed defrost heater behind an ice buildup and fixed it. Call (216) 304-0665.",
+      "Samsung French-door fridge warm while the freezer stays cold in Cleveland? We found a failed defrost heater behind the ice and replaced it. (216) 304-0665.",
     intro: [
       "A Cleveland homeowner called us about their Samsung French-door refrigerator: the freezer was cold and working fine, but the fresh-food section had started getting warm. A closer look revealed an important clue — ice had built up on the rear wall and around the air vents inside the refrigerator compartment.",
     ],
@@ -481,9 +481,9 @@ export const RECENT_JOBS: RecentJob[] = [
       "Diagnosed a weak oven igniter",
       "Fixed same-day",
     ],
-    metaTitle: "Gas Oven Repair in Lakewood, OH | Oven & Burner Ignition Fixed",
+    metaTitle: "Gas Oven Repair in Lakewood, OH | Igniter & Burner Fixed",
     metaDescription:
-      "Gas oven not heating and a burner not igniting in Lakewood, Ohio? We cleaned the burner ignition area and replaced a weak oven igniter — fixed same-day. Call (216) 304-0665.",
+      "Gas oven not heating and a burner not lighting in Lakewood, OH? We cleaned the burner and replaced a weak oven igniter, same-day. Call (216) 304-0665.",
     intro: [
       "A customer in Lakewood, Ohio had two complaints about the same gas range: the oven wasn't heating, and one of the surface burners wouldn't ignite. Two symptoms on one appliance don't always share a cause, so we diagnosed each separately.",
     ],
@@ -533,9 +533,9 @@ export const RECENT_JOBS: RecentJob[] = [
       "Diagnosed a failed ice maker",
       "Fixed same-day",
     ],
-    metaTitle: "Whirlpool Refrigerator Repair in Parma Heights | Ice Maker Fixed",
+    metaTitle: "Whirlpool Refrigerator Repair, Parma Heights | Ice Maker",
     metaDescription:
-      "Whirlpool refrigerator not making ice in Parma Heights? We checked freezer temperature and water supply first, then diagnosed and replaced the failed ice maker. Call (216) 304-0665.",
+      "Whirlpool fridge not making ice in Parma Heights? We ruled out freezer temperature and water supply, then replaced the failed ice maker. Call (216) 304-0665.",
     intro: [
       "A Whirlpool refrigerator in Parma Heights, Ohio had completely stopped producing ice. There were several possible causes, so instead of assuming the ice maker itself had failed, we worked through the system in order — temperature, water supply, then the ice maker.",
     ],
@@ -587,7 +587,7 @@ export const RECENT_JOBS: RecentJob[] = [
     ],
     metaTitle: "Samsung Dryer Repair in Independence, OH | No Heat Fixed",
     metaDescription:
-      "Samsung dryer not heating in Independence, Ohio? We tested the thermostat and thermal fuse, traced the problem to a failed heating element, and fixed it same-day. Call (216) 304-0665.",
+      "Samsung dryer not heating in Independence, OH? We tested the thermostat and thermal fuse, then replaced the failed heating element same-day. (216) 304-0665.",
     intro: [
       "A customer in Independence, Ohio called us about a five-year-old Samsung dryer that had stopped heating. The dryer was still running normally — tumbling and cycling as expected — but the clothes weren't getting the heat they needed. Since a no-heat complaint can have several causes, we didn't assume the heating element was the problem right away.",
     ],

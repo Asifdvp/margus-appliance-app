@@ -3,6 +3,7 @@ import type { Brand } from "@/types";
 export const brands: Brand[] = [
   {
     id: "lg",
+    updated: "2026-12-13",
     name: "LG",
     logo: "/images/brands/lg.webp",
     description: "Certified LG appliance repair in Cleveland & Parma",
@@ -102,6 +103,7 @@ export const brands: Brand[] = [
   },
   {
     id: "samsung",
+    updated: "2026-12-13",
     name: "Samsung",
     logo: "/images/brands/samsung.webp",
     description: "Certified Samsung appliance repair in Cleveland & Parma",
@@ -204,6 +206,7 @@ export const brands: Brand[] = [
   },
   {
     id: "ge",
+    updated: "2026-12-13",
     name: "GE",
     logo: "/images/brands/ge.webp",
     description: "Certified GE appliance repair in Cleveland & Parma",
@@ -304,6 +307,7 @@ export const brands: Brand[] = [
   },
   {
     id: "bosch",
+    updated: "2026-12-13",
     name: "Bosch",
     logo: "/images/brands/bosch.webp",
     description: "Certified Bosch appliance repair in Cleveland & Parma",
@@ -401,6 +405,7 @@ export const brands: Brand[] = [
   { id: "amana",      name: "Amana",      logo: "/images/brands/amana.webp" },
   {
     id: "whirlpool",
+    updated: "2026-12-13",
     name: "Whirlpool",
     logo: "/images/brands/whirlpool.webp",
     description: "Certified Whirlpool appliance repair in Cleveland & Parma",
@@ -507,6 +512,7 @@ export const brands: Brand[] = [
   // This page also covers Wolf (same company); /brands/wolf redirects here.
   {
     id: "sub-zero",
+    updated: "2026-12-13",
     name: "Sub-Zero",
     logo: "/images/brands/subzero.webp",
     description: "Sub-Zero and Wolf appliance repair in Cleveland & Parma",
@@ -591,6 +597,7 @@ export const brands: Brand[] = [
   { id: "thermador",  name: "Thermador",  logo: "/images/brands/thermador.webp" },
   {
     id: "kitchenaid",
+    updated: "2026-12-13",
     name: "KitchenAid",
     logo: "/images/brands/kitchenAid.webp",
     description: "KitchenAid dishwasher and appliance repair in Cleveland & Parma",
@@ -671,6 +678,7 @@ export const brands: Brand[] = [
   },
   {
     id: "maytag",
+    updated: "2026-12-13",
     name: "Maytag",
     logo: "/images/brands/maytag.webp",
     description: "Maytag washer, dryer and appliance repair in Cleveland & Parma",
@@ -751,6 +759,7 @@ export const brands: Brand[] = [
   },
   {
     id: "frigidaire",
+    updated: "2026-12-13",
     name: "Frigidaire",
     logo: "/images/brands/frigidaire.webp",
     description: "Frigidaire refrigerator and appliance repair in Cleveland & Parma",
@@ -833,6 +842,7 @@ export const brands: Brand[] = [
   { id: "viking",     name: "Viking",     logo: "/images/brands/viking.webp" },
   {
     id: "kenmore",
+    updated: "2026-12-13",
     name: "Kenmore",
     logo: "/images/brands/kenmore.webp",
     description: "Kenmore washer, dryer and appliance repair in Cleveland & Parma",
