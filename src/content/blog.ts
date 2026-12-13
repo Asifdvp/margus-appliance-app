@@ -962,63 +962,60 @@ export const blogPosts: BlogPost[] = [
   },
   {
     id: "13",
-    title: "Why Is My Refrigerator Not Cooling? 5 Common Causes & What to Do",
+    title: "Why Is My Refrigerator Not Cooling? 10 Causes and What to Do",
     slug: "refrigerator-not-cooling",
     date: "04.08.2026",
+    updated: "2026-12-13",
     coverImage: "/images/blogs/refrigerator-not-cooling.webp",
     category: "Refrigerator Repair",
-    metaTitle: "Refrigerator Not Cooling? 5 Common Causes & Fixes",
+    metaTitle: "Refrigerator Not Cooling? 10 Causes & How to Fix Your Fridge",
     metaDescription:
-      "Fridge not cooling? Learn the 5 most common causes — from dirty coils to a failing compressor — and when to call a pro. Same-day service in Cleveland & Parma.",
+      "Refrigerator not cooling? Check demo mode, the vents, door seals and coils first, then the fans, the defrost system and the start relay, step by step.",
     excerpt:
-      "A refrigerator that's stopped cooling is usually caused by one of five things: dirty condenser coils, a bad door seal, an incorrect thermostat setting, blocked air vents, or a failing compressor. Here's how to check each one — and when it's time to call a professional.",
+      "Most refrigerators that stop cooling have a fixable cause. Note which side is warm, then work through ten causes in order: settings and demo mode, vents, seals and coils you can check yourself, then the fans, defrost system, start relay and compressor.",
     relatedServiceId: "refrigerator-repair",
     content: [
       {
         paragraphs: [
+          "When a refrigerator is running but not cooling, check the easy things first: the temperature setting and any demo or cooling-off mode, food blocking the air vents, the door seals, and the condenser coils. If those are fine, the cause is usually a fan that has stopped, frost blocking the airflow because the defrost system failed, or a bad start relay. A failed compressor is possible, but it's the cause to rule out last, after the cheaper parts.",
           "If you've opened the fridge and noticed the milk feels a little warm, or the freezer isn't keeping ice cream solid, it's easy to panic. The good news: a refrigerator that's stopped cooling doesn't always mean it's dead — often it's a smaller issue you can spot, and sometimes fix, with a quick check.",
-          "Below are the five most common reasons refrigerators lose their cooling power, plus how to tell whether you're looking at a simple fix or something that needs a professional set of hands.",
+          "Below are the ten most common reasons refrigerators lose their cooling power, plus how to tell whether you're looking at a simple fix or something that needs a professional set of hands.",
         ],
       },
       {
-        heading: "1. Dirty or Blocked Condenser Coils",
+        heading: "Start With Which Side Is Warm",
         paragraphs: [
-          "The condenser coils, usually located behind or underneath the fridge, release heat as part of the cooling cycle. When they get coated in dust, pet hair, or kitchen grease, the refrigerator has to work much harder to stay cold — and eventually can't keep up.",
+          "Put an appliance thermometer on a middle shelf and another in the freezer, and read them after a few hours. USDA's targets are 40°F or below in the refrigerator and 0°F or below in the freezer. Then match what you find:",
         ],
         list: [
-          "Unplug the fridge and pull it away from the wall",
-          "Locate the coils behind or underneath the unit",
-          "Look for a visible layer of dust, hair, or grease",
-          "Vacuum or brush them clean if buildup is heavy",
-        ],
-        note: "This is the single most common cause of poor cooling — and the easiest to rule out yourself.",
-      },
-      {
-        heading: "2. A Door That Isn't Sealing Properly",
-        paragraphs: [
-          "Even a small gap in the door gasket lets cold air escape and warm air creep in. Over time, this forces the compressor to run constantly without ever bringing the internal temperature down.",
-        ],
-        list: [
-          "Close the door on a dollar bill or a sheet of paper",
-          "Pull gently — if it slides out with little resistance, the seal has failed",
-          "Check the full perimeter of the door, not just one corner",
-          "Look for cracks, stiffness, or gaps in the rubber gasket",
+          "Both sides warm, and you can't hear the compressor: check the settings and demo mode, then the start relay (causes 1 and 8).",
+          "Both sides warm, with the compressor running: the heat isn't leaving the cabinet. Look at the coils and the condenser fan first, a sealed-system problem last (causes 4, 5 and 10).",
+          "Freezer cold, refrigerator warm: almost always an airflow problem, meaning the evaporator fan or an iced-over evaporator coil (causes 6 and 7).",
+          "Refrigerator cold, freezer warm: usually frost, a door that isn't closing, or a cold garage. On a Sub-Zero with separate compressors, the freezer side can fail on its own (causes 3, 9 and 10).",
+          "Cold, but not cold enough: coils, door seals, overpacked shelves or a hot or cold room (causes 2 to 4 and 9).",
         ],
       },
       {
-        heading: "3. Thermostat or Temperature Control Set Incorrectly",
+        heading: "1. Thermostat or Temperature Control Set Incorrectly",
         paragraphs: [
           "Sometimes the refrigerator itself is working fine, but the temperature control has been bumped or set incorrectly — especially in households with kids, or after the unit was recently cleaned.",
+          "Read the display too. A Samsung in Cooling Off mode shows OF OF or O FF, and an LG in display mode shows O F F. The lights and controls work normally, but nothing cools. The mode exists for store floors, so a refrigerator bought off the floor can arrive with it still on, and because the same button combination turns it on and off, it can also get switched on at home. Getting out of it is a button combination that varies by model; on many LG models it's Refrigerator and Ice Plus held together for about five seconds with the door open. Samsung notes that no service call is needed.",
+          "A refrigerator that was just installed or unplugged can also take up to 24 hours to reach temperature, so judge it after a full day.",
         ],
         list: [
           "Confirm the fridge compartment is set between 35–38°F",
           "Confirm the freezer is set to 0°F",
           "Wait 24 hours after any adjustment before checking again — temperature changes aren't instant",
           "Make sure the control hasn't been accidentally switched to a vacation or off setting",
+          "Check the display for OF OF, O FF or O F F, the demo-mode codes",
+        ],
+        links: [
+          { href: "/brands/samsung", label: "Samsung refrigerator repair" },
+          { href: "/brands/lg", label: "LG refrigerator repair" },
         ],
       },
       {
-        heading: "4. Blocked Air Vents Inside the Refrigerator",
+        heading: "2. Blocked Air Vents Inside the Refrigerator",
         paragraphs: [
           "Refrigerators circulate cold air between the freezer and fridge compartments through internal vents. If those vents get blocked by food containers pushed too close to the wall, cooling suffers throughout the entire unit — not just near the blockage.",
         ],
@@ -1029,16 +1026,111 @@ export const blogPosts: BlogPost[] = [
         ],
       },
       {
-        heading: "5. A Failing Compressor or Sealed System Issue",
+        heading: "3. A Door That Isn't Sealing Properly",
+        paragraphs: [
+          "Even a small gap in the door gasket lets cold air escape and warm air creep in. Over time, this forces the compressor to run constantly without ever bringing the internal temperature down.",
+          "Also make sure the door actually closes. A crisper drawer that's off its track, a tall bottle in the door shelf or a missed piece of packaging can hold it open a fraction of an inch. You won't always see the gap, but you'll often find frost or condensation near it.",
+        ],
+        list: [
+          "Close the door on a dollar bill or a sheet of paper",
+          "Pull gently — if it slides out with little resistance, the seal has failed",
+          "Check the full perimeter of the door, not just one corner",
+          "Look for cracks, stiffness, or gaps in the rubber gasket",
+        ],
+      },
+      {
+        heading: "4. Dirty or Blocked Condenser Coils",
+        paragraphs: [
+          "The condenser coils, usually located behind or underneath the fridge, release heat as part of the cooling cycle. When they get coated in dust, pet hair, or kitchen grease, the refrigerator has to work much harder to stay cold — and eventually can't keep up.",
+          "Give the refrigerator room to breathe as well. The coils push heat into the air around the cabinet, so a fridge squeezed into a tight alcove, or standing next to an oven or a radiator, struggles to get rid of that heat. Whirlpool specifically warns against installing a refrigerator near a heat source.",
+        ],
+        list: [
+          "Unplug the fridge and pull it away from the wall",
+          "Locate the coils behind or underneath the unit",
+          "Look for a visible layer of dust, hair, or grease",
+          "Vacuum or brush them clean if buildup is heavy",
+        ],
+        note: "This is the single most common cause of poor cooling — and the easiest to rule out yourself.",
+        links: [
+          { href: "/blog/clean-refrigerator-coils", label: "How to clean refrigerator coils" },
+        ],
+      },
+      {
+        heading: "5. A Condenser Fan That Has Stopped",
+        paragraphs: [
+          "On refrigerators with the coils underneath, a small fan at the back bottom pulls air across the coils and the compressor. If it stops, the heat stays where it is, the compressor runs hot and cooling falls off.",
+          "Unplug the refrigerator, take off the rear access panel and turn the fan blade by hand. It should spin freely. If it's stiff or packed with lint, or it spins freely but doesn't run when the compressor does, the fan motor is the likely part. LG refrigerators report this fault on their own as a CF code.",
+        ],
+      },
+      {
+        heading: "6. A Stopped Evaporator Fan",
+        paragraphs: [
+          "The evaporator fan sits in the freezer, behind the back panel, and pushes cold air into both compartments. When it stops, the freezer can stay fairly cold because it sits right next to the cooling coil, while the fresh-food side slowly warms up.",
+          "While the compressor is running, you should normally hear the fan behind the freezer's back panel or feel air coming out of the freezer vents. Silence, or a whirring or grinding sound from the back wall, points at the fan or at ice around the blade.",
+        ],
+        links: [
+          { href: "/blog/refrigerator-making-loud-noise", label: "What each refrigerator noise means" },
+        ],
+      },
+      {
+        heading: "7. Frost Building Up on the Evaporator",
+        paragraphs: [
+          "Behind a back panel, usually in the freezer, is the evaporator coil, and a frost-free refrigerator melts the frost off it every so often with a defrost heater. Some models, including Samsung's Twin Cooling refrigerators, have a second coil just for the fresh-food section. If the heater, its sensor or the control that runs it fails, frost keeps building until it blocks the air. The signs are frost on the freezer's back wall, or ice around the vents in the fresh-food section.",
+          "That was the problem with a Samsung French-door refrigerator in Cleveland: the freezer was cold, the fridge was warm, and ice had built up on the rear wall of the fresh-food section and around its vents. The evaporator fan worked, but it was buried in ice. The defrost sensors tested good and the defrost heater had failed. Melting the ice without replacing the heater would only have brought the problem back.",
+          "As a stopgap, you can unplug the refrigerator and leave both doors open with towels underneath until the ice melts; LG's own instructions call for at least eight hours. It buys you time, but it doesn't fix the part that failed.",
+        ],
+        links: [
+          { href: "/jobs/refrigerator-repair-cleveland", label: "The Cleveland Samsung defrost repair" },
+          { href: "/blog/freezer-frost-buildup", label: "Freezer frost buildup: causes and fixes" },
+        ],
+      },
+      {
+        heading: "8. A Failed Start Relay",
+        paragraphs: [
+          "The start relay plugs onto the side of the compressor and gives it the extra current it needs to start. When the relay fails, the compressor tries, can't start, and its overload cuts the power. You hear a click, sometimes a short hum, then silence, repeating every few minutes. The light and fans keep working the whole time, which is how a refrigerator can have its light on and still not cool at all.",
+          "A relay costs far less than a compressor, and it's the part to test first whenever the compressor won't start. On many models you can unplug the fridge, pull the relay off the compressor and shake it: a rattle inside means it has failed.",
+        ],
+        links: [
+          { href: "/blog/refrigerator-making-loud-noise", label: "Refrigerator clicking? What it means" },
+        ],
+      },
+      {
+        heading: "9. A Refrigerator in a Cold Garage",
+        paragraphs: [
+          "A second refrigerator in an unheated garage runs into a specific problem every Northeast Ohio winter. Many refrigerators decide when to cool based on a thermostat in the fresh-food section. When the garage is colder than that section wants to be, the thermostat never asks for cooling, the compressor barely runs, and the freezer drifts up toward the temperature of the garage.",
+          "AHAM, the appliance manufacturers' association, says food may not stay fresh in a refrigerator kept in a room below 60°F, and that below about 38°F the compressor may not run at all. Many standard models, including LG and Whirlpool refrigerators, are rated for rooms between 55°F and 110°F. Garage-ready models are built for colder spaces; if yours isn't one, a cold garage can look exactly like a broken refrigerator.",
+        ],
+        links: [
+          { href: "/services/freezer-repair", label: "Garage freezer acting up in winter?" },
+        ],
+      },
+      {
+        heading: "10. A Failing Compressor or Sealed System Issue",
         paragraphs: [
           "If the coils are clean, the door seals properly, and the thermostat is set right — but the fridge is still warm — the issue is likely inside the sealed refrigeration system itself: a failing compressor, a refrigerant leak, or a faulty start relay.",
+          "Sub-Zero built-ins use separate compressors for the refrigerator and the freezer, so one side can fail while the other stays cold. That's what we found in Brecksville: a fresh-food section holding temperature, a freezer that had stopped cooling, and a failed freezer compressor. On a high-end built-in, replacing the compressor is often still worth it.",
         ],
         note: "This is where DIY troubleshooting reaches its limit. Sealed-system repairs involve refrigerant handling, EPA certification, and specialized diagnostic tools — not something to attempt without training. A wrong guess can turn a repairable fridge into a total loss.",
+        links: [
+          { href: "/jobs/refrigerator-repair-brecksville", label: "The Brecksville Sub-Zero compressor repair" },
+          { href: "/brands/sub-zero", label: "Sub-Zero refrigerator repair" },
+        ],
+      },
+      {
+        heading: "Keep the Food Safe While You Troubleshoot",
+        paragraphs: [
+          "Keep both doors shut as much as you can. A closed refrigerator keeps food safe for about four hours. A full freezer holds its temperature for about 48 hours, a half-full one for about 24. After four hours above 40°F, USDA says to throw out perishables such as meat, fish, eggs, milk and leftovers, so move them to a cooler with ice before then.",
+        ],
       },
       {
         heading: "When to Call a Professional",
         paragraphs: [
           "If you've checked the coils, the door seal, and the thermostat and the fridge still isn't cooling, it's time to bring in a technician. A proper diagnostic pinpoints whether it's the compressor, a refrigerant issue, an electrical component, or something else — and gives you an honest answer on whether repair or replacement makes more sense.",
+        ],
+        links: [
+          { href: "/brands/whirlpool", label: "Whirlpool refrigerator repair" },
+          { href: "/brands/ge", label: "GE refrigerator repair" },
+          { href: "/brands/frigidaire", label: "Frigidaire refrigerator repair" },
         ],
       },
       {
@@ -1079,6 +1171,30 @@ export const blogPosts: BlogPost[] = [
         question: "Can I fix a refrigerator that's not cooling myself?",
         answer:
           "Cleaning the coils, checking the door seal, adjusting the thermostat, and clearing blocked vents are all safe DIY checks. Compressor and refrigerant issues require EPA certification and specialized tools, so those repairs are best left to a professional.",
+      },
+      {
+        id: "light-on-not-cooling",
+        question: "Why is my fridge not cooling when the light is on?",
+        answer:
+          "A working light only proves that power is reaching the refrigerator. The usual causes are demo or cooling-off mode, a failed start relay (listen for a click every few minutes from the back), a stopped condenser or evaporator fan, or a control that isn't calling for cooling.",
+      },
+      {
+        id: "both-sides-warm",
+        question: "Why are both my refrigerator and freezer not cooling?",
+        answer:
+          "When both sides warm up together, start with what they share: the settings and demo mode, the condenser coils and fan, and the compressor with its start relay. If the compressor never hums, test the start relay before anything else. A failed compressor or a refrigerant leak is possible but less common.",
+      },
+      {
+        id: "time-to-get-cold",
+        question: "How long does it take a refrigerator to get cold?",
+        answer:
+          "A newly installed or restarted refrigerator can take up to 24 hours to reach its set temperature, so wait before loading it with food. Whirlpool also recommends waiting 24 hours between temperature adjustments before judging the result.",
+      },
+      {
+        id: "garage-winter",
+        question: "Can a refrigerator stop cooling in a cold garage?",
+        answer:
+          "Yes. Many refrigerators take their cue from a thermostat in the fresh-food section, so in a cold garage the compressor barely runs and the freezer warms up. AHAM says the compressor may not run at all below about 38°F, and many standard models are rated only for rooms of 55°F to 110°F.",
       },
     ],
   },

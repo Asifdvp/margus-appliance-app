@@ -150,6 +150,7 @@ export const brands: Brand[] = [
           { href: "/services/refrigerator-repair", label: "Refrigerator repair" },
           { href: "/services/ice-maker-repair", label: "Ice maker repair" },
           { href: "/blog/ice-maker-not-working", label: "Ice maker not working" },
+          { href: "/blog/refrigerator-not-cooling", label: "Samsung fridge warm? Check these first" },
         ],
       },
       {
@@ -261,6 +262,7 @@ export const brands: Brand[] = [
           { href: "/services/dishwasher-repair", label: "Dishwasher repair" },
           { href: "/blog/dishwasher-not-draining", label: "Dishwasher not draining? 8 causes to check" },
           { href: "/services/refrigerator-repair", label: "Refrigerator repair" },
+          { href: "/blog/refrigerator-not-cooling", label: "GE refrigerator not cooling? Start here" },
         ],
       },
       {
