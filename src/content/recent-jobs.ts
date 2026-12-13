@@ -106,6 +106,7 @@ export const RECENT_JOBS: RecentJob[] = [
   {
     id: "job-3",
     slug: "refrigerator-repair-brecksville",
+    updated: "2026-12-13",
     image: "/images/recent-jobs/job-3/cover.webp",
     alt: "Refrigerator repair in Brecksville",
     service: "Refrigerator Repair",
@@ -792,6 +793,7 @@ export const RECENT_JOBS: RecentJob[] = [
   },
   {
     id: "job-16",
+    updated: "2026-12-13",
     slug: "samsung-dryer-roller-replacement-parma",
     image: "/images/recent-jobs/job-16/cover.webp",
     alt: "Samsung dryer stacked on a Samsung washer in a Parma laundry room, front panel and drum removed to reach the rollers",
@@ -845,6 +847,7 @@ export const RECENT_JOBS: RecentJob[] = [
   },
   {
     id: "job-17",
+    updated: "2026-12-13",
     slug: "lg-washer-oe-error-drain-pump-seven-hills",
     image: "/images/recent-jobs/job-17/cover.webp",
     alt: "LG front-load washer on its pedestal in Seven Hills, Ohio, with the top and front panels removed during a drain pump replacement",
@@ -898,6 +901,7 @@ export const RECENT_JOBS: RecentJob[] = [
   },
   {
     id: "job-18",
+    updated: "2026-12-13",
     slug: "ge-monogram-refrigerator-warm-moreland-hills",
     image: "/images/recent-jobs/job-18/cover.webp",
     alt: "Built-in GE Monogram side-by-side refrigerator in Moreland Hills, Ohio, with both doors open during an evaporator fan repair",

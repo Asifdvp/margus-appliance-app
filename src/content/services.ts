@@ -2,7 +2,7 @@ import type { Service } from "@/types";
 
 export const SERVICES: Service[] = [
   {
-    updated: "2026-11-26",
+    updated: "2026-12-13",
     id: "refrigerator-repair",
     title: "Refrigerator Repair",
     description:
@@ -326,7 +326,7 @@ export const SERVICES: Service[] = [
     ],
   },
   {
-    updated: "2026-11-26",
+    updated: "2026-12-13",
     id: "dryer-repair",
     title: "Dryer Repair",
     description:
@@ -465,7 +465,7 @@ export const SERVICES: Service[] = [
     ],
   },
   {
-    updated: "2026-11-26",
+    updated: "2026-12-13",
     id: "stove-repair",
     title: "Stove & Cooktop Repair",
     description:
@@ -589,7 +589,7 @@ export const SERVICES: Service[] = [
     ],
   },
   {
-    updated: "2026-11-26",
+    updated: "2026-12-13",
     id: "dishwasher-repair",
     title: "Dishwasher Repair",
     description:
@@ -731,7 +731,7 @@ export const SERVICES: Service[] = [
     ],
   },
   {
-    updated: "2026-11-26",
+    updated: "2026-12-13",
     id: "freezer-repair",
     title: "Freezer Repair",
     description:
@@ -847,7 +847,7 @@ export const SERVICES: Service[] = [
     ],
   },
   {
-    updated: "2026-11-26",
+    updated: "2026-12-13",
     id: "ice-maker-repair",
     title: "Ice Maker Repair",
     description:
@@ -969,7 +969,7 @@ export const SERVICES: Service[] = [
   },
 
   {
-    updated: "2026-11-26",
+    updated: "2026-12-13",
     id: "oven-repair",
     title: "Oven Repair",
     description:

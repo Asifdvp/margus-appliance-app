@@ -112,6 +112,7 @@ export default async function JobDetailPage({ params }: Props) {
     headline: `${job.service ?? "Appliance Repair"} in ${job.location ?? "Cleveland"}`,
     description: job.problem ?? "Certified appliance repair by Margus Appliance.",
     datePublished: job.date ? toISODate(job.date) : undefined,
+    dateModified: job.updated ? `${job.updated}T00:00:00Z` : undefined,
     image: job.image ? `https://margusappliancerepair.com${job.image}` : "https://margusappliancerepair.com/og-image.png",
     author: { "@id": "https://margusappliancerepair.com/#organization" },
     publisher: { "@id": "https://margusappliancerepair.com/#organization" },

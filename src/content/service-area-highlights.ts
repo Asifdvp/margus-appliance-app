@@ -2,6 +2,12 @@ import type { BlogSection, FaqItem } from "@/types";
 
 export type ServiceAreaHighlight = {
   name: string;
+  /**
+   * ISO date this city page's own copy last changed (intro, sections, FAQs,
+   * links in the body). Feeds the sitemap's lastmod. Never bump it for
+   * template-wide changes; leave it unset when the date isn't known.
+   */
+  updated?: string;
   /** URL slug for /service-areas/{slug}. */
   slug: string;
   text: string;
@@ -43,6 +49,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "Parma",
     slug: "parma",
+    updated: "2026-12-13",
     serviceFocus: "washer-repair",
     details: [
       {
@@ -94,6 +101,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "Cleveland",
     slug: "cleveland",
+    updated: "2026-12-13",
     serviceFocus: "refrigerator-repair",
     details: [
       {
@@ -142,6 +150,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "Cleveland Heights",
     slug: "cleveland-heights",
+    updated: "2026-12-13",
     serviceFocus: "dryer-repair",
     details: [
       {
@@ -178,6 +187,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "Lakewood",
     slug: "lakewood",
+    updated: "2026-12-13",
     serviceFocus: "oven-repair",
     details: [
       {
@@ -214,6 +224,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "Westlake",
     slug: "westlake",
+    updated: "2026-12-13",
     serviceFocus: "oven-repair",
     details: [
       {
@@ -273,6 +284,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "Avon Lake",
     slug: "avon-lake",
+    updated: "2026-12-13",
     serviceFocus: "dryer-repair",
     details: [
       {
@@ -332,6 +344,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "Strongsville",
     slug: "strongsville",
+    updated: "2026-12-13",
     serviceFocus: "refrigerator-repair",
     details: [
       {
@@ -367,6 +380,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "Brecksville",
     slug: "brecksville",
+    updated: "2026-12-13",
     serviceFocus: "refrigerator-repair",
     details: [
       {
@@ -401,6 +415,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "North Olmsted",
     slug: "north-olmsted",
+    updated: "2026-12-13",
     serviceFocus: "refrigerator-repair",
     details: [
       {
@@ -434,6 +449,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "Euclid",
     slug: "euclid",
+    updated: "2026-12-13",
     // Washing machine 53 impressions at 6.4, dryer 28, fridge 30 + 16 / 90 days.
     metaTitle: "Euclid Appliance Repair | Washer, Dryer & Refrigerator",
     metaDescription:
@@ -477,6 +493,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "Akron",
     slug: "akron",
+    updated: "2026-12-13",
     serviceFocus: "refrigerator-repair",
     details: [
       {
@@ -536,6 +553,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "Independence",
     slug: "independence",
+    updated: "2026-12-13",
     serviceFocus: "dryer-repair",
     details: [
       {
@@ -572,6 +590,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "Shaker Heights",
     slug: "shaker-heights",
+    updated: "2026-12-13",
     serviceFocus: "refrigerator-repair",
     details: [
       {
