@@ -169,7 +169,7 @@ export default async function CityServiceAreaPage({ params }: Props) {
         items={[...(city.faqs ?? []), ...SERVICE_AREA_FAQS]}
         heading={`${city.name} Appliance Repair Questions`}
       />
-      <Blogs />
+      <Blogs serviceId={city.serviceFocus} />
       <CTABanner />
     </>
   );

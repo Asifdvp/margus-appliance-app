@@ -1,4 +1,4 @@
-import type { FaqItem } from "@/types";
+import type { BlogSection, FaqItem } from "@/types";
 
 export type ServiceAreaHighlight = {
   name: string;
@@ -25,12 +25,48 @@ export type ServiceAreaHighlight = {
    */
   metaTitle?: string;
   metaDescription?: string;
+  /**
+   * City-specific sections under the intro. Built only from this city's own
+   * Search Console demand, real jobs on this site and checked public data, so
+   * the page says something no other city page says. Leave empty rather than
+   * fill it with copy that would fit any city.
+   */
+  details?: BlogSection[];
+  /**
+   * Service id whose guides lead the "Tips & Expert Guides" row on this page,
+   * picked from the appliance this city searches for most.
+   */
+  serviceFocus?: string;
 };
 
 export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "Parma",
     slug: "parma",
+    serviceFocus: "washer-repair",
+    details: [
+      {
+        heading: "Three Recent Repairs Close to the Shop",
+        paragraphs: [
+          "Parma has more completed jobs on this site than any other city, which is what you'd expect with the shop on Broadview Road. Three of them show how differently a simple-sounding complaint can turn out.",
+          "A gas oven that wouldn't heat had a bake igniter that no longer reached its working resistance, so it never opened the gas valve and the burner never lit. A top-load LG washer flashing PE had a failed water-level sensor and a sensor hose that had worked loose. A built-in GE oven stayed locked after its Self-Clean cycle, which meant working above the oven cavity to release the door, then testing the lock motor, the latch switch and the wiring between them.",
+        ],
+        links: [
+          { href: "/jobs/oven-repair-parma", label: "The Parma gas oven repair" },
+          { href: "/jobs/lg-washer-pe-error-parma", label: "The Parma LG washer with a PE code" },
+          { href: "/jobs/oven-door-locked-after-self-clean-parma", label: "The GE oven locked after Self-Clean" },
+        ],
+      },
+      {
+        heading: "Washer Repair in Parma",
+        paragraphs: [
+          "When a washer is the problem, two details save the most time on the call: the point in the cycle where it stops (filling, draining or spinning) and any code on the display. Together they narrow the fault before the technician leaves the shop.",
+        ],
+        links: [
+          { href: "/services/washer-repair", label: "Washer repair" },
+        ],
+      },
+    ],
     text: "Parma is home base — our shop is on Broadview Road, so Parma and the streets right around it usually get the fastest response time of anywhere we cover. We recently fixed an oven that wouldn't heat for a homeowner a few minutes from the shop.",
     jobSlug: "oven-repair-parma",
     jobLabel: "See the Parma oven repair",
@@ -58,6 +94,22 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "Cleveland",
     slug: "cleveland",
+    serviceFocus: "refrigerator-repair",
+    details: [
+      {
+        heading: "Refrigerator, Dishwasher and Stove Repair in Cleveland",
+        paragraphs: [
+          "Refrigerators, dishwashers, ice makers, washers, stoves, dryers and ovens are all covered at Cleveland addresses, and each has its own page explaining how it's diagnosed.",
+          "On an ice maker, the useful question is where the cycle stopped. It runs a short sequence (fill, freeze, release, eject) and stops at one stage when something fails, so finding the stage it stopped at comes before choosing a part.",
+        ],
+        links: [
+          { href: "/services/refrigerator-repair", label: "Refrigerator repair" },
+          { href: "/services/dishwasher-repair", label: "Dishwasher repair" },
+          { href: "/services/stove-repair", label: "Stove & cooktop repair" },
+          { href: "/services/ice-maker-repair", label: "Ice maker repair" },
+        ],
+      },
+    ],
     // Washer 532, fridge 496, dishwasher 243 impressions / 90 days.
     // Dishwasher is the market's highest-CPC term and sat at position 24.
     metaTitle: "Cleveland Appliance Repair | Washer, Fridge & Dishwasher",
@@ -90,6 +142,21 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "Cleveland Heights",
     slug: "cleveland-heights",
+    serviceFocus: "dryer-repair",
+    details: [
+      {
+        heading: "Washer and Dryer Repair in Cleveland Heights",
+        paragraphs: [
+          "Both recent Cleveland Heights repairs were laundry calls, and in both the part that was obviously wrong had a cause behind it. The washer's leak came from a pressure hose that worn shock absorbers had shaken off the tub. The gas dryer that stopped heating and started grinding had a broken blower wheel: the wheel made the noise, and the airflow it lost is what cut the heat. One failed part, two symptoms.",
+        ],
+        links: [
+          { href: "/jobs/washer-repair-cleveland-heights", label: "The Cleveland Heights washer leak" },
+          { href: "/jobs/dryer-repair-cleveland-heights", label: "The Cleveland Heights gas dryer repair" },
+          { href: "/services/dryer-repair", label: "Dryer repair" },
+          { href: "/services/washer-repair", label: "Washer repair" },
+        ],
+      },
+    ],
     text: "We've made several recent trips to Cleveland Heights — a washer leaking mid-cycle and a dryer that had stopped heating and started grinding loudly were both fixed same-day for homeowners here.",
     jobSlug: "washer-repair-cleveland-heights",
     jobLabel: "See the Cleveland Heights washer repair",
@@ -111,6 +178,21 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "Lakewood",
     slug: "lakewood",
+    serviceFocus: "oven-repair",
+    details: [
+      {
+        heading: "Older Homes, Older Laundry Setups",
+        paragraphs: [
+          "About six in ten Lakewood homes were built before 1940, according to the Census Bureau's American Community Survey, which makes the city's housing some of the oldest in the region. In a house that age, the dryer vent run and the drain the washer empties into have often been extended or rerouted over the years, so they're worth checking alongside the machine itself.",
+          "A dryer that takes two cycles is more often a long or crushed vent than a bad part, and a washer that backs up at the standpipe is often the house drain rather than the pump. Both get looked at before anything is replaced.",
+        ],
+        links: [
+          { href: "/blog/dryer-not-heating", label: "Dryer not heating? Check the vent first" },
+          { href: "/blog/washing-machine-wont-drain", label: "Washer won't drain? Start here" },
+          { href: "/jobs/oven-repair-lakewood", label: "The Lakewood gas range repair" },
+        ],
+      },
+    ],
     text: "Lakewood's older housing stock means a lot of the washers and dryers we service there are stacked units in tight laundry closets — our technicians know to ask about the setup before they arrive so they bring the right tools.",
     jobSlug: "oven-repair-lakewood",
     jobLabel: "See the Lakewood oven & range repair",
@@ -132,12 +214,37 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "Westlake",
     slug: "westlake",
+    serviceFocus: "oven-repair",
+    details: [
+      {
+        heading: "Oven, Range and Cooktop Repair in Westlake",
+        paragraphs: [
+          "On the Westlake Viking, the power supply was checked before any part. An electric oven runs on 240 volts split across two legs, and losing one can leave the display lit and the controls working while the oven can't heat properly. The supply tested fine, the heating element turned out to be damaged, and the oven went through several preheat and bake cycles after the new one was in.",
+          "For ranges and cooktops, a burner that clicks without lighting, an element that stays cold and a cracked glass top each have their own causes, and the stove and cooktop page explains how each one is tested.",
+        ],
+        links: [
+          { href: "/jobs/oven-repair-westlake", label: "The Westlake Viking oven repair" },
+          { href: "/services/oven-repair", label: "Oven repair" },
+          { href: "/services/stove-repair", label: "Stove & cooktop repair" },
+        ],
+      },
+      {
+        heading: "Dryer and Washer Repair in Westlake",
+        paragraphs: [
+          "For dryers, the dryer page walks through how a no-heat call is tested, from the vent to the element. On the washer side, the Maytag washer we fixed in Westlake had stopped filling altogether: the water supply checked out, the inlet valve had failed, and the new valve ran through several cycles before the job was closed.",
+        ],
+        links: [
+          { href: "/services/dryer-repair", label: "Dryer repair" },
+          { href: "/jobs/washer-repair-westlake", label: "The Westlake Maytag washer repair" },
+        ],
+      },
+    ],
     // Oven 54, stove 28, cooktop 26, dryer 22. Westlake is a cooking-appliance
     // city; washers are its weakest family despite the blurb leading with one.
     metaTitle: "Westlake Appliance Repair | Oven, Cooktop, Stove & Dryer",
     metaDescription:
       "Oven, cooktop, stove and dryer repair in Westlake, OH. Most faults fixed in one visit. $89 diagnostic, waived with the repair. 180-day warranty.",
-    text: "A Westlake customer called us when their washer stopped filling with water partway through a cycle. It's a common fault we see in this area, and one our technicians can usually diagnose and fix in a single visit.",
+    text: "Two recent Westlake repairs: a Viking oven that had been preheating more slowly for weeks before it stopped heating, and a Maytag washer that stopped filling.",
     jobSlug: "washer-repair-westlake",
     jobLabel: "See the Westlake washer repair",
     faqs: [
@@ -164,13 +271,27 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "Avon Lake",
     slug: "avon-lake",
+    serviceFocus: "dryer-repair",
+    details: [
+      {
+        heading: "Dryer Repair in Avon and Avon Lake",
+        paragraphs: [
+          "Avon doesn't have a page of its own, so this one covers it along with Avon Lake. Both are on our city list, roughly 17 to 18 miles from the shop.",
+          "When a dryer tumbles but won't heat, the cause on an electric model is usually the thermal fuse, a thermostat or the element; on a gas model it's the igniter or the valve coils. A restricted vent is behind more of those failures than any single part, so the vent gets checked on every no-heat call.",
+        ],
+        links: [
+          { href: "/services/dryer-repair", label: "Dryer repair" },
+          { href: "/blog/dryer-not-heating", label: "Dryer not heating? 10 causes to check" },
+        ],
+      },
+    ],
     // Avon is a separate city with no page of its own, and this page already
     // absorbs its demand: "dryer repair avon" alone is 121 impressions at
     // position 10.85. Naming Avon in the title is cheaper than a new page.
     metaTitle: "Avon Lake & Avon Appliance Repair | Dryer, Oven & Fridge",
     metaDescription:
       "Dryer, oven and refrigerator repair in Avon Lake and Avon, OH. Same-day visits, $89 diagnostic waived with the repair, 180-day warranty.",
-    text: "In Avon Lake, one of our more recent calls was a dishwasher that ran a full cycle but wouldn't drain afterward — a clogged drain hose turned out to be the cause, and it was resolved the same day.",
+    text: "In Avon Lake, one of our more recent calls was a dishwasher that ran a full cycle but wouldn't drain afterward. The drain pump had failed, and a new pump had it draining normally again.",
     jobSlug: "dishwasher-repair-avon-lake",
     jobLabel: "See the Avon Lake dishwasher repair",
     faqs: [
@@ -197,6 +318,22 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "Strongsville",
     slug: "strongsville",
+    serviceFocus: "refrigerator-repair",
+    details: [
+      {
+        heading: "Refrigerator and Sub-Zero Repair in Strongsville",
+        paragraphs: [
+          "On any refrigerator, Sub-Zero built-ins included, which compartment is warm is the quickest clue: both warm points toward the sealed system, the condenser fan or the start relay, while a cold freezer with a warm fridge is usually an airflow or defrost problem.",
+          "Sub-Zero built-ins run separate compressors for the refrigerator and the freezer, so one side can fail while the other keeps working. That's what we found on a Sub-Zero in nearby Brecksville, where the freezer compressor had failed and was replaced.",
+        ],
+        links: [
+          { href: "/services/refrigerator-repair", label: "Refrigerator repair" },
+          { href: "/blog/refrigerator-not-cooling", label: "Refrigerator not cooling? Start with which side is warm" },
+          { href: "/brands/sub-zero", label: "Sub-Zero repair" },
+          { href: "/jobs/refrigerator-repair-brecksville", label: "The Brecksville Sub-Zero repair" },
+        ],
+      },
+    ],
     text: "Strongsville has grown fast over the past couple of decades, and most of the appliances we repair there are still well within their expected lifespan — which usually means a straightforward, lower-cost fix rather than a full replacement.",
     faqs: [
       {
@@ -216,6 +353,19 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "Brecksville",
     slug: "brecksville",
+    serviceFocus: "refrigerator-repair",
+    details: [
+      {
+        heading: "Sub-Zero Freezer Repair in Brecksville",
+        paragraphs: [
+          "The Brecksville Sub-Zero had an unusual split: the fresh-food side held its temperature while the freezer had stopped cooling. Because a Sub-Zero cools each side with its own compressor, that pattern pointed at the freezer's sealed system, and the freezer compressor had failed. After the replacement the sealed system was tested and the temperatures were watched before the job was closed.",
+        ],
+        links: [
+          { href: "/jobs/refrigerator-repair-brecksville", label: "The Brecksville Sub-Zero repair" },
+          { href: "/brands/sub-zero", label: "Sub-Zero & Wolf repair" },
+        ],
+      },
+    ],
     text: "Brecksville tends to have higher-end kitchens, and it shows in the calls we get — including a Sub-Zero refrigerator whose freezer section had stopped cooling while the fridge side stayed cold. Premium brands like that are worth repairing, not replacing, when the fix is this specific.",
     jobSlug: "refrigerator-repair-brecksville",
     jobLabel: "See the Brecksville refrigerator repair",
@@ -237,19 +387,57 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "North Olmsted",
     slug: "north-olmsted",
+    serviceFocus: "refrigerator-repair",
+    details: [
+      {
+        heading: "Refrigerator and Dishwasher Repair in North Olmsted",
+        paragraphs: [
+          "Whether it's a refrigerator or a dishwasher, one question narrows the fault fastest. For a refrigerator it's which compartment is warm. For a dishwasher it's where the water is: standing in the tub, on the floor, or still on the dishes. Each answer points at a different part, so it's worth having when you call.",
+        ],
+        links: [
+          { href: "/services/refrigerator-repair", label: "Refrigerator repair" },
+          { href: "/services/dishwasher-repair", label: "Dishwasher repair" },
+          { href: "/blog/dishwasher-not-draining", label: "Dishwasher not draining? 8 causes" },
+        ],
+      },
+    ],
     text: "North Olmsted sits close enough to our Parma shop that same-day appointments are the norm rather than the exception, especially for refrigerator and dishwasher calls.",
     faqs: [
       {
         id: "who-north-olmsted",
         question: "Who repairs appliances in North Olmsted?",
         answer:
-          "Margus Appliance Repair covers North Olmsted for refrigerators, dishwashers, washers, dryers and ovens. The shop is close enough that same-day appointments are the norm rather than the exception, and refrigerator and dishwasher calls — both diagnosed on site before any part is ordered — make up most of the work here.",
+          "Margus Appliance Repair covers North Olmsted for refrigerators, dishwashers, washers, dryers and ovens. It's about 10.6 miles from the shop, and refrigerator and dishwasher calls — both diagnosed on site before any part is ordered — make up most of the work here.",
+      },
+      {
+        id: "north-ridgeville",
+        question: "Do you cover North Ridgeville?",
+        answer:
+          "Yes. North Ridgeville is on our city list, about 15 miles from the Parma shop and roughly 5 miles southwest of North Olmsted. It doesn't have a page of its own yet, so this one covers it, with the same $89 diagnostic, waived when you go ahead with the repair, and the same 180-day parts and labor warranty.",
       },
     ],
   },
   {
     name: "Euclid",
     slug: "euclid",
+    // Washing machine 53 impressions at 6.4, dryer 28, fridge 30 + 16 / 90 days.
+    metaTitle: "Euclid Appliance Repair | Washer, Dryer & Refrigerator",
+    metaDescription:
+      "Washer, dryer and refrigerator repair in Euclid and South Euclid, OH. $89 diagnostic, waived with the repair. 180-day parts & labor warranty.",
+    serviceFocus: "washer-repair",
+    details: [
+      {
+        heading: "Washer, Dryer and Refrigerator Repair in Euclid",
+        paragraphs: [
+          "With the range of machine ages in Euclid, the first step on a washer call is knowing which design it is. A top-loader fails around the lid lock, the drive and the suspension; a front-loader around the door boot, the drain pump filter and, on older machines, the drum bearings.",
+        ],
+        links: [
+          { href: "/services/washer-repair", label: "Washer repair" },
+          { href: "/services/dryer-repair", label: "Dryer repair" },
+          { href: "/services/refrigerator-repair", label: "Refrigerator repair" },
+        ],
+      },
+    ],
     text: "Euclid's mix of older single-family homes and multi-unit buildings means we see a wide range of ages and brands on service calls there — from decades-old top-load washers to newer smart appliances.",
     faqs: [
       {
@@ -275,6 +463,20 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "Akron",
     slug: "akron",
+    serviceFocus: "refrigerator-repair",
+    details: [
+      {
+        heading: "Refrigerator Repair in Akron",
+        paragraphs: [
+          "A refrigerator is the repair where time matters most. Before you call, check which compartment is warm, whether you can hear the compressor running, and whether there's frost on the freezer's back wall. Those three answers narrow the fault to the sealed system, a fan or the defrost system before anyone makes the drive.",
+          "Until the technician arrives, keep both doors shut. USDA says a closed refrigerator keeps food safe for about four hours, and a full freezer for about two days.",
+        ],
+        links: [
+          { href: "/services/refrigerator-repair", label: "Refrigerator repair" },
+          { href: "/blog/refrigerator-not-cooling", label: "Refrigerator not cooling? 10 causes" },
+        ],
+      },
+    ],
     // Refrigerator is the only appliance family Akron measures (75
     // impressions). At position 22.8 the title alone will not fix this page,
     // but naming what people actually search for costs nothing.
@@ -300,6 +502,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "Solon",
     slug: "solon",
+    serviceFocus: "ice-maker-repair",
     text: "Solon calls skew toward newer-construction homes, and the appliance issues we see most often there are ice maker and water-dispenser problems rather than mechanical breakdowns.",
     faqs: [
       {
@@ -319,7 +522,22 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "Independence",
     slug: "independence",
-    text: "Independence sits just southeast of Parma, and one of our more recent calls there was a five-year-old Samsung dryer that had quietly been losing heating power for weeks before it stopped heating altogether — a reminder that gradual symptoms are worth mentioning when you call.",
+    serviceFocus: "dryer-repair",
+    details: [
+      {
+        heading: "Dryer and Ice Maker Repair in Independence",
+        paragraphs: [
+          "On the Independence Samsung, ruling out the thermal fuse and the thermostat first is what pointed to the heating element, and the owner's note that the dryer worked hard every day explained why it had worn out early.",
+          "For ice makers, the freezer temperature and the water supply feeding it get checked before the ice maker itself is condemned, since either one can stop ice production on a unit that's otherwise fine.",
+        ],
+        links: [
+          { href: "/jobs/dryer-repair-independence", label: "The Independence Samsung dryer repair" },
+          { href: "/services/dryer-repair", label: "Dryer repair" },
+          { href: "/services/ice-maker-repair", label: "Ice maker repair" },
+        ],
+      },
+    ],
+    text: "Independence sits just southeast of Parma, and one of our more recent calls there was a five-year-old Samsung dryer that still tumbled normally but had stopped heating.",
     jobSlug: "dryer-repair-independence",
     jobLabel: "See the Independence dryer repair",
     faqs: [
@@ -340,6 +558,20 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "Shaker Heights",
     slug: "shaker-heights",
+    serviceFocus: "refrigerator-repair",
+    details: [
+      {
+        heading: "Refrigerator and Dryer Repair in Shaker Heights",
+        paragraphs: [
+          "The second recent Shaker Heights call was the opposite of the usual dryer complaint: a Kenmore that gave off heat without starting. A heating element shorted against its metal housing can do that, and it's a reason to switch the dryer off at the breaker and leave it off until someone has looked at it.",
+        ],
+        links: [
+          { href: "/jobs/kenmore-dryer-heating-without-starting-shaker-heights", label: "The Shaker Heights Kenmore dryer" },
+          { href: "/jobs/refrigerator-repair-shaker-heights", label: "The Shaker Heights refrigerator leak" },
+          { href: "/services/dryer-repair", label: "Dryer repair" },
+        ],
+      },
+    ],
     text: "In Shaker Heights, a homeowner noticed water collecting near their Whirlpool refrigerator's freezer section. Rather than stopping at the first clogged drain we found, we traced the problem through the full system and caught a second, unrelated leak at the water inlet valve.",
     jobSlug: "refrigerator-repair-shaker-heights",
     jobLabel: "See the Shaker Heights refrigerator repair",
@@ -361,6 +593,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "Parma Heights",
     slug: "parma-heights",
+    serviceFocus: "ice-maker-repair",
     text: "Parma Heights borders our home base in Parma, so it's one of the fastest areas for us to reach. A recent call there was a Whirlpool refrigerator that had stopped making ice — we worked through freezer temperature and water supply before replacing the ice maker itself, rather than guessing at the part.",
     jobSlug: "refrigerator-repair-parma-heights",
     jobLabel: "See the Parma Heights refrigerator repair",

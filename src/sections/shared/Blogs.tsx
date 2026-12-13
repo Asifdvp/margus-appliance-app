@@ -11,9 +11,12 @@ const CTA_HREF = "/blog";
 const ctaClasses =
   "inline-flex w-full items-center justify-center rounded-xl bg-brand px-5 py-2.5 lg:py-4 font-manrope text-[18px] font-semibold leading-7 text-white transition-colors hover:bg-brand/90 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 gap-1";
 
-// Dates are authored DD.MM.YYYY, same parse as the sitemap uses.
-function publishedAt(date: string) {
-  return new Date(date.split(".").reverse().join("-")).getTime();
+// Dates are authored DD.MM.YYYY, same parse as the sitemap uses. A guide
+// that was genuinely rewritten (post.updated, ISO) counts from that date, so
+// a rebuilt guide isn't buried under older, thinner posts on the same topic.
+function freshness(post: BlogPost) {
+  if (post.updated) return new Date(post.updated).getTime();
+  return new Date(post.date.split(".").reverse().join("-")).getTime();
 }
 
 // One post per appliance first, so the teaser row doesn't show three posts
@@ -37,7 +40,7 @@ function spreadByAppliance(posts: BlogPost[]) {
 type Props = { serviceId?: string };
 
 export function Blogs({ serviceId }: Props = {}) {
-  const byNewest = [...blogPosts].sort((a, b) => publishedAt(b.date) - publishedAt(a.date));
+  const byNewest = [...blogPosts].sort((a, b) => freshness(b) - freshness(a));
   const own = serviceId ? byNewest.filter((p) => p.relatedServiceId === serviceId) : [];
   const others = spreadByAppliance(byNewest.filter((p) => !own.includes(p)));
   const posts = [...own, ...others].slice(0, 3);
