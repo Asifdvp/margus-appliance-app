@@ -1069,42 +1069,88 @@ export const blogPosts: BlogPost[] = [
     title: "Ice Maker Not Working? Check These Things First",
     slug: "ice-maker-not-working",
     date: "20.03.2026",
+    updated: "2026-12-13",
     coverImage: "/images/blogs/ice-maker-not-working.webp",
     category: "Ice Maker Repair",
-    metaTitle: "Ice Maker Not Working? Check These 4 Things",
+    metaTitle: "Ice Maker Not Working? A Troubleshooting Guide, in Order",
     metaDescription:
-      "No ice? Check the power switch, water line, filter, and freezer temperature before calling for repair. Here's what usually causes it.",
+      "Ice maker stopped working? Check the switch, freezer temperature, filter and water line first, then the fill tube, reset and cube count. When a part has failed.",
     excerpt:
-      "Most ice maker problems come down to a handful of common causes — and several of them are things you can check and fix yourself.",
+      "Most no-ice calls come down to the switch, the freezer temperature, the filter or the water line. Here's the troubleshooting order we use, and what it means when a part has failed.",
     relatedServiceId: "ice-maker-repair",
     content: [
       {
         paragraphs: [
+          "If your ice maker stopped working, check four things first: that it's switched on, that the freezer is at 0°F, that the water filter isn't clogged, and that the water line behind the refrigerator isn't kinked or shut off. Those four checks are where any refrigerator ice maker troubleshooting should start, and they cover most no-ice calls. If all four are fine, the next question is where the cycle stops: no water reaching the mold, water that freezes but never drops, or ice that drops but never reaches the dispenser.",
           "A refrigerator ice maker that stops producing ice is a surprisingly common repair call. Before scheduling a service visit, run through these checks — they solve the problem more often than you'd expect.",
+        ],
+      },
+      {
+        heading: "Just Installed? Give It a Day",
+        paragraphs: [
+          "A new refrigerator or a newly connected ice maker needs time. Whirlpool says to allow 24 hours for ice production to begin and about three days for full production, and to throw out the first three batches. If the ice maker is less than a day old, nothing is wrong yet.",
         ],
       },
       {
         heading: "Make Sure the Ice Maker Is Turned On",
         paragraphs: [
           "Some ice makers have a wire arm or a power switch that can accidentally get bumped to the off position. Confirm the arm is lowered (or the switch is on) before anything else.",
+          "A full or jammed bin stops it too. Cubes that have frozen into a block can hold the arm up or fool the bin sensor into reading full, so empty the bin, break up any clumps and give it a few hours.",
         ],
       },
       {
         heading: "Check the Water Line and Filter",
         paragraphs: [
           "A kinked or frozen water supply line will stop ice production completely. Also check when you last replaced the water filter — a clogged filter restricts flow to the point where the ice maker can't fill its mold.",
+          "GE recommends changing the filter every six months. On many Whirlpool models you can test it by removing the filter and dispensing water: if the flow jumps, the filter was the restriction. After fitting a new one, run a few glasses through to flush out air, which otherwise makes small or hollow cubes.",
+          "Water pressure matters too. LG specifies 20 to 120 psi for models without a filter and 40 to 120 psi for models with one. The line itself often gets kinked when the refrigerator is pushed back after cleaning, so pull it out and look.",
         ],
       },
       {
         heading: "Freezer Temperature",
         paragraphs: [
-          "Ice makers require the freezer to be at or below 10°F (-12°C) to produce ice reliably. If the freezer is set too warm, ice production slows or stops entirely.",
+          "Set the freezer to 0°F. Whirlpool recommends 0 to 5°F for the best ice production, and GE notes the ice maker has to reach about 16°F before it will start a cycle. Above roughly 10°F, most ice makers slow down or stop entirely. A nearly empty freezer also has a harder time holding temperature, so a few frozen items help.",
+          "If the freezer won't get that cold no matter the setting, the problem isn't the ice maker.",
+        ],
+        links: [
+          { href: "/blog/refrigerator-not-cooling", label: "Refrigerator or freezer not cooling? 10 causes" },
+        ],
+      },
+      {
+        heading: "A Frozen Fill Tube",
+        paragraphs: [
+          "If the water dispenser works but the ice maker gets no water, look at the small tube that feeds the mold from the back of the freezer. GE points out that the dispenser keeps working when only the ice maker's fill tube has frozen. A frozen tube can be thawed, but if it refreezes, the inlet valve may be dripping water into it between cycles, or the freezer may be running colder than it should.",
         ],
       },
       {
         heading: "Reset the Ice Maker",
         paragraphs: [
-          "Most ice makers have a test or reset button — usually a small button on the side of the unit. Hold it for 3–5 seconds to initiate a test cycle. If the ice maker goes through the cycle but still doesn't produce ice, the inlet valve or ice maker assembly itself may need replacement.",
+          "Many ice makers have a test or reset button — usually a small button on the side of the unit. Hold it for 3–5 seconds to initiate a test cycle. If the ice maker goes through the cycle but still doesn't produce ice, the inlet valve or ice maker assembly itself may need replacement.",
+          "Others reset by switching the ice maker off and back on from the control panel. Your owner's manual shows which applies to your model.",
+        ],
+      },
+      {
+        heading: "Making Ice, Just Not Enough?",
+        paragraphs: [
+          "Whirlpool suggests a cube count: empty the bin, don't take any ice for 24 hours, then count. Its standard ice makers make 56 to 72 cubes a day. If yours lands in that range, it's working; it just can't keep up with how much you use.",
+        ],
+      },
+      {
+        heading: "When a Part Has Failed",
+        paragraphs: [
+          "Once the basics check out, the stage where the cycle stops points to the part:",
+        ],
+        list: [
+          "No water reaches the mold, but the dispenser works: the fill tube or the ice maker's side of the water inlet valve",
+          "No water to the ice maker or the dispenser: the inlet valve, the filter or the house supply",
+          "Water freezes in the mold but never drops: the ice maker module, its motor or its temperature sensor",
+          "Ice drops into the bin but won't come out of the door: the auger motor or a jammed bin",
+        ],
+        note: "A Whirlpool in Parma Heights dispensed water normally but made no ice. The freezer temperatures and the water supply both checked out, and the ice maker itself had failed, so it was the only part replaced.",
+        links: [
+          { href: "/jobs/refrigerator-repair-parma-heights", label: "The Parma Heights ice maker repair" },
+          { href: "/services/ice-maker-repair", label: "Ice maker repair" },
+          { href: "/brands/samsung", label: "Samsung ice makers that freeze up" },
         ],
       },
       {
@@ -1126,13 +1172,31 @@ export const blogPosts: BlogPost[] = [
         id: "freezer-temp-for-ice",
         question: "What temperature does a freezer need to be for the ice maker to work?",
         answer:
-          "Most ice makers need the freezer at or below 10°F (-12°C) to produce ice reliably. If it's set warmer than that, ice production slows down or stops.",
+          "Set it to 0°F. Whirlpool recommends 0 to 5°F for the best ice production. Above roughly 10°F, most ice makers slow down or stop.",
       },
       {
         id: "reset-ice-maker",
         question: "How do I reset my ice maker?",
         answer:
-          "Most units have a small test or reset button on the side — hold it for 3 to 5 seconds to start a test cycle. If it completes the cycle but still doesn't make ice, the inlet valve or ice maker assembly likely needs replacing.",
+          "Many units have a small test or reset button on the side — hold it for 3 to 5 seconds to start a test cycle. Others reset by switching the ice maker off and on at the control panel. If it completes a cycle but still doesn't make ice, the inlet valve or ice maker assembly likely needs replacing.",
+      },
+      {
+        id: "new-ice-maker-time",
+        question: "How long does a new ice maker take to make ice?",
+        answer:
+          "Allow 24 hours for the first ice and about three days for full production, according to Whirlpool. Throw out the first few batches, which can carry air and debris from the new water line.",
+      },
+      {
+        id: "small-hollow-cubes",
+        question: "Why is my ice maker making small or hollow cubes?",
+        answer:
+          "Not enough water is reaching the mold. The usual causes are a clogged water filter, low water pressure, a kinked line, or air left in the system after a filter change. Replace or bypass the filter, flush a few glasses through the dispenser and check the line behind the refrigerator.",
+      },
+      {
+        id: "dispenser-works-no-ice",
+        question: "Why does my water dispenser work but the ice maker doesn't?",
+        answer:
+          "The dispenser and the ice maker usually have separate fill paths, so one can work while the other doesn't. A frozen fill tube, an ice maker that's switched off or sees the bin as full, or a failed ice maker are the common causes.",
       },
     ],
   },
