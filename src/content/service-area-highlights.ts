@@ -101,7 +101,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "Cleveland",
     slug: "cleveland",
-    updated: "2026-12-13",
+    updated: "2026-12-15",
     serviceFocus: "refrigerator-repair",
     details: [
       {
@@ -111,15 +111,22 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
           "On an ice maker, the useful question is where the cycle stopped. It runs a short sequence (fill, freeze, release, eject) and stops at one stage when something fails, so finding the stage it stopped at comes before choosing a part.",
         ],
         links: [
-          { href: "/services/refrigerator-repair", label: "Refrigerator repair" },
-          { href: "/services/dishwasher-repair", label: "Dishwasher repair" },
-          { href: "/services/stove-repair", label: "Stove & cooktop repair" },
-          { href: "/services/ice-maker-repair", label: "Ice maker repair" },
+          { href: "/services/washer-repair", label: "Washer repair in Cleveland" },
+          { href: "/services/refrigerator-repair", label: "Refrigerator repair in Cleveland" },
+          { href: "/services/dishwasher-repair", label: "Dishwasher repair in Cleveland" },
+          { href: "/services/dryer-repair", label: "Dryer repair in Cleveland" },
+          { href: "/services/oven-repair", label: "Oven repair in Cleveland" },
+          { href: "/services/ice-maker-repair", label: "Ice maker repair in Cleveland" },
+          { href: "/services/stove-repair", label: "Stove & cooktop repair in Cleveland" },
         ],
       },
     ],
-    // Washer 532, fridge 496, dishwasher 243 impressions / 90 days.
-    // Dishwasher is the market's highest-CPC term and sat at position 24.
+    // GSC, 90 days to Dec 15: the [appliance] + cleveland queries rank 8-12
+    // site-wide but 20-40 for this page, so Google answers them with the
+    // service pages. These links point each one at its service page, in the
+    // order of Cleveland demand (washer 530, fridge 368, dishwasher 254,
+    // dryer 189, oven 168, ice maker 115, stove 80 impressions).
+    // Dishwasher is the market's highest-CPC term.
     metaTitle: "Cleveland Appliance Repair | Washer, Fridge & Dishwasher",
     metaDescription:
       "Washer, refrigerator, dishwasher and oven repair across Cleveland, OH. Same-day visits from our Parma shop. $89 diagnostic, waived with the repair.",
@@ -224,7 +231,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "Westlake",
     slug: "westlake",
-    updated: "2026-12-13",
+    updated: "2026-12-15",
     serviceFocus: "oven-repair",
     details: [
       {
@@ -274,6 +281,12 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
           "Yes — cooktops, ranges and stoves are all serviced in Westlake, gas and electric. Burners that click without lighting, one burner cold while the others work, and touch controls that stop responding are the symptoms seen most often, and each points to a different component.",
       },
       {
+        id: "shop-westlake",
+        question: "Is there an appliance repair shop in Westlake, or do you come to the house?",
+        answer:
+          "We come to you. Margus Appliance Repair is a family-owned company with its shop in Parma, and on a Westlake call the technician diagnoses and repairs the appliance right where it's installed. That's far easier with a built-in wall oven or a stacked washer and dryer than finding a repair shop that will take one in. The $89 diagnostic is waived when you go ahead with the repair.",
+      },
+      {
         id: "ovens-westlake",
         question: "Who repairs ovens in Westlake?",
         answer:
@@ -284,7 +297,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "Avon Lake",
     slug: "avon-lake",
-    updated: "2026-12-13",
+    updated: "2026-12-15",
     serviceFocus: "dryer-repair",
     details: [
       {
@@ -325,7 +338,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
         id: "who-dryers-avon",
         question: "Who repairs dryers in Avon Lake and Avon?",
         answer:
-          "Dryer repair covers both Avon Lake and Avon, gas and electric. Clothes still damp after a full cycle usually trace to a heating element, a blown thermal fuse or restricted airflow, and our technicians check all three rather than replacing the first suspect part.",
+          "Margus Appliance Repair, a family-owned appliance repair company based in Parma, covers dryer repair in both Avon Lake and Avon, gas and electric. Clothes still damp after a full cycle usually trace to a heating element, a blown thermal fuse or restricted airflow, and our technicians check all three rather than replacing the first suspect part.",
       },
       {
         id: "ovens-stoves-avon-lake",

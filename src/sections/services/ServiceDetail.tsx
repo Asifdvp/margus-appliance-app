@@ -1,6 +1,7 @@
 import type { Service } from "@/types";
 import { ServiceHero } from "@/sections/services/ServiceHero";
 import { ServiceContent } from "@/sections/services/ServiceContent";
+import { ServiceJobs } from "@/sections/services/ServiceJobs";
 import { Breadcrumbs } from "@/shared/ui/Breadcrumbs";
 import { AboutFeatures } from "@/sections/shared/AboutFeatures";
 import { WhyChooseUs } from "@/sections/shared/WhyChooseUs";
@@ -26,6 +27,7 @@ export function ServiceDetail({ service }: Props) {
         ]}
       />
       <ServiceContent service={service} />
+      <ServiceJobs service={service} />
       <AboutFeatures />
       <WhyChooseUs />
       {service.faqs && service.faqs.length > 0 && (

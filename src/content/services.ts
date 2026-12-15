@@ -2,7 +2,7 @@ import type { Service } from "@/types";
 
 export const SERVICES: Service[] = [
   {
-    updated: "2026-12-13",
+    updated: "2026-12-15",
     id: "refrigerator-repair",
     title: "Refrigerator Repair",
     description:
@@ -146,7 +146,7 @@ export const SERVICES: Service[] = [
     ],
   },
   {
-    updated: "2026-12-13",
+    updated: "2026-12-15",
     id: "washer-repair",
     title: "Washer Repair",
     description:
@@ -326,7 +326,7 @@ export const SERVICES: Service[] = [
     ],
   },
   {
-    updated: "2026-12-13",
+    updated: "2026-12-15",
     id: "dryer-repair",
     title: "Dryer Repair",
     description:
@@ -589,7 +589,7 @@ export const SERVICES: Service[] = [
     ],
   },
   {
-    updated: "2026-12-13",
+    updated: "2026-12-15",
     id: "dishwasher-repair",
     title: "Dishwasher Repair",
     description:
@@ -969,7 +969,7 @@ export const SERVICES: Service[] = [
   },
 
   {
-    updated: "2026-12-13",
+    updated: "2026-12-15",
     id: "oven-repair",
     title: "Oven Repair",
     description:
