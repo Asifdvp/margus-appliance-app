@@ -103,7 +103,7 @@ export const brands: Brand[] = [
   },
   {
     id: "samsung",
-    updated: "2026-12-13",
+    updated: "2026-12-15",
     name: "Samsung",
     logo: "/images/brands/samsung.webp",
     description: "Certified Samsung appliance repair in Cleveland & Parma",
@@ -157,7 +157,7 @@ export const brands: Brand[] = [
         ],
       },
       {
-        heading: "Samsung Washer and Dryer Codes",
+        heading: "Samsung Washer and Dryer Repair: Error Codes",
         paragraphs: [
           "On Samsung washing machines, 5C, 5E, SE and nd all mean the water isn't draining, usually because of a clogged pump filter or a kinked hose. UE and Ub mean the load is unbalanced. dC is model-dependent: an unbalanced load on some washers, a door problem on others.",
           "On Samsung dryers, hE means the dryer is running too hot. The most common cause is a clogged lint screen or vent, which traps heat in the drum.",
@@ -406,7 +406,7 @@ export const brands: Brand[] = [
   { id: "amana",      name: "Amana",      logo: "/images/brands/amana.webp" },
   {
     id: "whirlpool",
-    updated: "2026-12-13",
+    updated: "2026-12-15",
     name: "Whirlpool",
     logo: "/images/brands/whirlpool.webp",
     description: "Certified Whirlpool appliance repair in Cleveland & Parma",
@@ -446,6 +446,18 @@ export const brands: Brand[] = [
           "Whirlpool ice makers",
         ],
         note: "Because Whirlpool also manufactures Maytag, KitchenAid, and Amana, many parts and components are shared across these brands — so our technicians are well-stocked to handle most Whirlpool repairs in a single visit.",
+      },
+      {
+        heading: "Whirlpool Refrigerator Repair: Leaks and Ice Makers",
+        paragraphs: [
+          "Our two most recent Whirlpool refrigerator repairs show why the fault gets traced before a part is ordered. In Shaker Heights, water kept collecting by the freezer. A clogged defrost drain explained the ice on the freezer floor, but following the drain path turned up a second fault: a seeping water inlet valve. Both were fixed, the old copper supply line was replaced with a braided stainless-steel one, and a shutoff valve went in behind the refrigerator.",
+          "In Parma Heights, a Whirlpool had stopped making ice. Freezer and fresh-food temperatures were checked first, then the water supply to the ice maker, because the door dispenser can work while the ice maker's fill is starved. Only after both checked out was the ice maker itself replaced.",
+        ],
+        links: [
+          { href: "/services/refrigerator-repair", label: "Refrigerator repair" },
+          { href: "/jobs/refrigerator-repair-shaker-heights", label: "The Shaker Heights Whirlpool leak" },
+          { href: "/jobs/refrigerator-repair-parma-heights", label: "The Parma Heights Whirlpool ice maker" },
+        ],
       },
       {
         heading: "Whirlpool Dishwasher Repair",
