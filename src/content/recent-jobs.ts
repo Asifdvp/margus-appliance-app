@@ -953,4 +953,274 @@ export const RECENT_JOBS: RecentJob[] = [
       "Margus Appliance Repair serves Moreland Hills and the Greater Cleveland area with refrigerator diagnostics and repair. Margus Appliance Repair — where reputation matters.",
     ],
   },
+  {
+    id: "job-20",
+    updated: "2026-12-21",
+    slug: "speed-queen-washer-wont-start-lid-switch-cleveland",
+    image: "/images/recent-jobs/job-20/cover.webp",
+    alt: "Speed Queen Commercial Heavy Duty top-load washer in a Cleveland, Ohio laundry room, with the lid switch parts on the lid during the repair",
+    service: "Washer Repair",
+    location: "Cleveland",
+    problem: "Clicking but not starting",
+    heroTitle: "Speed Queen Washer Won't Start in Cleveland — Clicking, Lid Switch Replaced",
+    badges: [
+      "Top-load Speed Queen, Commercial Heavy Duty",
+      "Clicked but never started a cycle",
+      "Lid switch replaced",
+    ],
+    metaTitle: "Speed Queen Washer Repair in Cleveland, OH | Won't Start",
+    metaDescription:
+      "Speed Queen washer repair in Cleveland, OH. This top-loader clicked but wouldn't start, and a new lid switch fixed it. What to check first. (216) 304-0665.",
+    intro: [
+      "This Speed Queen top-loader in Cleveland clicked when the owner pressed Start, and that was as far as it got.",
+      "It's the Commercial Heavy Duty model, the kind people buy so they don't have to think about a washer for a long time. When one of these won't start, the whole machine is rarely worn out. Usually one small part has stopped doing its job.",
+    ],
+    diagnosis:
+      "A Speed Queen top-loader won't run until the control knows the lid is shut. You can see it on this console: there's a Lid Lock light right under Wash, Rinse and Spin. The lid switch is what sends that signal. When it fails, the washer acts as if the lid is still open. It clicks as it tries to begin, then sits there waiting for a signal that never comes. A control board or a motor can also keep a washer from starting, which is why it pays to test before buying parts. On this washer it was the lid switch.",
+    repairAction:
+      "We opened up the washer and replaced the lid switch.",
+    result:
+      "With the new switch in, the washer sees the lid closed again and starts its cycles normally.",
+    learnMoreIntro:
+      "A washer that clicks but won't start is a common call, and on a top-loader the lid switch is one of the first things to look at.",
+    learnMoreSuffixText: "every brand we repair",
+    commonProblems: [
+      "Washer clicks but won't start",
+      "Lid lock problems on top-load washers",
+      "Washer not draining or not spinning",
+      "Not filling, or filling very slowly",
+      "Water leaking under the washer",
+      "Loud banging or shaking on spin",
+    ],
+    whyChooseHeading: "Why Cleveland Homeowners Call Margus",
+    whyChoosePoints: [
+      "Speed Queen washer repair service, top-load and front-load",
+      "Washer repair across Cleveland, Parma and Greater Cleveland",
+      "Honest, upfront pricing — an $89 diagnostic fee, waived when you proceed with the repair",
+      "All major brands serviced",
+      "180-day parts & labor warranty on every repair",
+      "Locally owned and based in Parma",
+    ],
+    closingHeading: "What to Check Before You Call About a Speed Queen That Won't Start",
+    closingText: [
+      "First, close the lid firmly and make sure nothing is caught under it, like a sock or the corner of a towel hanging over the tub. Then unplug the washer for a minute and plug it back in. That resets the control, and once in a while it's all it takes.",
+      "If it still just clicks, don't assume the motor is shot. On a washer built like this one, a lid switch costs far less than a new machine. For Speed Queen washer repair in Cleveland, call (216) 304-0665 or book online, and we'll set up a visit, same day or next day when the schedule allows. Margus Appliance Repair — where reputation matters.",
+    ],
+  },
+  {
+    id: "job-21",
+    updated: "2026-12-21",
+    slug: "bertazzoni-oven-turns-on-by-itself-cleveland",
+    image: "/images/recent-jobs/job-21/cover.webp",
+    alt: "Bertazzoni range with six gas burners, a griddle and two ovens in a Cleveland, Ohio kitchen, with the lower panel open during an oven repair",
+    service: "Oven Repair",
+    location: "Cleveland",
+    problem: "Oven turning on by itself",
+    heroTitle: "Bertazzoni Oven Turns On by Itself in Cleveland — Temperature Sensor Replaced",
+    badges: [
+      "Oven heating with nobody using it",
+      "Temperature sensor replaced",
+      "Six burners, a griddle and two ovens",
+    ],
+    metaTitle: "Bertazzoni Oven Repair in Cleveland, OH | Turns On by Itself",
+    metaDescription:
+      "Bertazzoni repair in Cleveland, OH. This oven kept turning on by itself until we replaced the temperature sensor. What to do right away. (216) 304-0665.",
+    intro: [
+      "It sounds unlikely, but it happens. The owner of this Bertazzoni range in Cleveland found the oven heating up when nobody had touched it.",
+      "It's a big range, with six gas burners, a griddle and two ovens. An oven that switches itself on isn't something to live with for a few days and see if it goes away, so calling right away was the right move.",
+    ],
+    diagnosis:
+      "When an oven heats on its own, the cause is somewhere in the parts that tell it when to heat: the temperature sensor, the control board and its relays, or the switches. Each one can do it, so the oven has to be tested before anything gets ordered. On this Bertazzoni it was the temperature sensor.",
+    repairAction:
+      "We replaced the oven temperature sensor.",
+    result:
+      "With the new sensor in, the oven stays off until someone turns it on, and heats normally when they do.",
+    learnMoreIntro:
+      "Plenty of repair companies turn down Italian ranges like this one. We work on them, along with Viking and other high-end brands.",
+    learnMoreSuffixText: "every brand we repair",
+    commonProblems: [
+      "Oven turning on by itself",
+      "Oven not heating, or heating unevenly",
+      "Temperature way off from the setting",
+      "Bake or broil not working",
+      "Burners not lighting, or igniters clicking nonstop",
+      "Control panel not responding",
+    ],
+    whyChooseHeading: "Why Cleveland Homeowners Call Margus",
+    whyChoosePoints: [
+      "Bertazzoni, Viking and other high-end ranges repaired",
+      "Oven repair across Cleveland and Greater Cleveland",
+      "Honest, upfront pricing — an $89 diagnostic fee, waived when you proceed with the repair",
+      "All major brands serviced",
+      "180-day parts & labor warranty on every repair",
+      "Locally owned and based in Parma",
+    ],
+    closingHeading: "If Your Oven Turns On by Itself",
+    closingText: [
+      "Flip the range's breaker off and keep it off until the oven has been checked. Pressing Off on the control isn't enough when the control is the thing acting up. Clear out any pans or baking sheets stored inside, too.",
+      "Then call (216) 304-0665 or book online, and we'll find out what's switching it on. We repair Bertazzoni ovens and ranges across Cleveland and the suburbs, with same-day and next-day visits when the schedule allows. Margus Appliance Repair — where reputation matters.",
+    ],
+  },
+  {
+    id: "job-22",
+    updated: "2026-12-21",
+    slug: "whirlpool-dryer-wont-start-broken-belt-cleveland",
+    image: "/images/recent-jobs/job-22/cover.webp",
+    alt: "Older white Whirlpool Ultimate Care gas dryer in a basement laundry room in Cleveland, Ohio, before a drum belt replacement",
+    service: "Dryer Repair",
+    location: "Cleveland",
+    problem: "Won't start at all",
+    brand: "whirlpool",
+    heroTitle: "Whirlpool Dryer Won't Start in Cleveland — Drum Belt Replaced",
+    badges: [
+      "Older Whirlpool Ultimate Care gas dryer",
+      "Wouldn't start at all",
+      "New drum belt",
+    ],
+    metaTitle: "Whirlpool Dryer Repair, Cleveland OH | Dryer Won't Start",
+    metaDescription:
+      "Whirlpool dryer repair in Cleveland, OH: a gas dryer that wouldn't turn on, fixed with a new drum belt. Why a bad belt looks like a dead dryer. (216) 304-0665.",
+    intro: [
+      "This one was an older Whirlpool Ultimate Care gas dryer in a basement laundry room in Cleveland. It wouldn't turn on at all: you pushed Start and nothing happened.",
+      "When a dryer goes completely quiet like that, most people figure the motor or the electronics are done and start shopping for a new one. This time the fix was a lot simpler.",
+    ],
+    diagnosis:
+      "The drum belt wraps around the outside of the drum and turns it. Some dryers have a small switch that rides on that belt. If the belt breaks, the switch cuts power to the motor so it can't run with nothing to drive, and pushing Start does nothing at all. It looks exactly like a dead dryer. Other dryers will hum or run while the drum stands still. On this Whirlpool, the problem was the drum belt.",
+    repairAction:
+      "We replaced the drum belt.",
+    result:
+      "With the new belt on, the dryer starts and the drum turns again.",
+    learnMoreIntro:
+      "A dryer that won't start isn't always a big repair, and an older Whirlpool like this one is usually worth fixing.",
+    commonProblems: [
+      "Dryer won't start",
+      "Drum not turning",
+      "No heat, or not enough heat",
+      "Clothes take too long to dry",
+      "Squeaking, thumping or grinding",
+      "Shuts off in the middle of a cycle",
+    ],
+    whyChooseHeading: "Why Cleveland Homeowners Call Margus",
+    whyChoosePoints: [
+      "Gas and electric dryers repaired, old and new",
+      "Dryer repair across Cleveland, Parma and Greater Cleveland",
+      "Honest, upfront pricing — an $89 diagnostic fee, waived when you proceed with the repair",
+      "All major brands serviced",
+      "180-day parts & labor warranty on every repair",
+      "Locally owned and based in Parma",
+    ],
+    closingHeading: "Before You Replace a Dryer That Won't Start",
+    closingText: [
+      "Check the simple stuff first: the breaker, the plug, and whether the door shuts all the way, since a worn door switch will also keep a dryer from starting. Then open the door and turn the drum by hand. If it spins freely with almost no resistance, the belt is a good suspect.",
+      "If none of that helps, call (216) 304-0665 or book online before you buy a new one. We do Whirlpool dryer repair, gas and electric, all over Cleveland, and can often be there the same day or the next. Margus Appliance Repair — where reputation matters.",
+    ],
+  },
+  {
+    id: "job-23",
+    updated: "2026-12-21",
+    slug: "heartland-stove-igniters-keep-clicking-cleveland",
+    image: "/images/recent-jobs/job-23/cover.webp",
+    alt: "Heartland classic gas range with a vintage wood-cookstove look, six burners and a warming shelf, in a Cleveland, Ohio kitchen during a spark module repair",
+    service: "Stove & Cooktop Repair",
+    location: "Cleveland",
+    problem: "Burner igniters clicking nonstop",
+    heroTitle: "Heartland Gas Stove Igniters Clicking Nonstop in Cleveland — Spark Module Replaced",
+    badges: [
+      "Classic Heartland range, six gas burners",
+      "Igniters wouldn't stop clicking",
+      "Spark module replaced",
+    ],
+    metaTitle: "Heartland Stove Repair in Cleveland, OH | Igniters Clicking",
+    metaDescription:
+      "Heartland stove repair in Cleveland, OH. The gas burner igniters on this classic range wouldn't stop clicking, so we replaced the spark module. (216) 304-0665.",
+    intro: [
+      "Most people have never seen a stove like this outside an old farmhouse. It's a Heartland range, built new but styled after a wood-burning cookstove, with polished trim, a warming shelf on top and six gas burners.",
+      "The problem was a modern one, though. The burner igniters kept clicking and wouldn't stop.",
+    ],
+    diagnosis:
+      "On a gas stove, every burner knob has a small switch behind it. Turn a knob to Light and the switch tells the spark module to fire, and that's the clicking you hear. When a switch or an electrode gets wet or dirty, a switch wears out, or the module itself fails, the clicking can keep going on its own. On this Heartland, the spark module was the part that had failed.",
+    repairAction:
+      "We replaced the spark module.",
+    result:
+      "The igniters spark when a burner is being lit and stay quiet the rest of the time.",
+    learnMoreIntro:
+      "Older and less common ranges are a big part of what we do. If other companies won't touch your stove, ask us.",
+    learnMoreSuffixText: "every brand we repair",
+    commonProblems: [
+      "Igniters clicking and won't stop",
+      "Burner won't light, or lights only with a match",
+      "Weak, yellow or uneven flame",
+      "Oven not heating",
+      "Knobs or burner switches not working",
+      "Electric or glass cooktop elements not heating",
+    ],
+    whyChooseHeading: "Why Cleveland Homeowners Call Margus",
+    whyChoosePoints: [
+      "Classic and hard-to-find ranges, including Heartland",
+      "Stove and cooktop repair across Cleveland and Greater Cleveland",
+      "Honest, upfront pricing — an $89 diagnostic fee, waived when you proceed with the repair",
+      "All major brands serviced",
+      "180-day parts & labor warranty on every repair",
+      "Locally owned and based in Parma",
+    ],
+    closingHeading: "Why Your Gas Stove Keeps Clicking",
+    closingText: [
+      "If your gas stove igniter keeps clicking, ask yourself what happened right before it started. A fresh cleaning or a pot that boiled over is the usual story. Moisture around a burner cap or a knob switch makes the spark fire, and once everything dries the clicking tends to quit on its own. Pull the knobs off, leave it a day, and check again.",
+      "If it's still going after a full day, a switch or the spark module is the likely culprit, and that's a job for a technician. For gas stove repair in Cleveland, Heartland or any other brand, call (216) 304-0665 or book online. Margus Appliance Repair — where reputation matters.",
+    ],
+  },
+  {
+    id: "job-24",
+    updated: "2026-12-21",
+    slug: "ge-freezer-frost-buildup-defrost-heater-cleveland",
+    image: "/images/recent-jobs/job-24/cover.webp",
+    alt: "GE side-by-side freezer in Cleveland, Ohio with the back panel removed and the evaporator coils packed with frost from a failed defrost heater",
+    service: "Refrigerator Repair",
+    location: "Cleveland",
+    problem: "Frost buildup on the freezer coils",
+    brand: "ge",
+    heroTitle: "GE Freezer Full of Frost in Cleveland — Defrost Heater Replaced",
+    badges: [
+      "Side-by-side GE refrigerator",
+      "Evaporator coils packed with frost",
+      "Defrost heater assembly replaced",
+    ],
+    metaTitle: "GE Refrigerator Repair in Cleveland, OH | Freezer Frosting Up",
+    metaDescription:
+      "GE refrigerator repair in Cleveland, OH: frost packed this side-by-side's freezer coils, and a new defrost heater fixed it. Signs to watch for. (216) 304-0665.",
+    intro: [
+      "Take a look at the first photo. That's the inside of this GE side-by-side freezer in Cleveland with the rear panel taken off, and the second photo shows the same spot after the repair.",
+      "What you're seeing are the evaporator coils, the part that actually makes the cold. Normally there's open space between the fins so air can pass through. Here they were buried in frost.",
+    ],
+    diagnosis:
+      "Every freezer builds a little frost on its coils. A few times a day the defrost system switches on a heater under the coils, melts that frost and drains the water away. If the heater stops working, the frost never gets melted and keeps building until air can't get through. The freezer starts to warm up, and in a side-by-side the fridge side warms up too, since its cold air comes from the freezer. A bad defrost thermostat or control can cause the same thing. On this GE, the defrost heater had quit.",
+    repairAction:
+      "We replaced the defrost heater assembly.",
+    result:
+      "With a working heater, the coils defrost the way they're supposed to, and cold air moves through the freezer and over to the fridge side again.",
+    learnMoreIntro:
+      "Frost on the freezer coils is one of the most common problems we see on side-by-side refrigerators, GE and every other brand.",
+    commonProblems: [
+      "Frost or ice forming behind the freezer's rear panel",
+      "Freezer not cold enough",
+      "Freezer still cold but the fresh-food side warming up",
+      "Ice maker not making ice",
+      "Water pooling inside the fridge or on the floor",
+      "Fan scraping, buzzing or other loud noise",
+    ],
+    whyChooseHeading: "Why Cleveland Homeowners Call Margus",
+    whyChoosePoints: [
+      "GE side-by-side, French door and top-freezer models repaired",
+      "Refrigerator repair across Cleveland and Greater Cleveland",
+      "Honest, upfront pricing — an $89 diagnostic fee, waived when you proceed with the repair",
+      "All major brands serviced",
+      "180-day parts & labor warranty on every repair",
+      "Locally owned and based in Parma",
+    ],
+    closingHeading: "What to Look For at Home",
+    closingText: [
+      "If your GE freezer keeps frosting up, check the rear wall inside the freezer. A layer of frost there is the clearest sign. Another one is a fresh-food side that runs a bit warmer each day even though the freezer seems fine. Some people also hear the fan blade scraping on ice.",
+      "Whatever you do, don't try to chip the ice off with a knife or a screwdriver. Puncture one of those coils and the refrigerator is usually done for. If this sounds familiar, call (216) 304-0665 or book online before the food starts to spoil. We handle GE refrigerator repair across Cleveland, with same-day and next-day appointments when the schedule allows. Margus Appliance Repair — where reputation matters.",
+    ],
+  },
 ];
