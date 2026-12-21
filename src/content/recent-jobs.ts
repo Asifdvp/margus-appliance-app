@@ -962,7 +962,7 @@ export const RECENT_JOBS: RecentJob[] = [
     service: "Washer Repair",
     location: "Cleveland",
     problem: "Clicking but not starting",
-    heroTitle: "Speed Queen Washer Won't Start in Cleveland — Clicking, Lid Switch Replaced",
+    heroTitle: "Speed Queen Washer Won't Start in Cleveland",
     badges: [
       "Top-load Speed Queen, Commercial Heavy Duty",
       "Clicked but never started a cycle",
@@ -1016,7 +1016,7 @@ export const RECENT_JOBS: RecentJob[] = [
     service: "Oven Repair",
     location: "Cleveland",
     problem: "Oven turning on by itself",
-    heroTitle: "Bertazzoni Oven Turns On by Itself in Cleveland — Temperature Sensor Replaced",
+    heroTitle: "Bertazzoni Oven Turns On by Itself in Cleveland",
     badges: [
       "Oven heating with nobody using it",
       "Temperature sensor replaced",
@@ -1071,7 +1071,7 @@ export const RECENT_JOBS: RecentJob[] = [
     location: "Cleveland",
     problem: "Won't start at all",
     brand: "whirlpool",
-    heroTitle: "Whirlpool Dryer Won't Start in Cleveland — Drum Belt Replaced",
+    heroTitle: "Whirlpool Dryer Won't Start in Cleveland",
     badges: [
       "Older Whirlpool Ultimate Care gas dryer",
       "Wouldn't start at all",
@@ -1124,7 +1124,7 @@ export const RECENT_JOBS: RecentJob[] = [
     service: "Stove & Cooktop Repair",
     location: "Cleveland",
     problem: "Burner igniters clicking nonstop",
-    heroTitle: "Heartland Gas Stove Igniters Clicking Nonstop in Cleveland — Spark Module Replaced",
+    heroTitle: "Heartland Stove Igniters Keep Clicking in Cleveland",
     badges: [
       "Classic Heartland range, six gas burners",
       "Igniters wouldn't stop clicking",
@@ -1179,7 +1179,7 @@ export const RECENT_JOBS: RecentJob[] = [
     location: "Cleveland",
     problem: "Frost buildup on the freezer coils",
     brand: "ge",
-    heroTitle: "GE Freezer Full of Frost in Cleveland — Defrost Heater Replaced",
+    heroTitle: "GE Freezer Full of Frost in Cleveland",
     badges: [
       "Side-by-side GE refrigerator",
       "Evaporator coils packed with frost",
