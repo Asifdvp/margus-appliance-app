@@ -2,7 +2,7 @@ import type { Service } from "@/types";
 
 export const SERVICES: Service[] = [
   {
-    updated: "2026-12-13",
+    updated: "2026-12-21",
     id: "refrigerator-repair",
     title: "Refrigerator Repair",
     description:
@@ -57,6 +57,7 @@ export const SERVICES: Service[] = [
           { href: "/blog/refrigerator-not-cooling", label: "Why a refrigerator stops cooling" },
           { href: "/blog/refrigerator-not-cooling-freezer-works", label: "Freezer cold, fridge warm: 7 causes" },
           { href: "/blog/refrigerator-making-loud-noise", label: "What a loud refrigerator means" },
+          { href: "/jobs/ge-freezer-frost-buildup-defrost-heater-cleveland", label: "The Cleveland GE freezer packed with frost" },
         ],
       },
       {
@@ -146,7 +147,7 @@ export const SERVICES: Service[] = [
     ],
   },
   {
-    updated: "2026-12-13",
+    updated: "2026-12-21",
     id: "washer-repair",
     title: "Washer Repair",
     description:
@@ -208,6 +209,9 @@ export const SERVICES: Service[] = [
           "Top-loaders fail around the lid lock or lid switch, the drive (agitator, coupler or transmission, depending on the design) and the suspension. Worn suspension rods or springs let the tub swing and bang, and a washer that walks across the floor or throws an unbalance code on every load is usually telling you the suspension is worn, not the motor.",
         ],
         note: "A brand-new front-loader that shakes violently from its first spin usually still has its shipping bolts in. LG warns that running it that way can damage the washer permanently.",
+        links: [
+          { href: "/jobs/speed-queen-washer-wont-start-lid-switch-cleveland", label: "The Cleveland Speed Queen that only clicked" },
+        ],
       },
       {
         heading: "When the Shaking Is the Real Fault",
@@ -326,7 +330,7 @@ export const SERVICES: Service[] = [
     ],
   },
   {
-    updated: "2026-12-13",
+    updated: "2026-12-21",
     id: "dryer-repair-service",
     title: "Dryer Repair",
     description:
@@ -368,7 +372,10 @@ export const SERVICES: Service[] = [
           "A dryer is a heater, a motor, a fan and a controller sharing one cabinet. The heat circuit on an electric model runs power through a cycling thermostat, a high-limit thermostat, a thermal fuse and the element. On a gas model the same circuit ends at an igniter, a flame sensor and two valve coils instead. The drive circuit is a motor, a belt, an idler pulley and drum rollers. The airflow circuit is a blower wheel and everything downstream of it. The control circuit is a timer or board plus a moisture sensor.",
           "No heat is the heat circuit, and it is tested end to end because the fuse, the thermostats and the element all produce an identical symptom. No tumble is the drive circuit. Long cycles and mid-cycle shutoffs are almost always airflow, which is why those get measured rather than assumed.",
         ],
-        links: [{ href: "/blog/dryer-not-heating", label: "Why a dryer stops heating" }],
+        links: [
+          { href: "/blog/dryer-not-heating", label: "Why a dryer stops heating" },
+          { href: "/jobs/whirlpool-dryer-wont-start-broken-belt-cleveland", label: "The Cleveland Whirlpool that wouldn't start" },
+        ],
       },
       {
         heading: "The Only Appliance Whose Performance Depends on Something Outside It",
@@ -465,7 +472,7 @@ export const SERVICES: Service[] = [
     ],
   },
   {
-    updated: "2026-12-13",
+    updated: "2026-12-21",
     id: "stove-repair",
     title: "Stove & Cooktop Repair",
     description:
@@ -515,6 +522,9 @@ export const SERVICES: Service[] = [
           "That last case is the one most often mistaken for a failed spark module. The module is expensive and the electrode is not. A ceramic insulator with a hairline crack, or carbon bridging from a boil-over, keeps the module sparking indefinitely into a burner that is already alight.",
         ],
         note: "If you smell gas around the cooktop, turn the appliance off at the supply and call before troubleshooting anything.",
+        links: [
+          { href: "/jobs/heartland-stove-igniters-keep-clicking-cleveland", label: "The Cleveland Heartland range that wouldn't stop clicking" },
+        ],
       },
       {
         heading: "Glass-Ceramic and Induction Surfaces",
@@ -969,7 +979,7 @@ export const SERVICES: Service[] = [
   },
 
   {
-    updated: "2026-12-13",
+    updated: "2026-12-21",
     id: "oven-repair",
     title: "Oven Repair",
     description:
@@ -1010,6 +1020,9 @@ export const SERVICES: Service[] = [
         paragraphs: [
           "An electric oven is a supply, two elements and a sensor reporting back to a control board. A gas oven swaps the elements for an igniter and a safety valve that only opens once the igniter draws enough current. Either way the cavity is a sealed box, and the door is part of the heating system rather than a lid on it.",
           "Supply voltage is verified first, then the sensor, then the element or igniter, then the board. That order exists because the cheapest possible fault — a lost leg of a 240-volt supply — produces the most alarming symptom, a completely dead cavity on an oven whose controls all light up normally.",
+        ],
+        links: [
+          { href: "/jobs/bertazzoni-oven-turns-on-by-itself-cleveland", label: "The Cleveland Bertazzoni oven that turned itself on" },
         ],
       },
       {
