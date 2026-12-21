@@ -47,6 +47,16 @@ const nextConfig: NextConfig = {
         destination: "/brands/sub-zero",
         permanent: true,
       },
+      // Google knew /services/dryer-repair from October but never crawled it
+      // (GSC "Discovered - currently not indexed", last crawl: none), while
+      // every page added since mid-December was indexed within days. The page
+      // moved to a new address so Google schedules it as a new URL. Stove,
+      // dishwasher and ice maker stay where they are as the comparison group.
+      {
+        source: "/services/dryer-repair",
+        destination: "/services/dryer-repair-service",
+        permanent: true,
+      },
     ];
   },
 
