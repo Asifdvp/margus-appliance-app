@@ -24,6 +24,13 @@ type SerpApiReviewsResponse = {
   reviews?: SerpApiReview[];
 };
 
+// A reviewer pasted an AI assistant's reply without deleting its opening line
+// ("Here's a polished review you can use:"). Shown under "Verified Google
+// Review" it reads as fake, so a review that opens like that stays off the
+// site. It is left as-is on Google; only the rating and count still use it.
+const AI_PREAMBLE =
+  /^\s*(?:sure[!.,]?\s*)?here(?:(?:'|’)?s| is) (?:a|an|the|your)\b[^:\n]{0,60}\breview\b[^:\n]{0,40}:/i;
+
 /**
  * Fetches live rating + reviews for the business from SerpApi's Google Maps
  * Reviews API. Returns null (never throws) when credentials are missing or
@@ -57,7 +64,7 @@ export async function getGoogleBusinessData(): Promise<GoogleBusinessData | null
     if (data.error || !data.place_info) return null;
 
     const reviews = (data.reviews ?? [])
-      .filter((r) => !!r.snippet?.trim())
+      .filter((r) => !!r.snippet?.trim() && !AI_PREAMBLE.test(r.snippet))
       .map((r) => ({
         id: r.review_id,
         author: r.user?.name ?? "Google User",
