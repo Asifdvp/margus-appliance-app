@@ -1,6 +1,8 @@
 import type { BlogPost } from "@/types";
+import { newestFirst } from "@/shared/lib/utils";
 
-export const blogPosts: BlogPost[] = [
+// Append new posts at the bottom; blogPosts is exported newest first.
+const POSTS: BlogPost[] = [
   {
     id: "1",
     title: "Washing Machine Won't Drain? 7 Fixes to Try Before Calling a Pro",
@@ -2329,6 +2331,8 @@ export const blogPosts: BlogPost[] = [
     ],
   },
 ];
+
+export const blogPosts: BlogPost[] = newestFirst(POSTS);
 
 export const getBlogPostBySlug = (slug: string): BlogPost | undefined =>
   blogPosts.find((post) => post.slug === slug);

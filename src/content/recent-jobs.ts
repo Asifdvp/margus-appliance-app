@@ -1,6 +1,8 @@
 import type { RecentJob } from "@/types";
+import { newestFirst } from "@/shared/lib/utils";
 
-export const RECENT_JOBS: RecentJob[] = [
+// Append new jobs at the bottom; RECENT_JOBS is exported newest first.
+const JOBS: RecentJob[] = [
   {
     id: "job-1",
     slug: "washer-repair-cleveland-heights",
@@ -1232,3 +1234,5 @@ export const RECENT_JOBS: RecentJob[] = [
     ],
   },
 ];
+
+export const RECENT_JOBS: RecentJob[] = newestFirst(JOBS);

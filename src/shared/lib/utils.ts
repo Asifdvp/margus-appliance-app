@@ -25,6 +25,17 @@ export function toISODay(ddmmyyyy: string): string {
   return `${year}-${month.padStart(2, "0")}-${day.padStart(2, "0")}`;
 }
 
+// Content arrays are authored oldest first (a new entry is appended at the
+// bottom), but every list on the site shows the newest first. Entries sharing
+// a date keep the later-added one on top; undated entries go last.
+export function newestFirst<T extends { date?: string }>(items: readonly T[]): T[] {
+  const day = (d?: string) => (d ? toISODay(d) : "");
+  return items
+    .map((item, i) => ({ item, i }))
+    .sort((a, b) => day(b.item.date).localeCompare(day(a.item.date)) || b.i - a.i)
+    .map(({ item }) => item);
+}
+
 // "YYYY-MM-DD" -> "Feb 14, 2026", for fields already stored as ISO days.
 export function formatISODayUS(yyyymmdd: string): string {
   const [year, month, day] = yyyymmdd.split("-");
