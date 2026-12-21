@@ -327,11 +327,11 @@ export const SERVICES: Service[] = [
   },
   {
     updated: "2026-12-13",
-    id: "dryer-repair",
+    id: "dryer-repair-service",
     title: "Dryer Repair",
     description:
       "Not heating? Not starting? Making loud noises?",
-    href: "/services/dryer-repair",
+    href: "/services/dryer-repair-service",
     icon: "/images/services/dryer.webp",
     detailImage: "/images/services/dryer.webp",
     heroTitle: "Dryer Repair in Cleveland & Parma",

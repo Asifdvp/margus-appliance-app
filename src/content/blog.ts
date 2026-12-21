@@ -254,7 +254,7 @@ export const blogPosts: BlogPost[] = [
       "Dryer tumbling but not getting hot? Check the heat setting, both breakers or the gas valve, and the vent first, then the fuse, element or gas valve coils.",
     excerpt:
       "A dryer that tumbles without heat is rarely beyond repair. Here are the ten causes in the order worth checking them, from the settings, breakers, gas valve and vent you can check yourself to the parts inside, plus what the LG, Samsung and Whirlpool heat codes mean.",
-    relatedServiceId: "dryer-repair",
+    relatedServiceId: "dryer-repair-service",
     content: [
       {
         paragraphs: [
@@ -322,7 +322,7 @@ export const blogPosts: BlogPost[] = [
           "Testing either part means unplugging the dryer and taking a panel off. A good fuse or cutoff shows continuity on a multimeter; a blown one reads open.",
         ],
         links: [
-          { href: "/services/dryer-repair", label: "Dryer repair that finds why the fuse blew" },
+          { href: "/services/dryer-repair-service", label: "Dryer repair that finds why the fuse blew" },
         ],
       },
       {
@@ -391,7 +391,7 @@ export const blogPosts: BlogPost[] = [
           "A visit starts with an $89 diagnostic, waived if you go ahead with the repair, and you get the price before any work begins.",
         ],
         links: [
-          { href: "/services/dryer-repair", label: "Dryer repair in Cleveland & Parma" },
+          { href: "/services/dryer-repair-service", label: "Dryer repair in Cleveland & Parma" },
         ],
       },
     ],
@@ -1373,7 +1373,7 @@ export const blogPosts: BlogPost[] = [
         ],
         links: [
           { href: "/blog/dryer-not-heating", label: "Dryer running but not heating?" },
-          { href: "/services/dryer-repair", label: "Dryer repair" },
+          { href: "/services/dryer-repair-service", label: "Dryer repair" },
         ],
       },
       {

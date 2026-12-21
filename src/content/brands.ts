@@ -60,7 +60,7 @@ export const brands: Brand[] = [
           "A dryer that tumbles but stays cold is a different problem. On electric models the usual causes are a blown thermal fuse or a failed heater; on gas models, the igniter or the gas valve coils.",
         ],
         links: [
-          { href: "/services/dryer-repair", label: "Dryer repair" },
+          { href: "/services/dryer-repair-service", label: "Dryer repair" },
           { href: "/blog/dryer-not-heating", label: "Why a dryer stops heating" },
         ],
       },
@@ -164,7 +164,7 @@ export const brands: Brand[] = [
         ],
         links: [
           { href: "/services/washer-repair", label: "Washer repair" },
-          { href: "/services/dryer-repair", label: "Dryer repair" },
+          { href: "/services/dryer-repair-service", label: "Dryer repair" },
           { href: "/blog/dryer-not-heating", label: "Samsung dryer not heating? Check these first" },
         ],
       },
@@ -726,7 +726,7 @@ export const brands: Brand[] = [
         ],
         links: [
           { href: "/services/washer-repair", label: "Washer repair" },
-          { href: "/services/dryer-repair", label: "Dryer repair" },
+          { href: "/services/dryer-repair-service", label: "Dryer repair" },
           { href: "/blog/washing-machine-wont-drain", label: "Washer won't drain? Try this first" },
           { href: "/blog/dryer-not-heating", label: "Why a dryer stops heating" },
         ],
@@ -902,7 +902,7 @@ export const brands: Brand[] = [
         ],
         links: [
           { href: "/services/washer-repair", label: "Washer repair" },
-          { href: "/services/dryer-repair", label: "Dryer repair" },
+          { href: "/services/dryer-repair-service", label: "Dryer repair" },
           { href: "/services/refrigerator-repair", label: "Refrigerator repair" },
           { href: "/jobs/kenmore-dryer-heating-without-starting-shaker-heights", label: "The Shaker Heights Kenmore dryer repair" },
         ],

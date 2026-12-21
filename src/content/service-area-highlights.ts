@@ -151,7 +151,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
     name: "Cleveland Heights",
     slug: "cleveland-heights",
     updated: "2026-12-13",
-    serviceFocus: "dryer-repair",
+    serviceFocus: "dryer-repair-service",
     details: [
       {
         heading: "Washer and Dryer Repair in Cleveland Heights",
@@ -161,7 +161,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
         links: [
           { href: "/jobs/washer-repair-cleveland-heights", label: "The Cleveland Heights washer leak" },
           { href: "/jobs/dryer-repair-cleveland-heights", label: "The Cleveland Heights gas dryer repair" },
-          { href: "/services/dryer-repair", label: "Dryer repair" },
+          { href: "/services/dryer-repair-service", label: "Dryer repair" },
           { href: "/services/washer-repair", label: "Washer repair" },
         ],
       },
@@ -245,7 +245,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
           "For dryers, the dryer page walks through how a no-heat call is tested, from the vent to the element. On the washer side, the Maytag washer we fixed in Westlake had stopped filling altogether: the water supply checked out, the inlet valve had failed, and the new valve ran through several cycles before the job was closed. Refrigerators and standalone freezers in Westlake get the same test-first approach. On a refrigerator it starts with which compartment is warm, since a warm fridge and a thawing freezer are often different faults.",
         ],
         links: [
-          { href: "/services/dryer-repair", label: "Dryer repair" },
+          { href: "/services/dryer-repair-service", label: "Dryer repair" },
           { href: "/jobs/washer-repair-westlake", label: "The Westlake Maytag washer repair" },
           { href: "/services/refrigerator-repair", label: "Refrigerator repair" },
           { href: "/services/freezer-repair", label: "Freezer repair" },
@@ -285,7 +285,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
     name: "Avon Lake",
     slug: "avon-lake",
     updated: "2026-12-13",
-    serviceFocus: "dryer-repair",
+    serviceFocus: "dryer-repair-service",
     details: [
       {
         heading: "Dryer Repair in Avon and Avon Lake",
@@ -294,7 +294,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
           "When a dryer tumbles but won't heat, the cause on an electric model is usually the thermal fuse, a thermostat or the element; on a gas model it's the igniter or the valve coils. A restricted vent is behind more of those failures than any single part, so the vent gets checked on every no-heat call.",
         ],
         links: [
-          { href: "/services/dryer-repair", label: "Dryer repair" },
+          { href: "/services/dryer-repair-service", label: "Dryer repair" },
           { href: "/blog/dryer-not-heating", label: "Dryer not heating? 10 causes to check" },
         ],
       },
@@ -463,7 +463,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
         ],
         links: [
           { href: "/services/washer-repair", label: "Washer repair" },
-          { href: "/services/dryer-repair", label: "Dryer repair" },
+          { href: "/services/dryer-repair-service", label: "Dryer repair" },
           { href: "/services/refrigerator-repair", label: "Refrigerator repair" },
         ],
       },
@@ -554,7 +554,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
     name: "Independence",
     slug: "independence",
     updated: "2026-12-13",
-    serviceFocus: "dryer-repair",
+    serviceFocus: "dryer-repair-service",
     details: [
       {
         heading: "Dryer and Ice Maker Repair in Independence",
@@ -564,7 +564,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
         ],
         links: [
           { href: "/jobs/dryer-repair-independence", label: "The Independence Samsung dryer repair" },
-          { href: "/services/dryer-repair", label: "Dryer repair" },
+          { href: "/services/dryer-repair-service", label: "Dryer repair" },
           { href: "/services/ice-maker-repair", label: "Ice maker repair" },
         ],
       },
@@ -601,7 +601,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
         links: [
           { href: "/jobs/kenmore-dryer-heating-without-starting-shaker-heights", label: "The Shaker Heights Kenmore dryer" },
           { href: "/jobs/refrigerator-repair-shaker-heights", label: "The Shaker Heights refrigerator leak" },
-          { href: "/services/dryer-repair", label: "Dryer repair" },
+          { href: "/services/dryer-repair-service", label: "Dryer repair" },
         ],
       },
     ],
