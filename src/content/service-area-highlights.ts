@@ -112,9 +112,9 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
         ],
         links: [
           { href: "/services/refrigerator-repair", label: "Refrigerator repair" },
-          { href: "/services/dishwasher-repair", label: "Dishwasher repair" },
-          { href: "/services/stove-repair", label: "Stove & cooktop repair" },
-          { href: "/services/ice-maker-repair", label: "Ice maker repair" },
+          { href: "/services/dishwasher-repair-service", label: "Dishwasher repair" },
+          { href: "/services/stove-repair-service", label: "Stove & cooktop repair" },
+          { href: "/services/ice-maker-repair-service", label: "Ice maker repair" },
         ],
       },
     ],
@@ -236,7 +236,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
         links: [
           { href: "/jobs/oven-repair-westlake", label: "The Westlake Viking oven repair" },
           { href: "/services/oven-repair", label: "Oven repair" },
-          { href: "/services/stove-repair", label: "Stove & cooktop repair" },
+          { href: "/services/stove-repair-service", label: "Stove & cooktop repair" },
         ],
       },
       {
@@ -305,7 +305,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
         ],
         links: [
           { href: "/services/oven-repair", label: "Oven repair" },
-          { href: "/services/stove-repair", label: "Stove & cooktop repair" },
+          { href: "/services/stove-repair-service", label: "Stove & cooktop repair" },
           { href: "/services/refrigerator-repair", label: "Refrigerator repair" },
           { href: "/services/freezer-repair", label: "Freezer repair" },
         ],
@@ -425,7 +425,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
         ],
         links: [
           { href: "/services/refrigerator-repair", label: "Refrigerator repair" },
-          { href: "/services/dishwasher-repair", label: "Dishwasher repair" },
+          { href: "/services/dishwasher-repair-service", label: "Dishwasher repair" },
           { href: "/blog/dishwasher-not-draining", label: "Dishwasher not draining? 8 causes" },
         ],
       },
@@ -533,7 +533,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "Solon",
     slug: "solon",
-    serviceFocus: "ice-maker-repair",
+    serviceFocus: "ice-maker-repair-service",
     text: "Solon calls skew toward newer-construction homes, and the appliance issues we see most often there are ice maker and water-dispenser problems rather than mechanical breakdowns.",
     faqs: [
       {
@@ -565,7 +565,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
         links: [
           { href: "/jobs/dryer-repair-independence", label: "The Independence Samsung dryer repair" },
           { href: "/services/dryer-repair-service", label: "Dryer repair" },
-          { href: "/services/ice-maker-repair", label: "Ice maker repair" },
+          { href: "/services/ice-maker-repair-service", label: "Ice maker repair" },
         ],
       },
     ],
@@ -626,7 +626,7 @@ export const SERVICE_AREA_HIGHLIGHTS: ServiceAreaHighlight[] = [
   {
     name: "Parma Heights",
     slug: "parma-heights",
-    serviceFocus: "ice-maker-repair",
+    serviceFocus: "ice-maker-repair-service",
     text: "Parma Heights borders our home base in Parma, so it's one of the fastest areas for us to reach. A recent call there was a Whirlpool refrigerator that had stopped making ice — we worked through freezer temperature and water supply before replacing the ice maker itself, rather than guessing at the part.",
     jobSlug: "refrigerator-repair-parma-heights",
     jobLabel: "See the Parma Heights refrigerator repair",
