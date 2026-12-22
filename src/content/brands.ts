@@ -150,7 +150,7 @@ export const brands: Brand[] = [
         ],
         links: [
           { href: "/services/refrigerator-repair", label: "Refrigerator repair" },
-          { href: "/services/ice-maker-repair", label: "Ice maker repair" },
+          { href: "/services/ice-maker-repair-service", label: "Ice maker repair" },
           { href: "/blog/ice-maker-not-working", label: "Ice maker not working" },
           { href: "/blog/refrigerator-not-cooling", label: "Samsung fridge warm? Check these first" },
           { href: "/blog/refrigerator-not-cooling-freezer-works", label: "Fridge warm while the freezer stays cold" },
@@ -263,7 +263,7 @@ export const brands: Brand[] = [
           "Standing water in a GE dishwasher usually means a clogged filter or a weak drain pump, while dishes that come out dirty point to blocked spray arms or a circulation pump that has lost pressure. On GE refrigerators, the most common complaint is a warm fresh-food section, which is usually a defrost or fan fault rather than the compressor.",
         ],
         links: [
-          { href: "/services/dishwasher-repair", label: "Dishwasher repair" },
+          { href: "/services/dishwasher-repair-service", label: "Dishwasher repair" },
           { href: "/blog/dishwasher-not-draining", label: "Dishwasher not draining? 8 causes to check" },
           { href: "/services/refrigerator-repair", label: "Refrigerator repair" },
           { href: "/blog/refrigerator-not-cooling", label: "GE refrigerator not cooling? Start here" },
@@ -352,7 +352,7 @@ export const brands: Brand[] = [
           "Clean the filter first. If the code returns, the pump and the rest of the drain path need to be checked.",
         ],
         links: [
-          { href: "/services/dishwasher-repair", label: "Dishwasher repair" },
+          { href: "/services/dishwasher-repair-service", label: "Dishwasher repair" },
           { href: "/blog/dishwasher-not-draining", label: "Dishwasher not draining? 8 causes to check" },
         ],
       },
@@ -453,7 +453,7 @@ export const brands: Brand[] = [
           "Water left in the tub of a Whirlpool dishwasher usually means the filter assembly under the lower rack is clogged, the drain hose is kinked, or the pump has stopped. Gritty or dirty dishes point to the same filter or to blocked spray arms. Dishes that are clean but wet at the end of the cycle point to rinse aid, the heating element, or the control that runs it.",
         ],
         links: [
-          { href: "/services/dishwasher-repair", label: "Dishwasher repair" },
+          { href: "/services/dishwasher-repair-service", label: "Dishwasher repair" },
           { href: "/blog/dishwasher-not-draining", label: "Dishwasher not draining? 8 causes to check" },
           { href: "/blog/dishwasher-not-cleaning-dishes", label: "Dishwasher not cleaning dishes" },
         ],
@@ -643,10 +643,10 @@ export const brands: Brand[] = [
           "We repair KitchenAid appliances in Cleveland, Parma, Westlake, Rocky River, Bay Village, Solon, Beachwood, Cleveland Heights, Hudson and nearby communities.",
         ],
         links: [
-          { href: "/services/dishwasher-repair", label: "Dishwasher repair" },
+          { href: "/services/dishwasher-repair-service", label: "Dishwasher repair" },
           { href: "/blog/dishwasher-not-draining", label: "Dishwasher not draining? 8 causes to check" },
           { href: "/blog/dishwasher-not-cleaning-dishes", label: "Dishwasher not cleaning dishes" },
-          { href: "/services/stove-repair", label: "Stove & cooktop repair" },
+          { href: "/services/stove-repair-service", label: "Stove & cooktop repair" },
           { href: "/services/oven-repair", label: "Oven repair" },
         ],
       },
@@ -806,7 +806,7 @@ export const brands: Brand[] = [
         ],
         links: [
           { href: "/services/refrigerator-repair", label: "Refrigerator repair" },
-          { href: "/services/ice-maker-repair", label: "Ice maker repair" },
+          { href: "/services/ice-maker-repair-service", label: "Ice maker repair" },
           { href: "/blog/refrigerator-not-cooling", label: "Refrigerator not cooling: common causes" },
           { href: "/blog/ice-maker-not-working", label: "Ice maker not working" },
         ],

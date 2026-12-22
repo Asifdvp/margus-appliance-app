@@ -473,11 +473,11 @@ export const SERVICES: Service[] = [
   },
   {
     updated: "2026-12-21",
-    id: "stove-repair",
+    id: "stove-repair-service",
     title: "Stove & Cooktop Repair",
     description:
       "Burner not heating? Not igniting? Controls not responding?",
-    href: "/services/stove-repair",
+    href: "/services/stove-repair-service",
     icon: "/images/services/stove.webp",
     detailImage: "/images/services/stove.webp",
     heroTitle: "Stove & Cooktop Repair in Cleveland & Parma",
@@ -600,11 +600,11 @@ export const SERVICES: Service[] = [
   },
   {
     updated: "2026-12-13",
-    id: "dishwasher-repair",
+    id: "dishwasher-repair-service",
     title: "Dishwasher Repair",
     description:
       "Not drying? Not filling with water? Leaking?",
-    href: "/services/dishwasher-repair",
+    href: "/services/dishwasher-repair-service",
     icon: "/images/services/dishwasher.webp",
     detailImage: "/images/services/dishwasher.webp",
     heroTitle: "Dishwasher Repair in Cleveland & Parma",
@@ -858,11 +858,11 @@ export const SERVICES: Service[] = [
   },
   {
     updated: "2026-12-13",
-    id: "ice-maker-repair",
+    id: "ice-maker-repair-service",
     title: "Ice Maker Repair",
     description:
       "Not making ice? Leaking water? Frost buildup?",
-    href: "/services/ice-maker-repair",
+    href: "/services/ice-maker-repair-service",
     icon: "/images/services/icemaker.webp",
     detailImage: "/images/services/icemaker.webp",
     heroTitle: "Ice Maker Repair in Cleveland & Parma",

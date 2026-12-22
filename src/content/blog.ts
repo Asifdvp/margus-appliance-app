@@ -455,7 +455,7 @@ const POSTS: BlogPost[] = [
       "Dishes dirty, gritty or filmy? Clean the spray arms and filter, check water temperature and loading, then test film vs etching. When a part has failed.",
     excerpt:
       "A dishwasher that doesn't clean properly is often a maintenance issue, not a mechanical one. Here's what to check, in order, and what it means when a part has failed.",
-    relatedServiceId: "dishwasher-repair",
+    relatedServiceId: "dishwasher-repair-service",
     content: [
       {
         paragraphs: [
@@ -541,7 +541,7 @@ const POSTS: BlogPost[] = [
           "Water never gets hot: the heating element or the temperature sensor",
         ],
         links: [
-          { href: "/services/dishwasher-repair", label: "Dishwasher repair" },
+          { href: "/services/dishwasher-repair-service", label: "Dishwasher repair" },
           { href: "/brands/whirlpool", label: "Whirlpool dishwasher repair" },
         ],
       },
@@ -1224,7 +1224,7 @@ const POSTS: BlogPost[] = [
       "Ice maker stopped working? Check the switch, freezer temperature, filter and water line first, then the fill tube, reset and cube count. When a part has failed.",
     excerpt:
       "Most no-ice calls come down to the switch, the freezer temperature, the filter or the water line. Here's the troubleshooting order we use, and what it means when a part has failed.",
-    relatedServiceId: "ice-maker-repair",
+    relatedServiceId: "ice-maker-repair-service",
     content: [
       {
         paragraphs: [
@@ -1296,7 +1296,7 @@ const POSTS: BlogPost[] = [
         note: "A Whirlpool in Parma Heights dispensed water normally but made no ice. The freezer temperatures and the water supply both checked out, and the ice maker itself had failed, so it was the only part replaced.",
         links: [
           { href: "/jobs/refrigerator-repair-parma-heights", label: "The Parma Heights ice maker repair" },
-          { href: "/services/ice-maker-repair", label: "Ice maker repair" },
+          { href: "/services/ice-maker-repair-service", label: "Ice maker repair" },
           { href: "/brands/samsung", label: "Samsung ice makers that freeze up" },
         ],
       },
@@ -2043,7 +2043,7 @@ const POSTS: BlogPost[] = [
       "Standing water in your dishwasher? Work through the 8 common causes in order, from the filter and disposal to the drain pump, plus brand drain codes.",
     excerpt:
       "Water sitting in the bottom of the dishwasher is almost always a blockage between the filter and the sink drain. Here are the eight causes, in the order to check them, plus the drain codes Bosch and Samsung use.",
-    relatedServiceId: "dishwasher-repair",
+    relatedServiceId: "dishwasher-repair-service",
     content: [
       {
         paragraphs: [
@@ -2135,7 +2135,7 @@ const POSTS: BlogPost[] = [
           "We repair dishwashers across Cleveland and Parma, usually the same day. The $89 diagnostic is waived when you go ahead with the repair, and every repair is covered for 180 days, parts and labor.",
         ],
         links: [
-          { href: "/services/dishwasher-repair", label: "Dishwasher repair in Cleveland & Parma" },
+          { href: "/services/dishwasher-repair-service", label: "Dishwasher repair in Cleveland & Parma" },
         ],
       },
     ],
