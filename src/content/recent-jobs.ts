@@ -1233,6 +1233,60 @@ const JOBS: RecentJob[] = [
       "Whatever you do, don't try to chip the ice off with a knife or a screwdriver. Puncture one of those coils and the refrigerator is usually done for. If this sounds familiar, call (216) 304-0665 or book online before the food starts to spoil. We handle GE refrigerator repair across Cleveland, with same-day and next-day appointments when the schedule allows. Margus Appliance Repair — where reputation matters.",
     ],
   },
+  {
+    id: "job-25",
+    updated: "2026-12-25",
+    slug: "samsung-ice-maker-not-making-ice-cleveland",
+    image: "/images/recent-jobs/job-25/cover.webp",
+    alt: "Samsung refrigerator in Cleveland, Ohio with the ice bucket out, showing ice frozen to the underside of the ice maker",
+    service: "Ice Maker Repair",
+    location: "Cleveland",
+    problem: "Ice maker stopped making ice",
+    brand: "samsung",
+    heroTitle: "Samsung Ice Maker Not Making Ice in Cleveland",
+    badges: [
+      "Samsung refrigerator",
+      "Reset didn't bring it back",
+      "Ice maker replaced",
+    ],
+    metaTitle: "Samsung Ice Maker Repair, Cleveland OH | Not Making Ice",
+    metaDescription:
+      "Samsung ice maker repair in Cleveland, OH. This one quit making ice and a reset didn't help, so we replaced the ice maker. What to try first. (216) 304-0665.",
+    intro: [
+      "The ice maker in this Samsung refrigerator in Cleveland had stopped completely. No small cubes, no half-full bucket, just no ice.",
+      "The owner had already done what most people do first and reset it. Nothing changed, so they called us. In the photo the ice bucket is out, and you can see where ice has frozen onto the bottom of the ice maker.",
+    ],
+    diagnosis:
+      "A reset is worth trying once. If the ice maker only lost its place in the cycle, that can get it going again. It won't fix a part that has failed. Before blaming the ice maker, though, you have to rule out the water supply, because a blocked or frozen line looks exactly the same from the kitchen: an empty bucket. On this Samsung, the ice maker itself had gone bad.",
+    repairAction:
+      "We put in a new genuine Samsung ice maker, made sure the water line was clear, and ran it through a full test cycle.",
+    result:
+      "The new ice maker went through its cycle the way it should, with no leaks and no jams, and the refrigerator is making ice again.",
+    learnMoreIntro:
+      "A Samsung ice maker not working is a regular call for us, and the fix isn't always a new one.",
+    commonProblems: [
+      "Ice maker not making any ice",
+      "Ice maker freezing up, or the bucket stuck in place",
+      "Small, hollow or cloudy cubes",
+      "Ice maker leaking or overfilling",
+      "Ice in the bucket but nothing at the door",
+      "Ice maker still dead after a reset",
+    ],
+    whyChooseHeading: "Why Cleveland Homeowners Call Margus",
+    whyChoosePoints: [
+      "Samsung ice maker repair and replacement",
+      "Ice maker repair service across Cleveland and Greater Cleveland",
+      "Honest, upfront pricing — an $89 diagnostic fee, waived when you proceed with the repair",
+      "All major brands serviced",
+      "180-day parts & labor warranty on every repair",
+      "Locally owned and based in Parma",
+    ],
+    closingHeading: "Samsung Ice Maker Not Working? Try This First",
+    closingText: [
+      "Check that ice making is turned on at the display, since it's easy to switch off by accident. Then see if the water dispenser still runs. If it's slow or dry too, the problem is probably the water supply or the filter. If water comes out fine, reset the ice maker once and give it a full day.",
+      "Still an empty bucket? Don't keep resetting it. For Samsung ice maker repair in Cleveland, call (216) 304-0665 or book online, and we'll find out whether it needs a new ice maker or something smaller. Margus Appliance Repair — where reputation matters.",
+    ],
+  },
 ];
 
 export const RECENT_JOBS: RecentJob[] = newestFirst(JOBS);

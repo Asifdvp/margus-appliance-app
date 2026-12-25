@@ -857,7 +857,7 @@ export const SERVICES: Service[] = [
     ],
   },
   {
-    updated: "2026-12-13",
+    updated: "2026-12-25",
     id: "ice-maker-repair-service",
     title: "Ice Maker Repair",
     description:
@@ -910,6 +910,12 @@ export const SERVICES: Service[] = [
         paragraphs: [
           "This is the one appliance where the most common mistake is skipping straight to the part that carries the appliance's name. The ice maker assembly is the obvious suspect and it is frequently innocent — a freezer running two degrees warm, a water line kinked behind the unit, or a filter restricting flow will all stop ice production while leaving the module in perfect working order.",
           "So compartment temperature and water supply get confirmed before the module is touched. A Parma Heights Whirlpool did turn out to need a new assembly, but that was the conclusion of the test rather than where it started — and that order is why one part was replaced instead of three.",
+        ],
+        links: [
+          {
+            href: "/jobs/samsung-ice-maker-not-making-ice-cleveland",
+            label: "The Cleveland Samsung that quit making ice",
+          },
         ],
       },
       {
