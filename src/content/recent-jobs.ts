@@ -1373,6 +1373,7 @@ const JOBS: RecentJob[] = [
       "The oven lights and comes up to temperature again, ready for baking.",
     learnMoreIntro:
       "Oven igniter replacement is one of the more common jobs on Thermador ranges. The rest of the oven is usually fine.",
+    learnMoreSuffixText: "the other brands we work on",
     commonProblems: [
       "Thermador oven not heating up",
       "Preheat that drags on longer every month",
