@@ -1241,6 +1241,7 @@ const JOBS: RecentJob[] = [
     alt: "Samsung refrigerator in Cleveland, Ohio with the ice bucket out, showing ice frozen to the underside of the ice maker",
     service: "Ice Maker Repair",
     location: "Cleveland",
+    date: "23.12.2026",
     problem: "Ice maker stopped making ice",
     brand: "samsung",
     heroTitle: "Samsung Ice Maker Not Making Ice in Cleveland",
