@@ -2,7 +2,7 @@ import type { Service } from "@/types";
 
 export const SERVICES: Service[] = [
   {
-    updated: "2026-12-21",
+    updated: "2026-12-25",
     id: "refrigerator-repair",
     title: "Refrigerator Repair",
     description:
@@ -58,6 +58,8 @@ export const SERVICES: Service[] = [
           { href: "/blog/refrigerator-not-cooling-freezer-works", label: "Freezer cold, fridge warm: 7 causes" },
           { href: "/blog/refrigerator-making-loud-noise", label: "What a loud refrigerator means" },
           { href: "/jobs/ge-freezer-frost-buildup-defrost-heater-cleveland", label: "The Cleveland GE freezer packed with frost" },
+          { href: "/jobs/whirlpool-refrigerator-defrost-thermostat-rocky-river", label: "The Rocky River Whirlpool with a frosted coil" },
+          { href: "/jobs/ge-refrigerator-not-cooling-fan-motor-brook-park", label: "The Brook Park GE with a dead fan motor" },
         ],
       },
       {
@@ -330,7 +332,7 @@ export const SERVICES: Service[] = [
     ],
   },
   {
-    updated: "2026-12-21",
+    updated: "2026-12-25",
     id: "dryer-repair-service",
     title: "Dryer Repair",
     description:
@@ -375,6 +377,7 @@ export const SERVICES: Service[] = [
         links: [
           { href: "/blog/dryer-not-heating", label: "Why a dryer stops heating" },
           { href: "/jobs/whirlpool-dryer-wont-start-broken-belt-cleveland", label: "The Cleveland Whirlpool that wouldn't start" },
+          { href: "/jobs/maytag-dryer-not-heating-thermostat-north-royalton", label: "The North Royalton Maytag that ran cold" },
         ],
       },
       {
@@ -857,7 +860,7 @@ export const SERVICES: Service[] = [
     ],
   },
   {
-    updated: "2026-12-13",
+    updated: "2026-12-25",
     id: "ice-maker-repair-service",
     title: "Ice Maker Repair",
     description:
@@ -910,6 +913,16 @@ export const SERVICES: Service[] = [
         paragraphs: [
           "This is the one appliance where the most common mistake is skipping straight to the part that carries the appliance's name. The ice maker assembly is the obvious suspect and it is frequently innocent — a freezer running two degrees warm, a water line kinked behind the unit, or a filter restricting flow will all stop ice production while leaving the module in perfect working order.",
           "So compartment temperature and water supply get confirmed before the module is touched. A Parma Heights Whirlpool did turn out to need a new assembly, but that was the conclusion of the test rather than where it started — and that order is why one part was replaced instead of three.",
+        ],
+        links: [
+          {
+            href: "/jobs/samsung-ice-maker-not-making-ice-cleveland",
+            label: "The Cleveland Samsung that quit making ice",
+          },
+          {
+            href: "/jobs/ge-refrigerator-ice-maker-replacement-westlake",
+            label: "The Westlake GE that needed a new ice maker",
+          },
         ],
       },
       {
@@ -979,7 +992,7 @@ export const SERVICES: Service[] = [
   },
 
   {
-    updated: "2026-12-21",
+    updated: "2026-12-25",
     id: "oven-repair",
     title: "Oven Repair",
     description:
@@ -1023,6 +1036,7 @@ export const SERVICES: Service[] = [
         ],
         links: [
           { href: "/jobs/bertazzoni-oven-turns-on-by-itself-cleveland", label: "The Cleveland Bertazzoni oven that turned itself on" },
+          { href: "/jobs/thermador-oven-not-heating-igniter-avon", label: "The Avon Thermador oven that wouldn't heat" },
         ],
       },
       {
