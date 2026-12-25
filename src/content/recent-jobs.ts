@@ -1288,6 +1288,270 @@ const JOBS: RecentJob[] = [
       "Still an empty bucket? Don't keep resetting it. For Samsung ice maker repair in Cleveland, call (216) 304-0665 or book online, and we'll find out whether it needs a new ice maker or something smaller. Margus Appliance Repair — where reputation matters.",
     ],
   },
+  {
+    id: "job-26",
+    updated: "2026-12-25",
+    slug: "ge-refrigerator-ice-maker-replacement-westlake",
+    image: "/images/recent-jobs/job-26/cover.webp",
+    alt: "GE refrigerator ice maker in Westlake, Ohio with the ice bucket removed and the auger motor visible behind it",
+    service: "Ice Maker Repair",
+    location: "Westlake",
+    problem: "Ice maker not working",
+    brand: "ge",
+    heroTitle: "GE Refrigerator Ice Maker Replaced in Westlake",
+    badges: [
+      "GE refrigerator",
+      "Genuine GE ice maker",
+      "Done in one visit",
+    ],
+    metaTitle: "GE Ice Maker Repair in Westlake, OH | Ice Maker Replaced",
+    metaDescription:
+      "GE ice maker not working in Westlake, OH? We replaced this one with a genuine GE part in a single visit. See how to tell which part quit. (216) 304-0665.",
+    intro: [
+      "Our customer in Westlake was back to using ice cube trays. The ice maker in their GE refrigerator had died, and they were tired of warm drinks.",
+      "We came out the same day. The photo was taken with the ice bucket pulled out. The ice maker is the white unit at the top, and the round metal piece below it belongs to the motor that pushes ice out to the door.",
+    ],
+    diagnosis:
+      "Those two parts get mixed up all the time. The ice maker freezes the cubes and drops them in the bucket. The auger motor turns the spiral inside the bucket, and that is what moves ice to the front. If the bucket is full and nothing reaches your glass, look at the auger side. If the bucket stays empty, look at the ice maker and the water going into it. Here it was the ice maker that had quit.",
+    repairAction:
+      "We had the genuine GE ice maker on the truck, so we swapped it on that first visit. There was no waiting on a part and no second appointment.",
+    result:
+      "The old ice maker is out, the new one is in, and the ice cube trays can go back in the cabinet.",
+    learnMoreIntro:
+      "Not every GE ice maker repair ends with a new ice maker. Sometimes it is the water valve or a frozen fill line.",
+    commonProblems: [
+      "GE ice maker not making ice",
+      "Full bucket, but no ice at the dispenser",
+      "Dispenser hums and nothing drops",
+      "Cubes clumped together in the bucket",
+      "Water dripping into the freezer",
+      "Ice that tastes or smells off",
+    ],
+    whyChooseHeading: "Why Westlake Homeowners Call Margus",
+    whyChoosePoints: [
+      "GE refrigerator and ice maker repair",
+      "Common ice maker parts carried on the truck",
+      "Honest, upfront pricing — an $89 diagnostic fee, waived when you proceed with the repair",
+      "180-day parts & labor warranty on every repair",
+      "Appliance repair in Westlake and the west side suburbs",
+    ],
+    closingHeading: "GE Ice Maker Not Working? Look in the Bucket First",
+    closingText: [
+      "Pull the bucket and see what is in it. A solid clump can jam the dispenser, and breaking it up or dumping it may be all you need. If the bucket is empty, find the on/off switch or the arm on the ice maker and make sure nobody bumped it to off. A water filter that is long overdue can also slow the ice down.",
+      "If it is on, the freezer is cold and you still have no ice, call (216) 304-0665 or book online for ice maker repair in Westlake. Margus Appliance Repair — where reputation matters.",
+    ],
+  },
+  {
+    id: "job-27",
+    updated: "2026-12-25",
+    slug: "thermador-oven-not-heating-igniter-avon",
+    image: "/images/recent-jobs/job-27/cover.webp",
+    alt: "Stainless steel Thermador gas range with six burners in an Avon, Ohio kitchen after an oven igniter replacement",
+    service: "Oven Repair",
+    location: "Avon",
+    problem: "Oven not heating at all",
+    heroTitle: "Thermador Oven Not Heating in Avon",
+    badges: [
+      "Thermador gas range",
+      "Oven igniter replaced",
+      "OEM part",
+    ],
+    metaTitle: "Thermador Oven Repair in Avon, OH | Oven Not Heating",
+    metaDescription:
+      "Thermador oven not heating in Avon, OH? The igniter was too far gone to light the gas, so we put in a new OEM one. Signs to watch for. (216) 304-0665.",
+    intro: [
+      "This Thermador range in Avon has six burners on top and one big oven underneath, and the oven would not heat at all.",
+      "On a range like this, that is usually a repair and not a reason to go shopping. One part had failed.",
+    ],
+    diagnosis:
+      "It was the oven igniter. In a gas oven the igniter does two jobs: it gets hot enough to light the gas, and it has to pull enough current for the gas valve to open. When it gets weak the valve stays shut, no gas comes through, and the oven sits there cold. That is also why you can see an igniter glowing orange and still have an oven that will not heat.",
+    repairAction:
+      "We took out the bad igniter, installed a new OEM one, and ran the oven to make sure it lit and heated evenly.",
+    result:
+      "The oven lights and comes up to temperature again, ready for baking.",
+    learnMoreIntro:
+      "Oven igniter replacement is one of the more common jobs on Thermador ranges. The rest of the oven is usually fine.",
+    commonProblems: [
+      "Thermador oven not heating up",
+      "Preheat that drags on longer every month",
+      "Burners clicking after they are lit",
+      "Oven running hotter or cooler than the setting",
+      "Broiler works but bake does not",
+      "Oven door that will not close all the way",
+    ],
+    whyChooseHeading: "Why Avon Homeowners Call Margus",
+    whyChoosePoints: [
+      "Thermador, Viking, Wolf and other pro-style ranges",
+      "OEM igniters and oven parts",
+      "Honest, upfront pricing — an $89 diagnostic fee, waived when you proceed with the repair",
+      "180-day parts & labor warranty on every repair",
+      "Oven repair in Avon and across Lorain and Cuyahoga counties",
+    ],
+    closingHeading: "Signs an Oven Igniter Is Going Bad",
+    closingText: [
+      "It rarely dies overnight. Usually preheat gets slower for a few weeks first, or you catch a short whiff of gas before the oven lights. Do not keep trying it if you smell gas. Shut the oven off and open a window, and if the smell does not clear, leave the house and call the gas company.",
+      "For Thermador oven repair in Avon, call (216) 304-0665 or book online. Tell us if the top burners still work, because that helps us bring the right part. Margus Appliance Repair — where reputation matters.",
+    ],
+  },
+  {
+    id: "job-28",
+    updated: "2026-12-25",
+    slug: "whirlpool-refrigerator-defrost-thermostat-rocky-river",
+    image: "/images/recent-jobs/job-28/cover.webp",
+    alt: "Frost on the evaporator coil of a Whirlpool refrigerator in Rocky River, Ohio with the freezer back panel removed",
+    service: "Refrigerator Repair",
+    location: "Rocky River",
+    problem: "Fridge warm, freezer still working",
+    brand: "whirlpool",
+    heroTitle: "Whirlpool Refrigerator Warm in Rocky River",
+    badges: [
+      "Freezer still working",
+      "Frost on the coil",
+      "Defrost thermostat replaced",
+    ],
+    metaTitle: "Whirlpool Refrigerator Repair, Rocky River OH | Fridge Warm",
+    metaDescription:
+      "Whirlpool refrigerator not cooling but the freezer is fine? In Rocky River it was a bad defrost thermostat. See the frosted coil and the fix. (216) 304-0665.",
+    intro: [
+      "Milk going bad while the ice cream stays hard is a strange thing to come home to. That was the situation with this Whirlpool in Rocky River.",
+      "We took the back panel off inside the freezer, and the photo shows what was behind it: frost all over the evaporator coil.",
+    ],
+    diagnosis:
+      "A little frost on that coil is normal. A few times a day the refrigerator is supposed to melt it off with a small heater. The defrost thermostat is clipped to the coil and lets that heater run only when the coil is cold enough to need it. This one had failed, so the frost kept building until air could not get through to the fridge side.",
+    repairAction:
+      "We replaced the defrost thermostat with a new OEM part, cleared the frost off the coil, and watched the refrigerator through several cooling cycles.",
+    result:
+      "Both sides are holding temperature again.",
+    learnMoreIntro:
+      "If you only melt the ice, the fridge will seem fixed for a while and then warm up again. The bad part has to come out.",
+    commonProblems: [
+      "Whirlpool refrigerator not cooling but freezer works",
+      "Frost or snow on the freezer back panel",
+      "Water under the crisper drawers",
+      "Fridge that runs all day long",
+      "Bad defrost heater, thermostat or control",
+      "Food freezing on the top shelf",
+    ],
+    whyChooseHeading: "Why Rocky River Homeowners Call Margus",
+    whyChoosePoints: [
+      "Whirlpool refrigerator repair, all styles",
+      "We find the failed defrost part before ordering anything",
+      "Honest, upfront pricing — an $89 diagnostic fee, waived when you proceed with the repair",
+      "180-day parts & labor warranty on every repair",
+      "Serving Rocky River, Lakewood, Westlake and Bay Village",
+    ],
+    closingHeading: "Can You Just Unplug It and Let It Thaw?",
+    closingText: [
+      "You can, and it will probably cool again for a bit. Put towels down, leave the doors open, and never chip at the ice with a knife, since the coil behind the panel is easy to puncture. If the fridge side warms up again afterward, the defrost system is not doing its job.",
+      "That is the time to call (216) 304-0665 or book online for refrigerator repair in Rocky River. Margus Appliance Repair — where reputation matters.",
+    ],
+  },
+  {
+    id: "job-29",
+    updated: "2026-12-25",
+    slug: "ge-refrigerator-not-cooling-fan-motor-brook-park",
+    image: "/images/recent-jobs/job-29/cover.webp",
+    alt: "Empty fresh-food section of a GE refrigerator in Brook Park, Ohio during a fan motor replacement",
+    service: "Refrigerator Repair",
+    location: "Brook Park",
+    problem: "Refrigerator stopped cooling",
+    brand: "ge",
+    heroTitle: "GE Refrigerator Not Cooling in Brook Park",
+    badges: [
+      "GE refrigerator",
+      "Fan motor replaced",
+      "Airflow and cooling checked",
+    ],
+    metaTitle: "GE Refrigerator Repair in Brook Park, OH | Not Cooling",
+    metaDescription:
+      "GE refrigerator not cooling in Brook Park, OH? The fan motor had quit, so cold air had no way to move. What we replaced and what to check. (216) 304-0665.",
+    intro: [
+      "By the time you see a refrigerator looking like the one in this photo, everything in it has already been moved to a cooler or thrown out. This GE in Brook Park had stopped cooling.",
+      "A lot of people hear \"not cooling\" and figure the compressor is done. It was not the compressor this time.",
+    ],
+    diagnosis:
+      "The fan motor had failed. A refrigerator does not make cold on every shelf. It makes it in one spot, and a fan blows it around. With the fan stopped, the cold stays put and the food warms up, even though you can still hear the machine running.",
+    repairAction:
+      "We installed a new OEM fan motor. Then we checked for strong airflow at the vents and gave the refrigerator time to show it was really cooling.",
+    result:
+      "Air is moving, the temperature came back down, and the shelves can be filled again.",
+    learnMoreIntro:
+      "GE refrigerator fan motor replacement costs a lot less than a new refrigerator, so get it checked before you haul it to the curb.",
+    commonProblems: [
+      "GE refrigerator not cooling but the lights work",
+      "Fan noise, chirping or grinding",
+      "Fan not running at all",
+      "Warm shelves next to cold ones",
+      "Clicking from the back every few minutes",
+      "Refrigerator not cooling after a power outage",
+    ],
+    whyChooseHeading: "Why Brook Park Homeowners Call Margus",
+    whyChoosePoints: [
+      "GE refrigerator repair, from basic models to Profile",
+      "New OEM fan motors",
+      "Honest, upfront pricing — an $89 diagnostic fee, waived when you proceed with the repair",
+      "180-day parts & labor warranty on every repair",
+      "Based in Parma, a short drive from Brook Park",
+    ],
+    closingHeading: "What to Check Before You Call",
+    closingText: [
+      "Look at the temperature setting first, since a bumped control is a free fix. Make sure food is not packed against the vents. Then put your hand by a vent inside: with the refrigerator running, you should feel or hear some air. Many models stop the fan when the door opens, so hold the door switch in while you check.",
+      "No air at all points toward the fan. Call (216) 304-0665 or book online for GE refrigerator repair in Brook Park. Margus Appliance Repair — where reputation matters.",
+    ],
+  },
+  {
+    id: "job-30",
+    updated: "2026-12-25",
+    slug: "maytag-dryer-not-heating-thermostat-north-royalton",
+    image: "/images/recent-jobs/job-30/cover.webp",
+    alt: "Back of a Maytag electric dryer in North Royalton, Ohio with the panel off, showing the heater housing and thermostat wiring",
+    service: "Dryer Repair",
+    location: "North Royalton",
+    problem: "Runs but does not heat",
+    brand: "maytag",
+    heroTitle: "Maytag Dryer Not Heating in North Royalton",
+    badges: [
+      "Clothes still damp",
+      "Thermostat kit replaced",
+      "Heater, wiring and airflow checked",
+    ],
+    metaTitle: "Maytag Dryer Repair in North Royalton, OH | Not Heating",
+    metaDescription:
+      "Maytag dryer not heating in North Royalton, OH? The thermostat was bad, not the heating element. See what we checked and replaced. (216) 304-0665.",
+    intro: [
+      "Long cycle, clothes still damp, run it again, still damp. This Maytag dryer in North Royalton was turning fine but had stopped making heat.",
+      "In the photo the back panel is off. The tall metal housing on the right is where the heating element sits, and the thermostats are wired right around it.",
+    ],
+    diagnosis:
+      "People tend to order a heating element as soon as a dryer goes cold. On this one that would have been money wasted, because the element was good. Testing led us to the thermostat. Those small round parts cut the heat when the dryer gets too hot, and once one fails open, the heater gets no power at all.",
+    repairAction:
+      "We put in a new OEM thermostat kit. While the back was open we also looked over the heating element, the wiring and the airflow, since poor airflow is what cooks these parts in the first place.",
+    result:
+      "The dryer heats the way it should, and a load comes out dry the first time.",
+    learnMoreIntro:
+      "A Maytag dryer that runs but will not heat can be one of several parts, so we test before we replace anything.",
+    commonProblems: [
+      "Maytag dryer not heating but runs",
+      "Clothes damp after a full cycle",
+      "Dryer too hot to touch",
+      "Dryer shuts off before the load is done",
+      "Blown thermal fuse",
+      "Squeaking or thumping drum",
+    ],
+    whyChooseHeading: "Why North Royalton Homeowners Call Margus",
+    whyChoosePoints: [
+      "Maytag dryer repair, gas and electric",
+      "Thermostats, fuses and heating elements tested, not guessed at",
+      "Honest, upfront pricing — an $89 diagnostic fee, waived when you proceed with the repair",
+      "180-day parts & labor warranty on every repair",
+      "Serving North Royalton, Strongsville, Broadview Heights and Parma",
+    ],
+    closingHeading: "Dryer Runs but No Heat? Try These Two Things",
+    closingText: [
+      "If it is electric, go to the breaker panel and switch the dryer breaker all the way off and back on. A dryer can lose half its power and still turn without heating. Next, clean the lint screen and check the vent flap outside while the dryer is running. You should feel a good push of air.",
+      "If neither one helps, call (216) 304-0665 or book online for dryer repair in North Royalton. Margus Appliance Repair — where reputation matters.",
+    ],
+  },
 ];
 
 export const RECENT_JOBS: RecentJob[] = newestFirst(JOBS);
